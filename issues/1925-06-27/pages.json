@@ -1,0 +1,648 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-06-27",
+ "publication": "planet",
+ "made": "2026-12-13T21:17:29Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1925-06-27",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:acdb98ec6da6014087e31a3db60f8edc2fdad0052fbebfccad88bf5fb2f80cdb",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1925-06-27",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3374,
+    4767
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:4a4de6e127a3bbc568ef55a1d4506aecb8dc37c688a5f9c334a11c66b97bb423"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:82e00656c34d9966efc436f9184595f126c368cddbd27bc73d2903d76cd671ad"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:f6ff833d1fac1c0bd4e121ef12ce878c642ecd176c131d24ef2977600473956d"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:f6ff833d1fac1c0bd4e121ef12ce878c642ecd176c131d24ef2977600473956d"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      2614,
+      3792,
+      2996,
+      4193
+     ],
+     "quad": [
+      [
+       2614.6,
+       3793.6
+      ],
+      [
+       2996.4,
+       3792.5
+      ],
+      [
+       2991.5,
+       4187.8
+      ],
+      [
+       2614.1,
+       4192.7
+      ]
+     ],
+     "rows": 11,
+     "cols": 11,
+     "filled": true,
+     "cells": [
+      ".....#.....",
+      "....###....",
+      ".....#.....",
+      "...#...#...",
+      "....#.#..#.",
+      ".....#..###",
+      "......#..#.",
+      ".......#...",
+      ".....#.....",
+      "....###....",
+      ".....#....."
+     ],
+     "pitch": 33.7,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g3",
+     "box": [
+      1548,
+      3552,
+      2290,
+      4085
+     ],
+     "quad": [
+      [
+       1548.3,
+       3555.0
+      ],
+      [
+       2289.6,
+       3552.0
+      ],
+      [
+       2288.6,
+       4079.6
+      ],
+      [
+       1548.3,
+       4084.6
+      ]
+     ],
+     "rows": 9,
+     "cols": 9,
+     "filled": false,
+     "cells": [
+      "....#....",
+      ".......#.",
+      ".........",
+      "....#....",
+      "...###..#",
+      "....#....",
+      ".........",
+      ".#.....#.",
+      "....#...."
+     ],
+     "pitch": 70.8,
+     "from": "drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (8x8); two mottled blacks at the left read as white)"
+    }
+   ],
+   "lines": 724,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      172,
+      206,
+      243,
+      250
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "5IX",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      169,
+      785,
+      1014,
+      2607
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "years as drudges, with a small per-",
+     "n": 122
+    },
+    {
+     "id": "b3",
+     "box": [
+      190,
+      4369,
+      598,
+      4570
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Mrs. Bruce Bucklin is an elec-",
+     "n": 9
+    },
+    {
+     "id": "b4",
+     "box": [
+      400,
+      380,
+      971,
+      490
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Mag",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      194,
+      813,
+      591,
+      938
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "This Week",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      321,
+      2777,
+      949,
+      3143
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "These Girls of Ours Will Ride",
+     "n": 10
+    },
+    {
+     "id": "b7",
+     "box": [
+      279,
+      3734,
+      482,
+      3769
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Achievement",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      671,
+      3727,
+      944,
+      3767
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Solicitor General",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      616,
+      4374,
+      1023,
+      4562
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AUTOCASTER",
+     "n": 7
+    },
+    {
+     "id": "b10",
+     "box": [
+      1020,
+      771,
+      1417,
+      1737
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Poem",
+     "n": 33
+    },
+    {
+     "id": "b11",
+     "box": [
+      1046,
+      1949,
+      1402,
+      2198
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "hJedge' Josh",
+     "n": 5
+    },
+    {
+     "id": "b12",
+     "box": [
+      1133,
+      2758,
+      1323,
+      2814
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Nell's Bells",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      1045,
+      3809,
+      1447,
+      3948
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "adwas",
+     "n": 6
+    },
+    {
+     "id": "b14",
+     "box": [
+      1509,
+      182,
+      2329,
+      3025
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RICHMOND..VIRGINLA",
+     "n": 141
+    },
+    {
+     "id": "b15",
+     "box": [
+      1531,
+      3150,
+      2291,
+      3244
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Try Your Luck With This Deep One",
+     "n": 1
+    },
+    {
+     "id": "b16",
+     "box": [
+      1542,
+      3333,
+      2349,
+      3499
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "s cross word puzzle was arrangd by Mrs. Ethel Gibbs and Clau",
+     "n": 8
+    },
+    {
+     "id": "b17",
+     "box": [
+      1599,
+      4178,
+      1769,
+      4212
+     ],
+     "clue_lines": 0,
+     "heading": "HORIO",
+     "numbers": [],
+     "first": "HORIONTAL.",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      1483,
+      4280,
+      1804,
+      4539
+     ],
+     "clue_lines": 6,
+     "heading": null,
+     "numbers": [
+      12,
+      13,
+      14,
+      15,
+      16,
+      18
+     ],
+     "first": "trike.",
+     "n": 10
+    },
+    {
+     "id": "b19",
+     "box": [
+      1903,
+      1995,
+      2319,
+      3025
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"MARRYUS!\"",
+     "n": 48
+    },
+    {
+     "id": "b20",
+     "box": [
+      1919,
+      4173,
+      2325,
+      4291
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      20,
+      22,
+      23,
+      24
+     ],
+     "first": "20 Consisting of three lines.",
+     "n": 4
+    },
+    {
+     "id": "b21",
+     "box": [
+      2054,
+      4354,
+      2195,
+      4385
+     ],
+     "clue_lines": 0,
+     "heading": "VERTI",
+     "numbers": [],
+     "first": "VERTICAL",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      1929,
+      4448,
+      2257,
+      4534
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      1,
+      2,
+      3
+     ],
+     "first": "1 Thin flat piece of stone.",
+     "n": 3
+    },
+    {
+     "id": "b23",
+     "box": [
+      2308,
+      279,
+      2725,
+      3028
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"You can't get married without u",
+     "n": 118
+    },
+    {
+     "id": "b24",
+     "box": [
+      2352,
+      3145,
+      2796,
+      3443
+     ],
+     "clue_lines": 6,
+     "heading": null,
+     "numbers": [
+      6,
+      8,
+      10,
+      11,
+      15,
+      19
+     ],
+     "first": "Mineral..",
+     "n": 12
+    },
+    {
+     "id": "b25",
+     "box": [
+      2353,
+      3522,
+      3233,
+      3729
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Subscribe to The Planet",
+     "n": 3
+    },
+    {
+     "id": "b26",
+     "box": [
+      2403,
+      4306,
+      3192,
+      4512
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Patronize Our",
+     "n": 2
+    },
+    {
+     "id": "b27",
+     "box": [
+      2813,
+      682,
+      3228,
+      2323
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      20,
+      600
+     ],
+     "first": "STRAIT-TEX",
+     "n": 74
+    },
+    {
+     "id": "b28",
+     "box": [
+      2801,
+      2433,
+      3240,
+      2583
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ED PURDY'S PHILOS",
+     "n": 6
+    },
+    {
+     "id": "b29",
+     "box": [
+      2809,
+      3357,
+      3204,
+      3574
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Watle but little is said in news",
+     "n": 10
+    },
+    {
+     "id": "b30",
+     "box": [
+      2892,
+      2662,
+      3134,
+      2727
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "War Lord",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWER TO LAST WEEK'S",
+     "line": "ANSWER TO LAST WEEK'S PUZZLE",
+     "box": [
+      2353,
+      3645,
+      3233,
+      3729
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ],
+   "covered_by_drawn": [
+    {
+     "k": 1,
+     "box": [
+      1622,
+      3608,
+      2289,
+      4086
+     ],
+     "rows": 8,
+     "cols": 8,
+     "from": "answer-layout",
+     "drawn": 0,
+     "share": 0.998
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ },
+ "drawn": [
+  "richmond-planet-1925-06-27/0/[[1550, 3555], [2293, 3552], [2292, 4082], [1550, 4087]]/9x9"
+ ],
+ "provenance_only_since": [
+  "sha256:0c52c0181b051d4524279d4d68055802c704512c649e2f38967adf59a8d8492e"
+ ]
+}

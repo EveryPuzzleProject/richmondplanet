@@ -1,0 +1,66 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T20:33:47Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:c562f1c59021d0a0ad63f1b0e3c21184b56e97f96badf7f103b80b79417c0721",
+  "readings/2.xd": "sha256:163ba839ac2d4149453f5d94ff030880fc11dae48830da39e53cebfb0d43a213"
+ },
+ "counts": {
+  "values": 268,
+  "agreed": 265,
+  "differ": 3,
+  "agreement": 0.9888,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 196,
+    "agreed": 196
+   },
+   "clue": {
+    "values": 68,
+    "agreed": 67
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "Try Your Luck With This Deep One",
+    "2": null
+   },
+   "settled": null
+  },
+  {
+   "id": "header:Feature",
+   "kind": "header",
+   "values": {
+    "1": null,
+    "2": "Try Your Luck With This Deep One"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:A18",
+   "kind": "clue",
+   "values": {
+    "1": "Oration,",
+    "2": "Oration."
+   },
+   "settled": null
+  }
+ ]
+}

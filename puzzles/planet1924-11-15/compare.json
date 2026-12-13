@@ -1,0 +1,104 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T20:33:41Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:204f04c426db0c15a5be7f657bc34633a4c45d821783427b3575125cd9167ed4",
+  "readings/2.xd": "sha256:350014d6921b0fde59391ce7d177072526e907078ccc4cbba474af1250a55c70"
+ },
+ "counts": {
+  "values": 134,
+  "agreed": 131,
+  "differ": 3,
+  "agreement": 0.9776,
+  "by_kind": {
+   "header": {
+    "values": 2,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 100,
+    "agreed": 100
+   },
+   "clue": {
+    "values": 31,
+    "agreed": 29
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "BETTER READ QUESTION CAREFULLY",
+    "2": null
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "a header one reader did not write: which line is which header is a person's call"
+   }
+  },
+  {
+   "id": "clue:A14",
+   "kind": "clue",
+   "values": {
+    "1": "Nofe of hand",
+    "2": "Note of hand"
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Nofe of hand",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v002",
+    "crop": "sha256:de5680375a48717472f75d9248c6a444492786c1384c9375b9f68005abb1e6e9"
+   }
+  },
+  {
+   "id": "clue:D3",
+   "kind": "clue",
+   "values": {
+    "1": "To subtract without permission",
+    "2": "To substract without permission"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 423985,
+  "seconds": 17.0,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 1,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 12,
+   "output": 1045,
+   "cache_read": 385438,
+   "cache_write": 37490
+  },
+  "dollars": 0.2855,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-afd1168a99617f574.jsonl): every model call's usage, at list prices"
+ }
+}

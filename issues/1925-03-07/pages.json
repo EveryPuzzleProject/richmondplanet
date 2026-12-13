@@ -1,0 +1,873 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-03-07",
+ "publication": "planet",
+ "made": "2026-12-13T21:17:28Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1925-03-07",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:264f3f285506a31be870f5c0dafffb8e2c78a8266440f794f8f4631c0a2fe224",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1925-03-07",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3499,
+    4934
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:4c05a4116543435c503037e817b8e691ca15e79b657e813bcf53bf40e37f3e21"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:480ea5ec063ea590ebf4a738a242012d87e8e95c089170a82749b70e6e88d86a"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:917fd81c85336c2f44ea61f30f93bb8dd512acdc1ecc63cfce2ecf59e40164e9"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:917fd81c85336c2f44ea61f30f93bb8dd512acdc1ecc63cfce2ecf59e40164e9"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      2907,
+      4062,
+      3086,
+      4292
+     ],
+     "quad": [
+      [
+       2908.0,
+       4064.3
+      ],
+      [
+       3086.1,
+       4061.8
+      ],
+      [
+       3086.4,
+       4291.8
+      ],
+      [
+       2906.5,
+       4292.3
+      ]
+     ],
+     "rows": 11,
+     "cols": 10,
+     "filled": true,
+     "cells": [
+      ".#...###..",
+      "#......#.#",
+      "###.####..",
+      "..........",
+      "#.....#...",
+      "##...##...",
+      ".#..#.....",
+      "...#......",
+      "..#.......",
+      "..........",
+      ".........."
+     ],
+     "pitch": 18.0,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g3",
+     "box": [
+      2744,
+      4153,
+      2890,
+      4298
+     ],
+     "quad": [
+      [
+       2747.3,
+       4152.7
+      ],
+      [
+       2889.8,
+       4153.9
+      ],
+      [
+       2888.9,
+       4297.5
+      ],
+      [
+       2744.0,
+       4295.6
+      ]
+     ],
+     "rows": 7,
+     "cols": 8,
+     "filled": true,
+     "cells": [
+      "..#.....",
+      "..##...#",
+      "....#..#",
+      ".....#..",
+      "......#.",
+      ".......#",
+      "........"
+     ],
+     "pitch": 18.0,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g4",
+     "box": [
+      2798,
+      3915,
+      3031,
+      3985
+     ],
+     "quad": [
+      [
+       2798.0,
+       3919.1
+      ],
+      [
+       3030.5,
+       3915.3
+      ],
+      [
+       3031.1,
+       3981.7
+      ],
+      [
+       2798.6,
+       3985.0
+      ]
+     ],
+     "rows": 3,
+     "cols": 13,
+     "filled": true,
+     "cells": [
+      ".............",
+      "....#..#.....",
+      "..##....##..."
+     ],
+     "pitch": 17.0,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g5",
+     "box": [
+      1627,
+      3542,
+      2367,
+      4106
+     ],
+     "quad": [
+      [
+       1627.0,
+       3558.1
+      ],
+      [
+       2367.0,
+       3542.1
+      ],
+      [
+       2367.0,
+       4090.6
+      ],
+      [
+       1628.0,
+       4105.6
+      ]
+     ],
+     "rows": 16,
+     "cols": 15,
+     "filled": false,
+     "cells": [
+      "...#...#...#...",
+      "...#.......#...",
+      ".....##.##.....",
+      "...#.......#...",
+      "##...#...#....#",
+      "#...#.........#",
+      ".....#...#.....",
+      "..#...#.#...#..",
+      "..#.........#..",
+      "#..............",
+      "#.........#...#",
+      ".#...........#.",
+      "...........#...",
+      ".....##........",
+      "...........#...",
+      "#.............."
+     ],
+     "pitch": 42.0,
+     "from": "drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (6x12); page slightly skewed; many blacks print grey and mottled and about 20 of them read as white)"
+    }
+   ],
+   "lines": 844,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      252,
+      299,
+      330,
+      348
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SIX",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      492,
+      482,
+      1327,
+      597
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Magazine",
+     "n": 1
+    },
+    {
+     "id": "b3",
+     "box": [
+      405,
+      913,
+      659,
+      1044
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Week",
+     "n": 1
+    },
+    {
+     "id": "b4",
+     "box": [
+      266,
+      923,
+      467,
+      1035
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "This",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      249,
+      1255,
+      675,
+      2655
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "By Arthur Brisbane",
+     "n": 41
+    },
+    {
+     "id": "b6",
+     "box": [
+      390,
+      2847,
+      922,
+      2905
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Will Judge Boy's Comic Drawings",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      275,
+      3294,
+      568,
+      3352
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "JOHN B. KENNEDY",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      272,
+      3454,
+      1068,
+      3921
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"BUD\"",
+     "n": 15
+    },
+    {
+     "id": "b9",
+     "box": [
+      270,
+      4524,
+      679,
+      4665
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Miriam O. Hamuiton, 16 years",
+     "n": 5
+    },
+    {
+     "id": "b10",
+     "box": [
+      1093,
+      875,
+      1494,
+      1810
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Poem",
+     "n": 32
+    },
+    {
+     "id": "b11",
+     "box": [
+      673,
+      883,
+      1092,
+      2629
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "a poorly made instrument.",
+     "n": 69
+    },
+    {
+     "id": "b12",
+     "box": [
+      767,
+      3332,
+      1067,
+      3385
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "R.W.\"BOB\"SATTERFIELD",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      704,
+      4508,
+      1110,
+      4647
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Congressman Fred M. Vinson of",
+     "n": 5
+    },
+    {
+     "id": "b14",
+     "box": [
+      1351,
+      278,
+      2432,
+      1524
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THE RIOHMORD PLANET, RICH",
+     "n": 40
+    },
+    {
+     "id": "b15",
+     "box": [
+      1115,
+      2097,
+      1480,
+      2292
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"Jeage' Josh",
+     "n": 4
+    },
+    {
+     "id": "b16",
+     "box": [
+      1195,
+      2840,
+      1456,
+      2925
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "President's Dad",
+     "n": 2
+    },
+    {
+     "id": "b17",
+     "box": [
+      1128,
+      3459,
+      1531,
+      3797
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AVTUOASYER",
+     "n": 9
+    },
+    {
+     "id": "b18",
+     "box": [
+      1132,
+      4401,
+      1537,
+      4631
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "George C. Carson, miner, roust-",
+     "n": 9
+    },
+    {
+     "id": "b19",
+     "box": [
+      1626,
+      756,
+      2059,
+      3154
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BEGIN HERE TODAY",
+     "n": 109
+    },
+    {
+     "id": "b20",
+     "box": [
+      1570,
+      3358,
+      2008,
+      3512
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      46
+     ],
+     "first": "Lynn Arthursh",
+     "n": 7
+    },
+    {
+     "id": "b21",
+     "box": [
+      1573,
+      4140,
+      1885,
+      4641
+     ],
+     "clue_lines": 16,
+     "heading": "HORIZ",
+     "numbers": [
+      4,
+      10,
+      13,
+      14,
+      16,
+      17,
+      18,
+      19,
+      20,
+      23,
+      24,
+      26,
+      27,
+      29,
+      30,
+      31
+     ],
+     "first": "HORIZONTAL",
+     "n": 19
+    },
+    {
+     "id": "b22",
+     "box": [
+      2425,
+      392,
+      2848,
+      3133
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "bie ear ali",
+     "n": 113
+    },
+    {
+     "id": "b23",
+     "box": [
+      2036,
+      2114,
+      2449,
+      3149
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN ",
+     "numbers": [],
+     "first": "A BLIVVER",
+     "n": 45
+    },
+    {
+     "id": "b24",
+     "box": [
+      2000,
+      3352,
+      2433,
+      3505
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "this week.",
+     "n": 12
+    },
+    {
+     "id": "b25",
+     "box": [
+      2068,
+      4137,
+      2381,
+      4483
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Russian National drink.",
+     "n": 10
+    },
+    {
+     "id": "b26",
+     "box": [
+      2302,
+      4543,
+      2452,
+      4578
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"Fables in",
+     "n": 1
+    },
+    {
+     "id": "b27",
+     "box": [
+      2214,
+      4550,
+      2314,
+      4577
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "modern",
+     "n": 1
+    },
+    {
+     "id": "b28",
+     "box": [
+      2151,
+      4604,
+      2222,
+      4626
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "name.",
+     "n": 1
+    },
+    {
+     "id": "b29",
+     "box": [
+      2885,
+      463,
+      3328,
+      986
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      961
+     ],
+     "first": "Every married woman should write for free",
+     "n": 23
+    },
+    {
+     "id": "b30",
+     "box": [
+      2456,
+      3218,
+      2840,
+      3865
+     ],
+     "clue_lines": 17,
+     "heading": "VERTI",
+     "numbers": [
+      1,
+      2,
+      3,
+      4,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      19,
+      21,
+      63,
+      69,
+      76,
+      77
+     ],
+     "first": "63 Personal possessive pronoun",
+     "n": 26
+    },
+    {
+     "id": "b31",
+     "box": [
+      2743,
+      3982,
+      2963,
+      4068
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SEASON",
+     "n": 5
+    },
+    {
+     "id": "b32",
+     "box": [
+      2770,
+      4308,
+      2860,
+      4350
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "No. 17",
+     "n": 1
+    },
+    {
+     "id": "b33",
+     "box": [
+      2502,
+      4419,
+      3290,
+      4645
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "See Prize List",
+     "n": 2
+    },
+    {
+     "id": "b34",
+     "box": [
+      2949,
+      333,
+      3268,
+      398
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CHILDLESS MARRIAGES",
+     "n": 2
+    },
+    {
+     "id": "b35",
+     "box": [
+      2908,
+      1457,
+      3325,
+      3117
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      20,
+      600
+     ],
+     "first": "STRAIT-TEX",
+     "n": 68
+    },
+    {
+     "id": "b36",
+     "box": [
+      2918,
+      2749,
+      3061,
+      2822
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Mollyglosco",
+     "n": 3
+    },
+    {
+     "id": "b37",
+     "box": [
+      2898,
+      3213,
+      3337,
+      3855
+     ],
+     "clue_lines": 25,
+     "heading": null,
+     "numbers": [
+      25,
+      28,
+      29,
+      31,
+      32,
+      33,
+      36,
+      37,
+      40,
+      41,
+      48,
+      49,
+      51,
+      54,
+      55,
+      57,
+      59,
+      61,
+      62,
+      64,
+      67,
+      72,
+      73,
+      74,
+      75
+     ],
+     "first": "E'orgated fish.",
+     "n": 26
+    },
+    {
+     "id": "b38",
+     "box": [
+      2993,
+      4041,
+      3068,
+      4065
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PLAC",
+     "n": 1
+    }
+   ],
+   "pointers": [],
+   "covered_by_drawn": [
+    {
+     "k": 1,
+     "box": [
+      1727,
+      3649,
+      2320,
+      3870
+     ],
+     "rows": 6,
+     "cols": 12,
+     "from": "answer-layout",
+     "drawn": 0,
+     "share": 1.0
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 4,
+  "filled": 3,
+  "joined": 0,
+  "pointers": 0,
+  "duplicates": 0
+ },
+ "drawn": [
+  "richmond-planet-1925-03-07/0/[[1627, 3553], [2368, 3537], [2368, 4092], [1628, 4107]]/16x15"
+ ],
+ "provenance_only_since": [
+  "sha256:2b2781f17da03f2077d910ce2595b2105dc2f5ffdc61e560903690972b6ab1d0"
+ ]
+}

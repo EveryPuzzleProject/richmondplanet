@@ -1,0 +1,96 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:33:50Z",
+ "inputs": {
+  "readings/1.xd": "sha256:c562f1c59021d0a0ad63f1b0e3c21184b56e97f96badf7f103b80b79417c0721",
+  "readings/2.xd": "sha256:163ba839ac2d4149453f5d94ff030880fc11dae48830da39e53cebfb0d43a213",
+  "compare.json": "sha256:55930509ae311822f81505d4505cb6de6075b7dfc4c193e6a00d8dfec87291e0",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:e7f6f171aeb5882597c9144b493e2098591f0cde7cee5514e07ae853f3a2c053",
+  "trace.json": "sha256:1cdaa75299521525f337f55297e5e02392fd76c7efe0092c4f4176925c314f71"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (3 differences unsettled: reading 1's value stands in)",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "14x14"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": false,
+   "says": "2 square(s) not read ('?')"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "68 clues for 68 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Part of the verb \"to be\".” at A25, D32"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "2 square(s) not read ('?')"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Part of the verb \"to be\".”"
+   }
+  ],
+  "2": [
+   {
+    "code": "squares-known",
+    "ok": false,
+    "says": "2 square(s) not read ('?')"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Part of the verb \"to be\".”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ]
+ }
+}

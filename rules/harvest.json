@@ -1,0 +1,61 @@
+{
+ "format": "harvest-rules/1",
+ "publication": "planet",
+ "note": "The Richmond Planet (Richmond, Virginia), its Saturday crossword on page 6, the 'Tabloid Magazine', 1924-10-18 to 1925-08-15 (blitz formats/issue-folder.md, Rules). One page an issue, saved by hand into richmondplanet-scans (pages.tsv, xword-ocr's folder format; issue keys richmond-planet-<date>).",
+ "scans": {
+  "from": "folder",
+  "key": "richmond-planet-{issue}",
+  "folder": "~/Projects/richmondplanet-scans"
+ },
+ "issue_list": "rules/issues.tsv",
+ "pid": "{pub}{issue}",
+ "keys": [
+  {
+   "where": [
+    "later issue",
+    "same issue"
+   ],
+   "window": 2,
+   "note": "last week's solved grid ('Answer to Last Week's Puzzle') runs beside the new puzzle a week later (README; puzzles.tsv answer_seen). The issue list has only the 39 saved Saturdays, so a window of 2 reaches over one missing week; the pattern fit decides. 1924-10-25 reprints the first puzzle under its own answer (same issue)."
+  }
+ ],
+ "key_pitch": [
+  25,
+  110
+ ],
+ "pattern_fit": "window",
+ "pattern_fit_note": "one page an issue: every page of the window is fitted (a few seconds a puzzle)",
+ "clue_number_column": true,
+ "clue_number_column_note": "the clue numbers are set in a column of their own, which the page OCR reads as lines apart from their text ('18' and 'Afternoon repast'): each number is joined to the line beside it",
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "clue_headings_note": "the lists are headed HORIZONTAL and VERTICAL; 'HORIONTAL' as printed 1925-06-06 to 07-11",
+ "map_clue_pages": true,
+ "map_clue_pages_note": "so a page whose grid the finder misses (a stepped outline, a grid printed faint) is still shown to the map model, which can say 'grid missed'",
+ "scope": {
+  "crossword": {
+   "in": true,
+   "why": "the paper's weekly crossword"
+  },
+  "diagramless": {
+   "in": true,
+   "why": "counted, held for shape"
+  },
+  "cryptic": {
+   "in": true,
+   "why": "the weekly puzzle, whatever its style"
+  },
+  "variety": {
+   "in": false,
+   "why": "not a crossword"
+  }
+ },
+ "ocr": {
+  "tiles": 2,
+  "why": "the clue lists are small newspaper type on a whole page of about 3360x4810 pixels, as on the Afro-American's and the New York World's pages, where whole-page OCR missed most clue lines"
+ },
+ "map_note": "A weekly Black newspaper's page 6, the 'Tabloid Magazine': a serial story, columns, jokes, household hints, advertisements. The crossword: from 1924-11-22 under the standing heading 'Try Your Luck With This Deep One' with a short introduction naming that week's maker; before that, 'CAN YOU SOLVE THIS CROSS-WORD Puzzle?' (1924-10-18), 'OUR SECOND CROSS-WORD PUZZLE.' (11-01), 'BETTER READ QUESTION CAREFULLY' (11-15). One grid with its HORIZONTAL and VERTICAL clue lists (some weeks misprinted 'HORIONTAL'), often continued in the next column. Beside it is last week's solved grid, headed 'ANSWER TO LAST WEEK'S PUZZLE' or similar: an answer grid, the key of the puzzle printed a week before. 1924-10-25 has no new puzzle: it reprints the first one (1924-10-18) under its solved grid. 1925-01-31 has a stepped outline with notches, 1925-02-28 a grid whose black squares form the figures 1925. Some grids print faint or have a bottom row cut. Other grids on the page are rare: advertisements, tables."
+}

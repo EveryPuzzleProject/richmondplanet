@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:36:41Z",
+ "inputs": {
+  "readings/1.xd": "sha256:842b1fd9c64d32120ec8610b0f94f06de54ead599e538d6e9be3f64cd1e6604e",
+  "readings/2.xd": "sha256:887457bf44437e569f455b3a975b8cb6bc772a64637ef2e33f619d1403b58d88",
+  "compare.json": "sha256:be405c73b0bea398d320ab36ebbe13439d7c5b2794d0f2820131cbc9a371a622",
+  "calls.jsonl": "sha256:e54220bad101760479c2b2295b19031c0839c042b65ea2d1cfa2efa8c646b82e",
+  "puzzle.json#pages": "sha256:3df8cd880caaf0385d1a33f46313c63cd6b47dccafc5bdd941b940a5c8b6d477",
+  "trace.json": "sha256:c51a512f28f4add1652f9b4135bea3a6ea59433e890416efa91165c2c09a320b"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (5 differences unsettled: reading 1's value stands in)",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "67 clues for 68 slots; no clue for A4, D39, D42, D53; no slot for A2, D38, D52"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "67 clues for 68 slots; no clue for A4, D39, D42, D53; no slot for A2, D38, D52"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "67 clues for 68 slots; no clue for D42"
+   }
+  ]
+ }
+}

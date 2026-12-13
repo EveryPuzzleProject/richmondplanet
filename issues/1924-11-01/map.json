@@ -1,0 +1,95 @@
+{
+ "format": "issue-map/1",
+ "issue": "1924-11-01",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:38Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 292305,
+ "seconds": 14.8,
+ "usage": {
+  "input": 8,
+  "output": 1083,
+  "cache_read": 249276,
+  "cache_write": 41938
+ },
+ "dollars": 0.2812,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa60a0147e5f795ed.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:62f8fc63578cbef740353d3db5720c3e860773913e937857e8e4d8af165e80bb"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33452,
+   "source": "sha256:94ae9bc268de344d93d0f46b534f23e2b4d6ae9635a91aa22862e8ba427a249b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g2",
+   "kind": "crossword",
+   "title": "OUR SECOND CROSS-WORD PUZZLE.",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b20",
+      "b24",
+      "b23",
+      "b31"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "answer to this puzzle",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Intro b19 says next week's paper prints the answer with a new puzzle. HORIZONTAL starts in b20 and goes on in b24; VERTICAL starts in b23 and goes on in b31. No answer grid for the first puzzle on this page.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "88 of 100 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.945,
+     "share_valid": 0.945,
+     "says": "69 of the grid's 73 clue numbers start OCR lines in the areas named (95%, at least 40%); 69 of the 73 numbers read are start squares of the grid (95%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "the quote is in the OCR of s0-L000"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword on page 6 (Tabloid Magazine); no other grids.",
+ "counts": {
+  "grids": 1,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1
+  }
+ }
+}

@@ -1,0 +1,106 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-01-17",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:41Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 294856,
+ "seconds": 14.2,
+ "usage": {
+  "input": 8,
+  "output": 1259,
+  "cache_read": 250488,
+  "cache_write": 43101
+ },
+ "dollars": 0.2908,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aed721682b87847ca.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:6f80481dc9035486f0c0dbe9632e35ee86ba5e9f6d8f12a9e1e927e3f8a9464c"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33072,
+   "source": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g3",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b26",
+      "b28",
+      "b29",
+      "b31",
+      "b36"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "HORIZONTAL list in b26 then b28 (31-42); VERTICAL starts in b29 (1-5) and continues in the next column, b31 (6-31) and b36 (33-40). By custom the key prints a week later under 'ANSWER TO LAST WEEK'S PUZZLE'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "47 of 60 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.925,
+     "share_valid": 0.925,
+     "says": "37 of the grid's 40 clue numbers start OCR lines in the areas named (92%, at least 40%); 37 of the 40 numbers read are start squares of the grid (92%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Key of the puzzle printed 1925-01-10. Its bottom row sits at the edge of the box, overlapping b37.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One page (page 6, Tabloid Magazine): the week's crossword and last week's solved grid.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

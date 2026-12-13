@@ -1,0 +1,65 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T20:34:27Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:fdfd2acb803b6d2524a8ae0ac07d5502f282a3a81d0dc39a50cb14cb065f8410",
+  "readings/2.xd": "sha256:77959c4fad675ecc29bca61eed64efdcbba0b16577bf874c3a812aa6035ac2c5"
+ },
+ "counts": {
+  "values": 166,
+  "agreed": 164,
+  "differ": 2,
+  "agreement": 0.988,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 121,
+    "agreed": 121
+   },
+   "clue": {
+    "values": 41,
+    "agreed": 41
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "Try Your Luck With This Deep One",
+    "2": null
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "a header one reader did not write: which line is which header is a person's call"
+   }
+  },
+  {
+   "id": "header:Feature",
+   "kind": "header",
+   "values": {
+    "1": null,
+    "2": "Try Your Luck With This Deep One"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "a header one reader did not write: which line is which header is a person's call"
+   }
+  }
+ ]
+}

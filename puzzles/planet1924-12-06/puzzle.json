@@ -1,0 +1,598 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1924-12-06",
+ "publication": "planet",
+ "issue": "1924-12-06",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 14,
+  "rows": 14
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1924-12-06",
+   "scan": "richmond-planet-1924-12-06",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1563,
+    3553,
+    2342,
+    4090
+   ],
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (13x14); bottom row faint, its blacks (if any) not read) stage, record ?): its quad's bounding box, grid s0-L000-g3 14x14",
+   "grid": "s0-L000-g3",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1924-12-06",
+   "scan": "richmond-planet-1924-12-06",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1517,
+    3277,
+    3270,
+    4710
+   ],
+   "area_from": "OCR text blocks b28, b31, b33, b37 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b28",
+    "b31",
+    "b33",
+    "b37"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1924-12-13",
+   "scan": "richmond-planet-1924-12-13",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2594,
+    3792,
+    2977,
+    4190
+   ],
+   "area_from": "the grid finder (s0-L000-g1): 1 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:fac0d2d344647efaa379081144b0ae5d15d93b256b180e7e92fe64ebced2828e",
+  "map_json": "sha256:73051e599668773445d7e899638b33506cbc4a996fd4c4be2ecad260cc04b92c",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "The correct answer will be published next week.",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s0-L000 (best 0.529)"
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1924-12-06/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s0-L000 (best 0.529)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1924-12-13 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:56:52Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s0-L000 (best 0.529)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1924-12-13 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:28:57Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:28:58Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:33:47Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "265 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:33:50Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 61, loose 7, page only 0; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:33:50Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:33:50Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:10:31Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:17:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1924-12-13 leaf 0"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g3 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (13x14); bottom row faint, its blacks (if any) not read) stage, record ?): its quad's bounding box, grid s0-L000-g3 14x14)"
+  },
+  {
+   "at": "2026-12-13T21:47:03Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:58:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key"
+  ],
+  "waits": [
+   "clue:A18: the readings differ (not adjudicated)",
+   "cell:r14c1: reading 1 guessed “?” (key's bottom-left corner faded/missing; no trace of a letter)",
+   "cell:r14c14: reading 1 guessed “?” (key's bottom-right square blank/faded; no trace of a letter)",
+   "cell:r14c1: reading 2 guessed “?” (key's bottom row barely printed; no trace of a letter)",
+   "cell:r14c2: reading 2 guessed “O” (key bottom row barely printed; only a faint fragment of the top of a letter)",
+   "cell:r14c14: reading 2 guessed “?” (key's last square printed blank, no trace of a letter)",
+   "check squares-known: 2 square(s) not read ('?')"
+  ],
+  "solved_not_read": [
+   "cell:r14c2",
+   "cell:r14c3",
+   "cell:r2c12",
+   "clue:D6"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r2c12",
+    "printed": "Q",
+    "meant": "O",
+    "by": "reading 2",
+    "why": "key letter drawn with a tail, looks like Q; TOTAL needs O"
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A18"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r14c1",
+    "reading": 1,
+    "where": "cell r14c1",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "T",
+    "why": "key's bottom-left corner faded/missing; no trace of a letter"
+   },
+   {
+    "value": "cell:r14c14",
+    "reading": 1,
+    "where": "cell r14c14",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "E",
+    "why": "key's bottom-right square blank/faded; no trace of a letter"
+   },
+   {
+    "value": "cell:r14c2",
+    "reading": 1,
+    "where": "cell r14c2",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "only a faint partial mark in the faded bottom row of the key; TOLEDO"
+   },
+   {
+    "value": "cell:r14c3",
+    "reading": 1,
+    "where": "cell r14c3",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "faint partial mark in faded bottom row of key; TOLEDO / PETAL"
+   },
+   {
+    "value": "cell:r13c5",
+    "reading": 1,
+    "where": "cell r13c5",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A",
+    "why": "key prints R (gives RT for 55 Preposition, SHRD for 49 Fish); misprint? for A"
+   },
+   {
+    "value": "cell:r2c12",
+    "reading": 1,
+    "where": "cell r2c12",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Q",
+    "why": "key letter has a tail, reads like Q/a; TOTAL"
+   },
+   {
+    "value": "cell:r9c10",
+    "reading": 1,
+    "where": "cell r9c10",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "&",
+    "why": "smudged in key; TENTHS / TEAS"
+   },
+   {
+    "value": "clue:A24",
+    "reading": 1,
+    "where": "A24",
+    "wrote": "Seaweed.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key gives ALGE; misprint? (alga/algae)"
+   },
+   {
+    "value": "clue:A18",
+    "reading": 1,
+    "where": "A18",
+    "wrote": "Oration,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Oration.",
+    "why": "trailing mark looks like a comma"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 1,
+    "where": "A17",
+    "wrote": "Consumed",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Consumed.",
+    "why": "no period visible after the word"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "Corris L. Prior",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Corrts L. Prior",
+    "why": "name only in a prose credit sentence; worn type"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "puzzle grid bottom row",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key"
+   },
+   {
+    "value": "cell:r14c1",
+    "reading": 2,
+    "where": "cell r14c1",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "T",
+    "why": "key's bottom row barely printed; no trace of a letter"
+   },
+   {
+    "value": "cell:r14c2",
+    "reading": 2,
+    "where": "cell r14c2",
+    "wrote": "O",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "?",
+    "why": "key bottom row barely printed; only a faint fragment of the top of a letter"
+   },
+   {
+    "value": "cell:r14c3",
+    "reading": 2,
+    "where": "cell r14c3",
+    "wrote": "L",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "?",
+    "why": "key bottom row faint; only a vertical stroke visible"
+   },
+   {
+    "value": "cell:r14c14",
+    "reading": 2,
+    "where": "cell r14c14",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "E",
+    "why": "key's last square printed blank, no trace of a letter"
+   },
+   {
+    "value": "cell:r2c12",
+    "reading": 2,
+    "where": "cell r2c12",
+    "wrote": "O",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Q",
+    "why": "key letter drawn with a tail, looks like Q; TOTAL needs O"
+   },
+   {
+    "value": "cell:r13c5",
+    "reading": 2,
+    "where": "cell r13c5",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A",
+    "why": "key prints R where Preposition/Fish (AT/SHAD) want A; misprint?"
+   },
+   {
+    "value": "clue:A24",
+    "reading": 2,
+    "where": "A24",
+    "wrote": "ALGE",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "ALGA",
+    "why": "key prints ALGE for Seaweed; misprint?"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "?OLEDO##SWANE?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "bottom row of the puzzle grid barely printed and smudged at c7-c8; black squares there taken from the key"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "Corris L. Prior",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Corrts",
+    "why": "name given only in the intro text (\"Corris L. Prior made the puzzle\"); i blotted"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "Try Your Luck With This Deep One",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "headline also used over the next week's puzzle, so taken as a feature name, not a title"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 2,
+    "where": "D6",
+    "wrote": "To engrave.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "To angrave.",
+    "why": "first letter of engrave blotted"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 2,
+    "where": "A17",
+    "wrote": "Consumed",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Consumed.",
+    "why": "no period visible after the word"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A18",
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
+   },
+   {
+    "value": "cell:r14c1",
+    "why": "reading 1 guessed “?” (key's bottom-left corner faded/missing; no trace of a letter)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r14c14",
+    "why": "reading 1 guessed “?” (key's bottom-right square blank/faded; no trace of a letter)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r14c1",
+    "why": "reading 2 guessed “?” (key's bottom row barely printed; no trace of a letter)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r14c2",
+    "why": "reading 2 guessed “O” (key bottom row barely printed; only a faint fragment of the top of a letter)",
+    "kind": "guess"
+   },
+   {
+    "value": "cell:r14c14",
+    "why": "reading 2 guessed “?” (key's last square printed blank, no trace of a letter)",
+    "kind": "guess"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c3": 2,
+   "r1c5": 3,
+   "r1c6": 4,
+   "r1c9": 5,
+   "r1c10": 6,
+   "r1c12": 7,
+   "r1c14": 8,
+   "r2c5": 9,
+   "r2c9": 10,
+   "r3c1": 11,
+   "r3c2": 12,
+   "r3c7": 13,
+   "r3c8": 14,
+   "r3c10": 15,
+   "r3c13": 16,
+   "r4c1": 17,
+   "r4c5": 18,
+   "r4c6": 19,
+   "r4c9": 20,
+   "r4c12": 21,
+   "r5c1": 22,
+   "r5c6": 23,
+   "r5c11": 24,
+   "r6c1": 25,
+   "r6c5": 26,
+   "r6c10": 27,
+   "r6c13": 28,
+   "r7c3": 29,
+   "r7c4": 30,
+   "r7c9": 31,
+   "r7c11": 32,
+   "r7c12": 33,
+   "r8c3": 34,
+   "r8c9": 35,
+   "r9c1": 36,
+   "r9c2": 37,
+   "r9c5": 38,
+   "r9c7": 39,
+   "r9c8": 40,
+   "r9c13": 41,
+   "r9c14": 42,
+   "r10c1": 43,
+   "r10c3": 44,
+   "r10c6": 45,
+   "r10c11": 46,
+   "r10c12": 47,
+   "r11c1": 48,
+   "r11c5": 49,
+   "r11c10": 50,
+   "r11c12": 51,
+   "r12c1": 52,
+   "r12c7": 53,
+   "r12c10": 54,
+   "r13c5": 55,
+   "r13c6": 56,
+   "r13c9": 57,
+   "r14c1": 58,
+   "r14c9": 59
+  },
+  "rule_applied": [
+   {
+    "rule": "standing_headings",
+    "name": "Try Your Luck With This Deep One",
+    "said": "Try Your Luck With This Deep One",
+    "as": "Title",
+    "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (19 puzzles), the same each week; the owner decided it is each puzzle's Title (not a standing Feature heading), so readers who wrote it as a Feature are answered by the rule",
+    "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+    "decided": {
+     "by": "owner",
+     "at": "2026-12-13",
+     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+     "question": "Should \"Try Your Luck With This Deep One\" be the Title on all 19 Richmond Planet puzzles that print it, from 1924-11-22 to 1925-08-15?",
+     "words": "yes to both, title on all 19",
+     "note": "the other yes was to a GAMES dev session's question"
+    }
+   }
+  ],
+  "transcription": "sha256:e81b0064736d8232d36627a39018385b5c31d5b0af92338c39b4c22090c73e56",
+  "inputs": {
+   "readings/1.xd": "sha256:c562f1c59021d0a0ad63f1b0e3c21184b56e97f96badf7f103b80b79417c0721",
+   "readings/1.doubts.tsv": "sha256:bc019c7e9cbc91589b0b4109f4053c5afd5ff707c91de85187637b7f1cd98589",
+   "readings/2.xd": "sha256:163ba839ac2d4149453f5d94ff030880fc11dae48830da39e53cebfb0d43a213",
+   "readings/2.doubts.tsv": "sha256:fea72e1c2f9448ea0acf95e377b22ff7a27bf4933d1eb2e442b753ccbc52f492",
+   "compare.json": "sha256:55930509ae311822f81505d4505cb6de6075b7dfc4c193e6a00d8dfec87291e0",
+   "trace.json": "sha256:1cdaa75299521525f337f55297e5e02392fd76c7efe0092c4f4176925c314f71",
+   "checks.json": "sha256:2713db1b2dc8b116f5f72bae9a5ed6a6688283fe9e28a040ae96f1812cad44bb",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:7d31a9be1e4c0d07759016a3da9b3dd7a3b539b1a4bd54515ffb743f6c719264"
+  }
+ },
+ "pages_provenance_only_since": {
+  "sha256:e7f6f171aeb5882597c9144b493e2098591f0cde7cee5514e07ae853f3a2c053": "sha256:ceb17757ccddfb8f300516a689e26e1501685f87452ed93425d049a70cd252fc"
+ }
+}

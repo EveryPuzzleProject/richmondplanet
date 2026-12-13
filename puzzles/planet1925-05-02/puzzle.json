@@ -1,0 +1,105 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1925-05-02",
+ "publication": "planet",
+ "issue": "1925-05-02",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 11,
+  "rows": 10
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1925-05-02",
+   "scan": "richmond-planet-1925-05-02",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1601,
+    3588,
+    2380,
+    4099
+   ],
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder missed; 10 rows printed, the foot may be cut (bottom rule only at the right, bottom row smudged); about 8 mottled blacks at the right and foot read as white) stage, record ?): its quad's bounding box, grid s0-L000-g2 10x11",
+   "grid": "s0-L000-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1925-05-02",
+   "scan": "richmond-planet-1925-05-02",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1560,
+    3132,
+    3209,
+    4551
+   ],
+   "area_from": "OCR text blocks b28, b32, b34, b41 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b28",
+    "b32",
+    "b34",
+    "b41"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:d1b7f980817f6140a520807a7dbca3d75a8865a9600c26894bb2292b6a1d4be6",
+  "map_json": "sha256:4f3b0bb964aa255716e607c23493e32d60af25142401a9ac9b3c7f500d04bb51",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [
+   "numbers-fit: 33 of the grid's 36 clue numbers start OCR lines in the areas named (92%, at least 40%); 33 of the 40 numbers read are start squares of the grid (82%, at least 90%)"
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "none",
+   "pairing_json": "issues/1925-05-02/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-13T19:56:53Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 33 of the grid's 36 clue numbers start OCR lines in the areas named (92%, at least 40%); 33 of the 40 numbers read are start squares of the grid (82%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-13T21:17:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g2 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder missed; 10 rows printed, the foot may be cut (bottom rule only at the right, bottom row smudged); about 8 mottled blacks at the right and foot read as white) stage, record ?): its quad's bounding box, grid s0-L000-g2 10x11)"
+  }
+ ],
+ "pages_provenance_only_since": {
+  "sha256:cdfd89e22cfc9cec2e98d442dc9aaa8b09b30628764476fa503149a2eda3f8d5": "sha256:252d4c3568f0caffd79f21068ea9d0f3d05dea495ccb296c2ba361b449494c9b"
+ }
+}

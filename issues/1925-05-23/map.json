@@ -1,0 +1,120 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-05-23",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:49Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 295349,
+ "seconds": 15.6,
+ "usage": {
+  "input": 8,
+  "output": 1454,
+  "cache_read": 250579,
+  "cache_write": 43308
+ },
+ "dollars": 0.2958,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-abe347e9dab414881.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:ccb2a9db962bb8508f85bc008304ed9bb1b842f6613d2659079a1604d9ba4110"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33452,
+   "source": "sha256:406cc48f86e335cd65cd7286e1863045dd2b0875c199a65d1cb2589661252e8a"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g4",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b25",
+      "b28",
+      "b31",
+      "b37"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Maker named in the introduction (By Margaret Heylmun). HORIZONTAL in b25 and top of b28; VERTICAL starts at bottom of b28 and continues in b31 and b37 (next column). Answer presumably printed next week under 'ANSWER TO LAST WEEK'S PUZZLE'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "59 of 71 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.848,
+     "share_valid": 0.528,
+     "says": "28 of the grid's 33 clue numbers start OCR lines in the areas named (85%, at least 40%); 28 of the 53 numbers read are start squares of the grid (53%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S",
+    "title": ""
+   },
+   "notes": "Key of the previous week's (1925-05-16) puzzle. Box misses the top row(s); g3 covers its upper part.",
+   "checks": [],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g3",
+   "kind": "other",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Not a separate grid: an overlapping partial detection of the top of the same answer grid as g2 (ANSWER TO LAST WEEK'S PUZZLE).",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (g4) with its clues, plus last week's answer grid detected as two overlapping boxes (g2, g3).",
+ "counts": {
+  "grids": 3,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1,
+   "other": 1
+  }
+ }
+}

@@ -1,0 +1,61 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/2",
+ "issue": "1925-05-02",
+ "made": "2026-12-13T21:46:35Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "planet1925-05-02",
+   "title": "Try Your Luck With This Deep One",
+   "size": "10x11",
+   "rule": [
+    "later issue",
+    "same issue"
+   ],
+   "window": [
+    "1925-05-02",
+    "1925-05-16",
+    "1925-05-23"
+   ],
+   "candidates": [],
+   "decision": "none",
+   "nearest": {
+    "issue": "1925-05-02",
+    "scan": "richmond-planet-1925-05-02",
+    "leaf": 0,
+    "box": [
+     2690,
+     3907,
+     3078,
+     4304
+    ],
+    "key": "s0-L000-g1",
+    "mismatches": 29,
+    "limit": 13,
+    "from": "answer-layout"
+   },
+   "not_saved": [
+    "1925-05-09"
+   ]
+  }
+ ],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "unsolved": 0,
+  "choose": 0,
+  "none": 1
+ },
+ "inputs": {
+  "1925-05-02/count.json": "sha256:b0dbd1737f29844f20c1f6fadeda10111bedbb9daa7a6e41813fad1fdfd25a3d",
+  "1925-05-16/count.json": "sha256:8635e926ebb23e52c34657090851b1f05c199ea1c02078ac83033c8a751a8b66",
+  "1925-05-23/count.json": "sha256:f715acc81a370cda9b28c26d39427bddb1ce864db8b1b5786bfc3521cd4eacff",
+  "1925-05-02/pages.json": "sha256:d1b7f980817f6140a520807a7dbca3d75a8865a9600c26894bb2292b6a1d4be6",
+  "1925-05-16/pages.json": "sha256:86c47eeed2a9a942fdd0dc7f9eb6294daa1d88dbf370db00f1f5a56530e971a3",
+  "1925-05-23/pages.json": "sha256:ccb2a9db962bb8508f85bc008304ed9bb1b842f6613d2659079a1604d9ba4110",
+  "rules/harvest.json": "sha256:957458f235a84b683ea754b0abfdb23cfa287547f0f2f39d1e0487a40f2b70cc",
+  "rules/pins.tsv": "none"
+ }
+}

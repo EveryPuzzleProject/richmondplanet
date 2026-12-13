@@ -1,0 +1,87 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1924-11-15",
+ "publication": "planet",
+ "made": "2026-12-13T19:31:51Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:870bf91eb9c95d292b924195f1273aeac79437af349c0bf2f15221ba4e370aad",
+  "map.json": "sha256:480eecf209ee58f51af45cc7090744822ada965a8d4b9792d5bdacbe7df70eca"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "planet1924-11-15",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "BETTER READ QUESTION CAREFULLY",
+   "grid": "s0-L000-g2",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "10x10",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "solution-quote: not found in the OCR of s0-L000 (best 0.548)"
+   ],
+   "solution_pointer": {
+    "quote": "The answer to this puzzle and a new puzzle will be printed next week.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Intro (b20) credits Pincus Hertz. HORIZONTAL list in b21, VERTICAL in b24; Pointer's last words print faintly.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g1",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1924-11-15",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2689,
+    3751,
+    3056,
+    4167
+   ],
+   "rows": 9,
+   "cols": 13,
+   "filled": true,
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

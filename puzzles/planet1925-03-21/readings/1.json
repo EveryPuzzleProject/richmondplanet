@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:8ade0768822990564bcf87c77d32df2eae0e3dba237fc1d5371df8a20b2d3611",
+  "s2-leaf0000": "sha256:e1e92f01be9aeef814fc2293ee2aa4e2edb340a3830f7c120715cb7fe2db3841"
+ },
+ "tokens": 1342584,
+ "seconds": 100.4,
+ "made": "2026-12-13T20:29:12Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6b8655d3165735871164be86ba1e61f8a527c8314e9f1c94a02d0b3c71d4e2bf",
+ "doubts": "sha256:b7b0319ac9c4e73d6e09a79cde9ff8d42d5cdca91424f3fae92c9c0a2119dcc1",
+ "notes": "# Notes\n\nGRID: 13x13 (across by down).\n\n- Puzzle: \"Try Your Luck With This Deep One\", By Walter R. Barnes, Richmond Planet page (leaf0000), with HORIZONTAL and VERTICAL clue lists beside and below the grid.\n- The printed diagram shows only 12 rows: the bottom row (which holds 53 and 54 Across) is not printed / cut off below row 12. The 13x13 grid and row 13 (EDGES###LAYER, black squares in columns 6-8, symmetric with row 1) come from the answer key.\n- Answer key: \"Answer to Last Week's Puzzle\" on s2-leaf0000 (the one outlined). It is this puzzle's: its black-square pattern matches the diagram's 12 printed rows exactly and its words fit the clues (PRIDE/Vanity, START/Begin, SEEDER/Machine to sow with, EDGES/Margin (plural), LAYER/Stratum).\n- No circled or shaded letter squares. The shaded patch at the left of rows 6-8 is the black squares printed with a dirty/mottled texture.\n- Leader dots after clues 6, 17 and 18 Across were left out (see doubts).\n- Every grid word has a printed clue.\n\nSELF-CHECK: script over out.xd: 13 rows all 13 wide; 64 slots by standard numbering (32 across, 32 down), 64 clues, every clue number matches a slot, no slot without a clue; every answer filled from the grid so lengths match.\n",
+ "usage": {
+  "input": 32,
+  "output": 10092,
+  "cache_read": 1269795,
+  "cache_write": 62665
+ },
+ "dollars": 0.7693,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af8a5430c2abb0aa7.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,105 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-04-25",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:47Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 293123,
+ "seconds": 12.2,
+ "usage": {
+  "input": 8,
+  "output": 1141,
+  "cache_read": 249742,
+  "cache_write": 42232
+ },
+ "dollars": 0.284,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a0edc64714890b477.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:215a6439b1903be9c54f5c377452e1eb1cd2b1da2d25a1f79b45b2f75b914e1a"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33445,
+   "source": "sha256:aebf416e982755fed180d0175825b33e619f23c8424d94dc4791fc570281a4bd"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g3",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b24",
+      "b27",
+      "b29",
+      "b35"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "b23 is the introduction naming this week's maker. HORIZONTAL starts in b24 and ends in b27 (top of the next column); VERTICAL starts in b29 and goes on in b35. Solution presumably in next week's issue (not stated).",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "34 of 60 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.886,
+     "share_valid": 0.969,
+     "says": "31 of the grid's 35 clue numbers start OCR lines in the areas named (89%, at least 40%); 31 of the 32 numbers read are start squares of the grid (97%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "clues": [],
+   "continuation": [],
+   "notes": "Key of the puzzle printed in the 1925-04-18 issue. Printed small.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One new crossword and last week's answer grid on page 6 (Tabloid Magazine).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

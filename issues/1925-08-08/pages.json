@@ -1,0 +1,797 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-08-08",
+ "publication": "planet",
+ "made": "2026-12-13T21:17:29Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1925-08-08",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:5afd1728e183869435905ce7b5a9da1a70cb2929aa00e6d184a4e9d8304af9af",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1925-08-08",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3424,
+    4772
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:2dd14abc4d8b189a4175d6ef9422a6257915f80397a20a0b88dd92d0a94631b0"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:ec86297ee1e670b4bca222617ef496f9d12bb3fb70c123ecdb70ff3a60c310e5"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:8c437018193bd060faac8f0a52fefbc3f194d6f1516cb7b6d36a69b94591fbb5"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:8c437018193bd060faac8f0a52fefbc3f194d6f1516cb7b6d36a69b94591fbb5"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      2636,
+      3847,
+      2790,
+      4191
+     ],
+     "quad": [
+      [
+       2636.5,
+       3847.7
+      ],
+      [
+       2789.6,
+       3847.2
+      ],
+      [
+       2780.2,
+       4190.1
+      ],
+      [
+       2635.7,
+       4190.9
+      ]
+     ],
+     "rows": 11,
+     "cols": 5,
+     "filled": true,
+     "cells": [
+      "....#",
+      "...#.",
+      ".....",
+      ".#...",
+      "#.#..",
+      ".....",
+      ".####",
+      ".....",
+      "#.#..",
+      ".#...",
+      "....."
+     ],
+     "pitch": 30.0,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g3",
+     "box": [
+      2870,
+      3882,
+      2965,
+      4221
+     ],
+     "quad": [
+      [
+       2872.2,
+       3883.6
+      ],
+      [
+       2964.6,
+       3881.7
+      ],
+      [
+       2960.4,
+       4221.0
+      ],
+      [
+       2870.0,
+       4220.1
+      ]
+     ],
+     "rows": 11,
+     "cols": 3,
+     "filled": true,
+     "cells": [
+      "...",
+      "...",
+      "...",
+      "..#",
+      "...",
+      "###",
+      "...",
+      "..#",
+      "...",
+      "...",
+      "..."
+     ],
+     "pitch": 31.8,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g4",
+     "box": [
+      1552,
+      3636,
+      2331,
+      4202
+     ],
+     "quad": [
+      [
+       1552.0,
+       3647.9
+      ],
+      [
+       2326.8,
+       3635.9
+      ],
+      [
+       2330.8,
+       4188.6
+      ],
+      [
+       1555.0,
+       4201.5
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      ".............",
+      ".............",
+      ".........#...",
+      "..........#..",
+      "...........#.",
+      ".............",
+      "............#",
+      ".............",
+      "...........#.",
+      ".............",
+      ".............",
+      ".............",
+      "............."
+     ],
+     "pitch": 51.0,
+     "from": "drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (13x10); blacks printed grey and mottled, nearly all read as white (only 6 read))"
+    }
+   ],
+   "lines": 732,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      202,
+      674,
+      1462,
+      2582
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HELPS",
+     "n": 107
+    },
+    {
+     "id": "b2",
+     "box": [
+      209,
+      1193,
+      626,
+      2641
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      13
+     ],
+     "first": "By Arthur Brisbane",
+     "n": 53
+    },
+    {
+     "id": "b3",
+     "box": [
+      204,
+      3565,
+      994,
+      3765
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "picturei the plot in Arlington National Cemetery where",
+     "n": 11
+    },
+    {
+     "id": "b4",
+     "box": [
+      200,
+      4361,
+      602,
+      4592
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AUTOTER",
+     "n": 9
+    },
+    {
+     "id": "b5",
+     "box": [
+      430,
+      433,
+      1263,
+      558
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Magazine",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      438,
+      2815,
+      902,
+      2856
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Great Commoner Now Rests",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      367,
+      2822,
+      445,
+      2854
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "here",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      624,
+      4421,
+      1022,
+      4591
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "J. E. Barnard wealthy London",
+     "n": 7
+    },
+    {
+     "id": "b9",
+     "box": [
+      1265,
+      248,
+      1847,
+      299
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THE RICHMOND PLANET, RICHM",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      1059,
+      1919,
+      1439,
+      2343
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BOY",
+     "n": 10
+    },
+    {
+     "id": "b11",
+     "box": [
+      1132,
+      2819,
+      1391,
+      2860
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "In 1,574 Games",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      1051,
+      3719,
+      1460,
+      3958
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "White",
+     "n": 9
+    },
+    {
+     "id": "b13",
+     "box": [
+      1051,
+      4449,
+      1448,
+      4599
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"Buck\" McNeil, dockmaster",
+     "n": 6
+    },
+    {
+     "id": "b14",
+     "box": [
+      1778,
+      336,
+      2794,
+      3094
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "mm29mm.n",
+     "n": 134
+    },
+    {
+     "id": "b15",
+     "box": [
+      1562,
+      377,
+      1847,
+      596
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TheSKEL",
+     "n": 3
+    },
+    {
+     "id": "b16",
+     "box": [
+      1819,
+      643,
+      2369,
+      1398
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "1925 by NEA. Service Inc.",
+     "n": 25
+    },
+    {
+     "id": "b17",
+     "box": [
+      1554,
+      698,
+      1969,
+      3096
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BEGIN HERE TODAY",
+     "n": 87
+    },
+    {
+     "id": "b18",
+     "box": [
+      1575,
+      3222,
+      2321,
+      3303
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Try Your Luck With This Deep One",
+     "n": 1
+    },
+    {
+     "id": "b19",
+     "box": [
+      1512,
+      3408,
+      2381,
+      3590
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "This cross-word puzzle wa",
+     "n": 7
+    },
+    {
+     "id": "b20",
+     "box": [
+      1647,
+      4265,
+      1794,
+      4297
+     ],
+     "clue_lines": 0,
+     "heading": "VERTI",
+     "numbers": [],
+     "first": "VERTICAL.",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      1824,
+      4281,
+      1936,
+      4332
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "bcb.d",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      1517,
+      4365,
+      1856,
+      4594
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      4,
+      5,
+      7
+     ],
+     "first": "hanges.",
+     "n": 9
+    },
+    {
+     "id": "b23",
+     "box": [
+      1945,
+      4264,
+      2298,
+      4591
+     ],
+     "clue_lines": 12,
+     "heading": null,
+     "numbers": [
+      10,
+      13,
+      16,
+      17,
+      20,
+      21,
+      23,
+      25,
+      27,
+      28,
+      29,
+      31
+     ],
+     "first": "10. Laden.",
+     "n": 13
+    },
+    {
+     "id": "b24",
+     "box": [
+      2383,
+      3190,
+      2822,
+      3535
+     ],
+     "clue_lines": 12,
+     "heading": null,
+     "numbers": [
+      34,
+      36,
+      38,
+      40,
+      41,
+      43,
+      45,
+      47,
+      49,
+      51,
+      53,
+      55
+     ],
+     "first": "34. French painter who founded",
+     "n": 14
+    },
+    {
+     "id": "b25",
+     "box": [
+      2383,
+      3550,
+      3265,
+      4004
+     ],
+     "clue_lines": 2,
+     "heading": "HORIZ",
+     "numbers": [
+      1,
+      6
+     ],
+     "first": "HORiZONTAL.",
+     "n": 16
+    },
+    {
+     "id": "b26",
+     "box": [
+      2431,
+      4371,
+      3216,
+      4580
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Patronize Our",
+     "n": 2
+    },
+    {
+     "id": "b27",
+     "box": [
+      2849,
+      710,
+      3266,
+      2372
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      20,
+      600
+     ],
+     "first": "STRAIT-TEX",
+     "n": 74
+    },
+    {
+     "id": "b28",
+     "box": [
+      2834,
+      2474,
+      3252,
+      2733
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "KNOXIT",
+     "n": 6
+    },
+    {
+     "id": "b29",
+     "box": [
+      2827,
+      2819,
+      3263,
+      3663
+     ],
+     "clue_lines": 31,
+     "heading": null,
+     "numbers": [
+      11,
+      12,
+      14,
+      15,
+      16,
+      19,
+      20,
+      22,
+      23,
+      24,
+      26,
+      28,
+      30,
+      32,
+      33,
+      34,
+      35,
+      37,
+      39,
+      41,
+      42,
+      44,
+      47,
+      48,
+      50,
+      51,
+      52,
+      54,
+      55,
+      56,
+      57
+     ],
+     "first": "11. Not fat.",
+     "n": 34
+    },
+    {
+     "id": "b30",
+     "box": [
+      2967,
+      4016,
+      2995,
+      4036
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "A",
+     "n": 1
+    },
+    {
+     "id": "b31",
+     "box": [
+      2840,
+      4134,
+      2872,
+      4247
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "R",
+     "n": 4
+    },
+    {
+     "id": "b32",
+     "box": [
+      2964,
+      4165,
+      3017,
+      4246
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "E",
+     "n": 3
+    },
+    {
+     "id": "b33",
+     "box": [
+      2781,
+      4224,
+      2808,
+      4245
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "N",
+     "n": 1
+    },
+    {
+     "id": "b34",
+     "box": [
+      2901,
+      4224,
+      2931,
+      4245
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "E",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWER TO LAST WEEK'S",
+     "line": "ANSWER TO LAST WEEK'S PUZZLE",
+     "box": [
+      2383,
+      3723,
+      3265,
+      3795
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ],
+   "covered_by_drawn": [
+    {
+     "k": 0,
+     "box": [
+      1730,
+      3637,
+      2331,
+      4201
+     ],
+     "rows": 13,
+     "cols": 10,
+     "from": "answer-layout",
+     "drawn": 0,
+     "share": 1.0
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 3,
+  "filled": 2,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ },
+ "drawn": [
+  "richmond-planet-1925-08-08/0/[[1552, 3647], [2328, 3635], [2332, 4185], [1555, 4198]]/13x13"
+ ],
+ "provenance_only_since": [
+  "sha256:afed29144d810606a352cb1da08f0899e10365e768a9dd08a1fa6311c2176064"
+ ]
+}

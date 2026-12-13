@@ -1,0 +1,86 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-02-28",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:53Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:6ecf56063100532f30158392825f458d843b8e0eb9c085caa4e773e5c880796b",
+  "map.json": "sha256:00ae870138e32c5db5846a2cf6c77b21ce0040757edd5f5111856dd0fd7b105a"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "planet1925-02-28",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "Try Your Luck With This Deep One",
+   "grid": "s0-L000-g4",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "18x20",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 70 of the grid's 77 clue numbers start OCR lines in the areas named (91%, at least 40%); 70 of the 82 numbers read are start squares of the grid (85%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Puzzle No. 17 by 'Great Bend'; black squares form the figures 1925. HORIZONTAL clues run b19, b20, top of b21; VERTICAL clues in b21 then b25. Answer presumably in next week's issue (not said).",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g3",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1925-02-28",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2862,
+    3879,
+    3008,
+    4004
+   ],
+   "rows": 4,
+   "cols": 5,
+   "filled": true,
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S",
+    "title": "No. 16"
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

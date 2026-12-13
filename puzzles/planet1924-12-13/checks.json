@@ -1,0 +1,96 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:33:53Z",
+ "inputs": {
+  "readings/1.xd": "sha256:0030cdc2d540c339b0f68944813e07af1af5056a24e751e6c86b1b2c46a39fec",
+  "readings/2.xd": "sha256:87e629f2b0dddc6dd171e88e621bebf94e963416a505cc302787108ddfc399fb",
+  "compare.json": "sha256:e96ef7840ba9c190eaad4db89665ddabadefc2ecff2a19e565199853188c76bc",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:f87c62b73f3bf7f0de9769e96c9a7072db37f74eeee28a5ae0844a894a1a37d8",
+  "trace.json": "sha256:8623a87fa10dbdc46fb3d438d7cc1e894bd3e521271f7a6deb466ea3026352d5"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (6 differences unsettled: reading 1's value stands in)",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "72 clues for 73 slots; no clue for A37, D31; no slot for D32"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A single unit.” at A29, D58"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "72 clues for 73 slots; no clue for A37, D31; no slot for D32"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A single unit.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "73 clues for 73 slots; no clue for D31; no slot for D32"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A single unit.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ]
+ }
+}

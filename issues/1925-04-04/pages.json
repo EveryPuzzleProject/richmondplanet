@@ -1,0 +1,650 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-04-04",
+ "publication": "planet",
+ "made": "2026-12-13T21:17:29Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1925-04-04",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:b4c54d9f45b191416eb6a2eb57d31f255c5b7b63d4162bffb8fee4028a2187fa",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1925-04-04",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3447,
+    4733
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:b332146da55de3199c14e29c6f01e58f39e7cc63071a08caaf5d04638dc748f1"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:435a81bb0ef9e3f75d7ba85eb506df9ce1a8e3ab0aaafdd2db2b5e72d85eb6e8"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:cd11452ccb3be00c062dd57a56610dff609017fac126f5dffe8487423d867f39"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:cd11452ccb3be00c062dd57a56610dff609017fac126f5dffe8487423d867f39"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      2880,
+      4085,
+      3215,
+      4501
+     ],
+     "quad": [
+      [
+       2879.9,
+       4095.4
+      ],
+      [
+       3210.2,
+       4085.0
+      ],
+      [
+       3214.9,
+       4489.7
+      ],
+      [
+       2885.0,
+       4500.7
+      ]
+     ],
+     "rows": 13,
+     "cols": 11,
+     "filled": true,
+     "cells": [
+      "......#....",
+      ".....#.#...",
+      "....#...#..",
+      "...........",
+      "..##.....##",
+      ".#...#.#...",
+      "#.....#....",
+      ".#...#.#...",
+      "..##.....##",
+      "...........",
+      "....#...#..",
+      ".....#.#...",
+      "#.....#...."
+     ],
+     "pitch": 28.0,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g3",
+     "box": [
+      1598,
+      3418,
+      2365,
+      3973
+     ],
+     "quad": [
+      [
+       1598.0,
+       3421.9
+      ],
+      [
+       2364.8,
+       3417.9
+      ],
+      [
+       2364.8,
+       3967.3
+      ],
+      [
+       1598.0,
+       3973.2
+      ]
+     ],
+     "rows": 15,
+     "cols": 15,
+     "filled": false,
+     "cells": [
+      "#....#####....#",
+      ".#....###....#.",
+      "..#....#....#..",
+      "...#.......#...",
+      "....#.....#....",
+      "#....#...#....#",
+      "##.....#.....##",
+      "###...###...###",
+      "##.....#.....##",
+      "#....#...#....#",
+      "....#.....#....",
+      "...#.......#...",
+      ".......#....#..",
+      ".#....###....#.",
+      "#....#..##....#"
+     ],
+     "pitch": 44.2,
+     "from": "drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (14x13); one or two mottled blacks near the bottom read as white)"
+    }
+   ],
+   "lines": 891,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      233,
+      222,
+      301,
+      263
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "S1A",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      454,
+      386,
+      1297,
+      522
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Magazine",
+     "n": 1
+    },
+    {
+     "id": "b3",
+     "box": [
+      526,
+      631,
+      821,
+      707
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HILARITIES",
+     "n": 1
+    },
+    {
+     "id": "b4",
+     "box": [
+      272,
+      632,
+      438,
+      716
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HINTS",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      229,
+      792,
+      1066,
+      2554
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "rection, then turn around and go",
+     "n": 124
+    },
+    {
+     "id": "b6",
+     "box": [
+      235,
+      804,
+      638,
+      929
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "This Week",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      363,
+      2753,
+      865,
+      2807
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Food For Tornado Sufferers",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      244,
+      4350,
+      1040,
+      4536
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Throughout the Illinois-Indiana districts where the great to",
+     "n": 7
+    },
+    {
+     "id": "b9",
+     "box": [
+      894,
+      627,
+      1220,
+      704
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HAPPENINGS",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      1072,
+      1359,
+      1471,
+      2391
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Poem",
+     "n": 38
+    },
+    {
+     "id": "b11",
+     "box": [
+      1295,
+      625,
+      1473,
+      701
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HELPS",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      1091,
+      791,
+      1460,
+      970
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Jedge'sJosh",
+     "n": 3
+    },
+    {
+     "id": "b13",
+     "box": [
+      1105,
+      2512,
+      1133,
+      2545
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "C",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      1143,
+      2754,
+      1430,
+      2798
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Minnesota Honors",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      1094,
+      3566,
+      1492,
+      3702
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Mrs. R. L. Lord, of the Wells",
+     "n": 5
+    },
+    {
+     "id": "b16",
+     "box": [
+      1147,
+      4457,
+      1426,
+      4523
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "John G. Sargent",
+     "n": 2
+    },
+    {
+     "id": "b17",
+     "box": [
+      1585,
+      193,
+      2400,
+      1396
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PLANET, RICHMOND, VIRGINIA",
+     "n": 38
+    },
+    {
+     "id": "b18",
+     "box": [
+      1592,
+      659,
+      2601,
+      3056
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      1
+     ],
+     "first": "BECIN HK TODAY",
+     "n": 163
+    },
+    {
+     "id": "b19",
+     "box": [
+      1551,
+      3124,
+      2424,
+      3393
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Try Your Luck With This Deep One",
+     "n": 8
+    },
+    {
+     "id": "b20",
+     "box": [
+      1543,
+      4013,
+      1980,
+      4563
+     ],
+     "clue_lines": 9,
+     "heading": "HORIZ",
+     "numbers": [
+      6,
+      11,
+      13,
+      15,
+      17,
+      18,
+      19,
+      23,
+      24
+     ],
+     "first": "HORIZONTAL",
+     "n": 21
+    },
+    {
+     "id": "b21",
+     "box": [
+      1972,
+      3123,
+      2873,
+      4557
+     ],
+     "clue_lines": 36,
+     "heading": "VERTI",
+     "numbers": [
+      2,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      11,
+      14,
+      16,
+      17,
+      26,
+      27,
+      28,
+      30,
+      31,
+      32,
+      34,
+      36,
+      37,
+      38,
+      40,
+      45,
+      47,
+      48,
+      50,
+      53,
+      55,
+      57,
+      60,
+      61,
+      62,
+      65
+     ],
+     "first": "What Mřs. Baba called Mr. Baba",
+     "n": 85
+    },
+    {
+     "id": "b22",
+     "box": [
+      2391,
+      308,
+      2817,
+      3025
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "bo all",
+     "n": 120
+    },
+    {
+     "id": "b23",
+     "box": [
+      2855,
+      254,
+      3297,
+      723
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "READ NEW SERIA",
+     "n": 5
+    },
+    {
+     "id": "b24",
+     "box": [
+      2880,
+      1183,
+      3295,
+      2841
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      20,
+      600
+     ],
+     "first": "STRAIT-TEX",
+     "n": 74
+    },
+    {
+     "id": "b25",
+     "box": [
+      2860,
+      2950,
+      3304,
+      4024
+     ],
+     "clue_lines": 26,
+     "heading": null,
+     "numbers": [
+      20,
+      22,
+      23,
+      25,
+      27,
+      29,
+      31,
+      33,
+      35,
+      38,
+      39,
+      40,
+      41,
+      42,
+      44,
+      46,
+      47,
+      48,
+      49,
+      51,
+      53,
+      54,
+      57,
+      59,
+      61,
+      63
+     ],
+     "first": "25 Neglect of an obligation.",
+     "n": 43
+    },
+    {
+     "id": "b26",
+     "box": [
+      3212,
+      4210,
+      3245,
+      4238
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "N",
+     "n": 1
+    },
+    {
+     "id": "b27",
+     "box": [
+      3213,
+      4337,
+      3241,
+      4366
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "U",
+     "n": 1
+    }
+   ],
+   "pointers": [],
+   "covered_by_drawn": [
+    {
+     "k": 0,
+     "box": [
+      1591,
+      3450,
+      2261,
+      3980
+     ],
+     "rows": 14,
+     "cols": 13,
+     "from": "answer-layout",
+     "drawn": 0,
+     "share": 0.976
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 0,
+  "duplicates": 0
+ },
+ "drawn": [
+  "richmond-planet-1925-04-04/0/[[1598, 3418], [2368, 3414], [2368, 3968], [1598, 3974]]/15x15"
+ ],
+ "provenance_only_since": [
+  "sha256:0ae74c26f51a5c634851c583ef961df9bd1b41d73379ea8bf9f7a65483da2609"
+ ]
+}

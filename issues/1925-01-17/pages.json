@@ -1,0 +1,823 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-01-17",
+ "publication": "planet",
+ "made": "2026-12-13T21:17:28Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1925-01-17",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:1c90cce3f4a576a1f58fda096324fc34e08ac980970647136dedb3c91fc4abe7",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1925-01-17",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3376,
+    4838
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:6f58ca3eb30f990435a20e0ca4ee07ac2c5394623b84e358c46617c2e734d62d"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:d995e5a76f0852de8a30af57fb0e70d17ff2b43147e3a940a4aca64f7eb98f0c"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:d995e5a76f0852de8a30af57fb0e70d17ff2b43147e3a940a4aca64f7eb98f0c"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      2613,
+      3810,
+      3000,
+      4186
+     ],
+     "quad": [
+      [
+       2615.2,
+       3815.8
+      ],
+      [
+       2999.3,
+       3810.2
+      ],
+      [
+       2999.8,
+       4180.8
+      ],
+      [
+       2613.2,
+       4186.3
+      ]
+     ],
+     "rows": 10,
+     "cols": 11,
+     "filled": true,
+     "cells": [
+      "..#.....#..",
+      "....###....",
+      "#.#.....#.#",
+      "...#...#...",
+      ".#..#.#..#.",
+      ".#...#...#.",
+      ".#..#.#..#.",
+      "...#...#...",
+      "#.#.....#.#",
+      "....###...."
+     ],
+     "pitch": 36.0,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g3",
+     "box": [
+      1527,
+      3515,
+      2306,
+      4086
+     ],
+     "quad": [
+      [
+       1527.0,
+       3530.0
+      ],
+      [
+       2306.5,
+       3515.0
+      ],
+      [
+       2306.5,
+       4070.5
+      ],
+      [
+       1527.0,
+       4085.5
+      ]
+     ],
+     "rows": 11,
+     "cols": 11,
+     "filled": false,
+     "cells": [
+      ".....#.....",
+      "...#...#...",
+      "..#.....#..",
+      ".#...#...#.",
+      "....#.#....",
+      "#..........",
+      "....#.#....",
+      ".#...#...#.",
+      "..#.....#..",
+      "...#...#...",
+      "..........."
+     ],
+     "pitch": 61.0,
+     "from": "drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (10x8); grid slightly rotated; bottom row faint, its left half not printed (bottom-left corner placed by pitch); one mottled black (row 6, right edge) read as white)"
+    }
+   ],
+   "lines": 880,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      166,
+      291,
+      243,
+      338
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SIX",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      193,
+      872,
+      597,
+      994
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "This Week",
+     "n": 1
+    },
+    {
+     "id": "b3",
+     "box": [
+      187,
+      1210,
+      611,
+      2663
+     ],
+     "clue_lines": 4,
+     "heading": null,
+     "numbers": [
+      450,
+      500,
+      700
+     ],
+     "first": "By Arthur Brisbane",
+     "n": 52
+    },
+    {
+     "id": "b4",
+     "box": [
+      163,
+      3487,
+      568,
+      3785
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AUTOCASTER",
+     "n": 10
+    },
+    {
+     "id": "b5",
+     "box": [
+      161,
+      4461,
+      575,
+      4608
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Calliher, head of the",
+     "n": 10
+    },
+    {
+     "id": "b6",
+     "box": [
+      395,
+      463,
+      1236,
+      587
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Magazine",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      466,
+      704,
+      761,
+      779
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HILARITIES",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      210,
+      707,
+      378,
+      786
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HINTS",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      421,
+      2831,
+      518,
+      2868
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Ceurt",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      585,
+      3472,
+      990,
+      3779
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Mrs. Mary Clark of Indianapolis",
+     "n": 13
+    },
+    {
+     "id": "b11",
+     "box": [
+      590,
+      4401,
+      992,
+      4614
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      0
+     ],
+     "first": "E. Clemental, French Minister of",
+     "n": 9
+    },
+    {
+     "id": "b12",
+     "box": [
+      835,
+      698,
+      1160,
+      775
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HAPPENINGS",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      614,
+      874,
+      1027,
+      2653
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The British, creators of the",
+     "n": 72
+    },
+    {
+     "id": "b14",
+     "box": [
+      647,
+      2829,
+      930,
+      2870
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Rides Cowcatcher",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      1009,
+      4307,
+      1410,
+      4610
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "F. D. 5et of",
+     "n": 22
+    },
+    {
+     "id": "b16",
+     "box": [
+      1265,
+      273,
+      1822,
+      325
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THE RICHMOND PLANET, RIUHI",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      1235,
+      695,
+      1413,
+      769
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HELPS",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      1024,
+      849,
+      1427,
+      1826
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Poem",
+     "n": 35
+    },
+    {
+     "id": "b19",
+     "box": [
+      1047,
+      2037,
+      1424,
+      2264
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "theJedge's Josh",
+     "n": 5
+    },
+    {
+     "id": "b20",
+     "box": [
+      1050,
+      2824,
+      1372,
+      2865
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"Boar's Nest\" Again",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      1552,
+      270,
+      2112,
+      323
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PLANET, RIUHMOND, VIRGINLA",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      1556,
+      380,
+      1822,
+      549
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The",
+     "n": 1
+    },
+    {
+     "id": "b23",
+     "box": [
+      1549,
+      498,
+      2352,
+      3110
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "WRECK",
+     "n": 154
+    },
+    {
+     "id": "b24",
+     "box": [
+      1493,
+      3219,
+      2354,
+      3479
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "9se",
+     "n": 7
+    },
+    {
+     "id": "b25",
+     "box": [
+      1613,
+      4132,
+      1789,
+      4166
+     ],
+     "clue_lines": 0,
+     "heading": "HORIZ",
+     "numbers": [],
+     "first": "HORIZONTAL",
+     "n": 1
+    },
+    {
+     "id": "b26",
+     "box": [
+      1480,
+      4232,
+      1916,
+      4631
+     ],
+     "clue_lines": 16,
+     "heading": null,
+     "numbers": [
+      1,
+      5,
+      9,
+      10,
+      12,
+      13,
+      14,
+      16,
+      17,
+      18,
+      20,
+      23,
+      25,
+      26,
+      27,
+      29
+     ],
+     "first": "1 Appropriate wrongfully.",
+     "n": 16
+    },
+    {
+     "id": "b27",
+     "box": [
+      1949,
+      2091,
+      2355,
+      3107
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TIAT",
+     "n": 46
+    },
+    {
+     "id": "b28",
+     "box": [
+      1922,
+      4133,
+      2327,
+      4427
+     ],
+     "clue_lines": 8,
+     "heading": "VERTI",
+     "numbers": [
+      31,
+      32,
+      34,
+      36,
+      39,
+      40,
+      41,
+      42
+     ],
+     "first": "31 Ever.",
+     "n": 12
+    },
+    {
+     "id": "b29",
+     "box": [
+      1935,
+      4498,
+      2199,
+      4622
+     ],
+     "clue_lines": 3,
+     "heading": null,
+     "numbers": [
+      1,
+      2,
+      45
+     ],
+     "first": "1 Extreme.",
+     "n": 6
+    },
+    {
+     "id": "b30",
+     "box": [
+      2352,
+      375,
+      2760,
+      3107
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "He carried the soup p..",
+     "n": 123
+    },
+    {
+     "id": "b31",
+     "box": [
+      2359,
+      3210,
+      3239,
+      3725
+     ],
+     "clue_lines": 15,
+     "heading": null,
+     "numbers": [
+      6,
+      7,
+      8,
+      11,
+      14,
+      15,
+      17,
+      19,
+      21,
+      22,
+      24,
+      26,
+      28,
+      30,
+      31
+     ],
+     "first": "6 Left page (abbr.).",
+     "n": 21
+    },
+    {
+     "id": "b32",
+     "box": [
+      2616,
+      4185,
+      2687,
+      4219
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AM",
+     "n": 1
+    },
+    {
+     "id": "b33",
+     "box": [
+      2618,
+      4470,
+      3035,
+      4594
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The",
+     "n": 6
+    },
+    {
+     "id": "b34",
+     "box": [
+      2862,
+      529,
+      3194,
+      943
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Don't",
+     "n": 19
+    },
+    {
+     "id": "b35",
+     "box": [
+      2815,
+      1459,
+      3232,
+      3114
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      20,
+      600
+     ],
+     "first": "STRAIT-TEX",
+     "n": 75
+    },
+    {
+     "id": "b36",
+     "box": [
+      2803,
+      3210,
+      3119,
+      3343
+     ],
+     "clue_lines": 5,
+     "heading": null,
+     "numbers": [
+      33,
+      35,
+      36,
+      38,
+      40
+     ],
+     "first": "33 Gamble.",
+     "n": 5
+    },
+    {
+     "id": "b37",
+     "box": [
+      2688,
+      4182,
+      3002,
+      4240
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THEMELO",
+     "n": 3
+    },
+    {
+     "id": "b38",
+     "box": [
+      3052,
+      4550,
+      3134,
+      4575
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ITHEW",
+     "n": 1
+    },
+    {
+     "id": "b39",
+     "box": [
+      3060,
+      4387,
+      3158,
+      4431
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "N6.174",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "continued",
+     "quote": "continued",
+     "line": "off in a low growl and he continued",
+     "box": [
+      1952,
+      1048,
+      2349,
+      1084
+     ],
+     "folios": [],
+     "leaves": []
+    },
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWER TO LAST WEEK'S",
+     "line": "ANSWER TO LAST WEEK'S PUZZLE",
+     "box": [
+      2360,
+      3647,
+      3237,
+      3725
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ],
+   "covered_by_drawn": [
+    {
+     "k": 1,
+     "box": [
+      1593,
+      3519,
+      2159,
+      4031
+     ],
+     "rows": 10,
+     "cols": 8,
+     "from": "answer-layout",
+     "drawn": 0,
+     "share": 1.0
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 2,
+  "duplicates": 0
+ },
+ "drawn": [
+  "richmond-planet-1925-01-17/0/[[1527, 3530], [2305, 3515], [2305, 4078], [1527, 4093]]/11x11"
+ ],
+ "provenance_only_since": [
+  "sha256:6f80481dc9035486f0c0dbe9632e35ee86ba5e9f6d8f12a9e1e927e3f8a9464c"
+ ]
+}

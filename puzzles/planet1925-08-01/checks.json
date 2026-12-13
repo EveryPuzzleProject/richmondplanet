@@ -1,0 +1,101 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:36:43Z",
+ "inputs": {
+  "readings/1.xd": "sha256:a43db3de21b5c0b01054642e19376622fc711055289506ae442552e5f8367fd5",
+  "readings/2.xd": "sha256:fa73c2f858614e5986067070c424cdd48549a0f33580d0836fcccdb072298b79",
+  "compare.json": "sha256:e027fc3c2f6788170db9c83d7b98a552f8c59d6dff0344430c0e57b2f6a3888c",
+  "calls.jsonl": "sha256:d21aab0f66aa198642b0db37248bf58dd7a0fde6a3584191f80d7b4240f14e2d",
+  "puzzle.json#pages": "sha256:5234d7db153e953a57489bcbf259916b1ede08907919b8db2f80b50693ccfeea",
+  "trace.json": "sha256:7d0940246f11d35fc0b9cdd530e697ba212cf4450e79a2712aed4e90fe7f1014"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 6,
+ "failed": 2,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "59 clues for 59 slots; no clue for D7; no slot for D6"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A girl's name.” at A10, D2; “A state (Abbr.)” at A11, D36"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": false,
+   "says": "no Title"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "59 clues for 59 slots; no clue for D7; no slot for D6"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "59 clues for 59 slots; no clue for D7; no slot for D6"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ]
+ }
+}

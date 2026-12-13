@@ -1,0 +1,547 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1925-04-18",
+ "publication": "planet",
+ "issue": "1925-04-18",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1925-04-18",
+   "scan": "richmond-planet-1925-04-18",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1555,
+    3641,
+    2338,
+    4206
+   ],
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (split in three: 11x7, 7x6, 4x7); top-left corner rule faint; blacks read cleanly) stage, record ?): its quad's bounding box, grid s0-L000-g5 13x13",
+   "grid": "s0-L000-g5",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1925-04-18",
+   "scan": "richmond-planet-1925-04-18",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1505,
+    3184,
+    3268,
+    4617
+   ],
+   "area_from": "OCR text blocks b27, b29, b32, b33, b42 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b27",
+    "b29",
+    "b32",
+    "b33",
+    "b42"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1925-04-25",
+   "scan": "richmond-planet-1925-04-25",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2636,
+    4127,
+    3038,
+    4532
+   ],
+   "area_from": "the grid finder (s0-L000-g1): 3 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:cd12d6343a3aec771c33fcf6aed0ff657a44405e501096f93d6d84ffabe3ba8f",
+  "map_json": "sha256:f43f494298ef7878aa2a7c765d815f121f7360fc8eb5c729fdb379f5d1ecff84",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-04-18/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 28 of the grid's 29 clue numbers start OCR lines in the areas named (97%, at least 40%); 28 of the 56 numbers read are start squares of the grid (50%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-04-25 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:56:53Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-04-25 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:29:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:29:17Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:34:23Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "235 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:34:27Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 43, loose 22, page only 1; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:34:27Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:34:27Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:34:40Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "3 values to the adjudicator, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:36:42Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "3 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:36:42Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:36:42Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:10:44Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g5 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (split in three: 11x7, 7x6, 4x7); top-left corner rule faint; blacks read cleanly) stage, record ?): its quad's bounding box, grid s0-L000-g5 13x13)"
+  },
+  {
+   "at": "2026-12-13T21:47:22Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:59:18Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 1 clue(s): A1",
+   "clue:A14: reading 1 proposes 'art' be corrected to 'part' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D38: reading 1 proposes '(Europe' be corrected to '(Europe)' (other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A13"
+  ],
+  "settled_by_model": [
+   "clue:A49",
+   "clue:A51",
+   "clue:D20"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A14",
+    "printed": "art",
+    "meant": "part",
+    "by": "reading 1",
+    "why": "misprint? no p visible before art",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D38",
+    "printed": "(Europe",
+    "meant": "(Europe)",
+    "by": "reading 1",
+    "why": "misprint? closing parenthesis not printed",
+    "class": "other: ')'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "cell:r13c10",
+    "reading": 1,
+    "where": "cell r13c10",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "R",
+    "why": "key letter smudged, looks like P with a speck; could be R"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 1,
+    "where": "A14",
+    "wrote": "Principal art of a tree or shrub.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Principal part of a tree or shrub.",
+    "why": "misprint? no p visible before art"
+   },
+   {
+    "value": "clue:D38",
+    "reading": 1,
+    "where": "D38",
+    "wrote": "Tree of soft white wood (Europe",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Tree of soft white wood (Europe)",
+    "why": "misprint? closing parenthesis not printed"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 1,
+    "where": "A13",
+    "wrote": "Destructive tree beetle.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged print"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 1,
+    "where": "D5",
+    "wrote": "Constructor of Ark (Greek form)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "broken t in Constructor"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 1,
+    "where": "A11",
+    "wrote": "Nickname of martyred President",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Nickname of martyred President.",
+    "why": "no period visible at column edge"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "Earl L. Wright",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "no byline; name taken from intro text (The arrangeer, Mr Earl L. Wright)"
+   },
+   {
+    "value": "clue:A29",
+    "reading": 1,
+    "where": "A29",
+    "wrote": "Used for covering roofs of buildings.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "buildings. printed on a line after clue 32; taken as end of 29"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 2,
+    "where": "A13",
+    "wrote": "Destructive tree beetle.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "smudged, overprinted type"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 2,
+    "where": "A14",
+    "wrote": "Principal art of a tree or shrub.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Principal part of a tree or shrub.",
+    "why": "misprint? (art for part)"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 2,
+    "where": "A11",
+    "wrote": "Nickname of martyred President",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Nickname of martyred President.",
+    "why": "no period visible at column edge"
+   },
+   {
+    "value": "clue:A29",
+    "reading": 2,
+    "where": "A29",
+    "wrote": "Used for covering roofs of buildings.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"buildings.\" printed below A32; joined to A29"
+   },
+   {
+    "value": "clue:D38",
+    "reading": 2,
+    "where": "D38",
+    "wrote": "Tree of soft white wood (Europe",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Tree of soft white wood (Europe)",
+    "why": "no closing parenthesis printed; misprint?"
+   },
+   {
+    "value": "cell:r13c10",
+    "reading": 2,
+    "where": "cell r13c10",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "R",
+    "why": "speck on key letter makes it look like R"
+   },
+   {
+    "value": "clue:D20",
+    "reading": 2,
+    "where": "D20",
+    "wrote": "Skill. .... .... .. ......",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Skill.",
+    "why": "leader dots printed after clue; count uncertain"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "Earl L. Wright",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "name only in the intro text (the arrangeer, Mr. Earl L. Wright); no byline"
+   },
+   {
+    "value": "clue:A49",
+    "reading": 2,
+    "where": "A49",
+    "wrote": "Points of the compass. ......",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Points of the compass.",
+    "why": "leader dots printed after clue; count uncertain"
+   },
+   {
+    "value": "clue:A51",
+    "reading": 2,
+    "where": "A51",
+    "wrote": "Female deer. ....",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Female deer.",
+    "why": "leader dots printed after clue; count uncertain"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A1",
+    "why": "no box on the page",
+    "kind": "nobox"
+   },
+   {
+    "value": "clue:A14",
+    "why": "reading 1 proposes 'art' be corrected to 'part' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
+   },
+   {
+    "value": "clue:D38",
+    "why": "reading 1 proposes '(Europe' be corrected to '(Europe)' (other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c10": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r2c1": 11,
+   "r2c5": 12,
+   "r2c11": 13,
+   "r3c1": 14,
+   "r3c6": 15,
+   "r3c10": 16,
+   "r4c1": 17,
+   "r4c5": 18,
+   "r4c8": 19,
+   "r4c9": 20,
+   "r4c11": 21,
+   "r5c1": 22,
+   "r5c5": 23,
+   "r5c7": 24,
+   "r5c12": 25,
+   "r6c2": 26,
+   "r6c3": 27,
+   "r6c4": 28,
+   "r6c9": 29,
+   "r6c10": 30,
+   "r6c11": 31,
+   "r7c3": 32,
+   "r7c6": 33,
+   "r7c10": 34,
+   "r8c2": 35,
+   "r8c5": 36,
+   "r8c9": 37,
+   "r8c12": 38,
+   "r9c1": 39,
+   "r9c5": 40,
+   "r9c6": 41,
+   "r9c8": 42,
+   "r9c12": 43,
+   "r9c13": 44,
+   "r10c1": 45,
+   "r10c3": 46,
+   "r10c5": 47,
+   "r10c8": 48,
+   "r10c11": 49,
+   "r11c1": 50,
+   "r11c6": 51,
+   "r11c7": 52,
+   "r11c10": 53,
+   "r12c1": 54,
+   "r12c5": 55,
+   "r12c11": 56,
+   "r13c1": 57,
+   "r13c6": 58,
+   "r13c10": 59
+  },
+  "rule_applied": [
+   {
+    "rule": "standing_headings",
+    "name": "Try Your Luck With This Deep One",
+    "said": "Try Your Luck With This Deep One",
+    "as": "Title",
+    "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (19 puzzles), the same each week; the owner decided it is each puzzle's Title (not a standing Feature heading), so readers who wrote it as a Feature are answered by the rule",
+    "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+    "decided": {
+     "by": "owner",
+     "at": "2026-12-13",
+     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+     "question": "Should \"Try Your Luck With This Deep One\" be the Title on all 19 Richmond Planet puzzles that print it, from 1924-11-22 to 1925-08-15?",
+     "words": "yes to both, title on all 19",
+     "note": "the other yes was to a GAMES dev session's question"
+    }
+   }
+  ],
+  "transcription": "sha256:0296a0c8411e41d54e53270f576d143e3701471c14e06008dd0947da982b7de4",
+  "inputs": {
+   "readings/1.xd": "sha256:4334525fca46539d082acb29bad9e71da110441f1384f1f4bc3f25ef9969795c",
+   "readings/1.doubts.tsv": "sha256:045602f472f487ee0a36e87908360d63e46c6c1304095aab34c26c2133539568",
+   "readings/2.xd": "sha256:60fc98591580c1e0b705db72aecc180e54b386bcb7b56782f998e49dcab9f540",
+   "readings/2.doubts.tsv": "sha256:3a1a7e667ebe17b2b85ba3ccdfc7462826a9928afe71574dca46b8dd8b724ecc",
+   "compare.json": "sha256:249ae6fc74adf8aebdf9ce3ec5dd55dfaa692a08ee3be83b8188cee8ce6c4fcc",
+   "trace.json": "sha256:8c9220960965294932be43acec45849d53b4815dc546b4c2a1c0c7f9262642b3",
+   "checks.json": "sha256:58f7abeeb6c4d1bd4b6a18f36eeb9484a87e2e1de3c6e7f2c47de7d394d14d15",
+   "calls.jsonl": "sha256:19d11f5381a2a334f300c46bab155b39c0a3ea0c62a9ceeb580bc528d304aff7",
+   "../../rules/run.json": "sha256:7d31a9be1e4c0d07759016a3da9b3dd7a3b539b1a4bd54515ffb743f6c719264"
+  }
+ },
+ "pages_provenance_only_since": {
+  "sha256:7222642f2751c0faa7a394f1cde1655180cf9b9c90e18aaef7730516febee392": "sha256:85a21971d07b92df5b08d312910b1ab036891fa9efb5f34d7166e6b0ffc48e45"
+ }
+}

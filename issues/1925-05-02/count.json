@@ -1,0 +1,86 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-05-02",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:53Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:d1b7f980817f6140a520807a7dbca3d75a8865a9600c26894bb2292b6a1d4be6",
+  "map.json": "sha256:4f3b0bb964aa255716e607c23493e32d60af25142401a9ac9b3c7f500d04bb51"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "planet1925-05-02",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "Try Your Luck With This Deep One",
+   "grid": "s0-L000-g2",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "10x11",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 33 of the grid's 36 clue numbers start OCR lines in the areas named (92%, at least 40%); 33 of the 40 numbers read are start squares of the grid (82%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "HORIZONTAL in b28+b32 below the grid, VERTICAL in b34+b41 beside it. Intro (b26) credits that week's maker. Finder size 10x11: check the grid's full extent. Answer presumably in the next issue's 'Answer to last week's puzzle'.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g1",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1925-05-02",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2690,
+    3907,
+    3078,
+    4304
+   ],
+   "rows": 11,
+   "cols": 11,
+   "filled": true,
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": ""
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

@@ -1,0 +1,751 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1925-04-04",
+ "publication": "planet",
+ "issue": "1925-04-04",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1925-04-04",
+   "scan": "richmond-planet-1925-04-04",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1598,
+    3418,
+    2365,
+    3973
+   ],
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (14x13); one or two mottled blacks near the bottom read as white) stage, record ?): its quad's bounding box, grid s0-L000-g3 15x15",
+   "grid": "s0-L000-g3",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1925-04-04",
+   "scan": "richmond-planet-1925-04-04",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1543,
+    2950,
+    3304,
+    4563
+   ],
+   "area_from": "OCR text blocks b20, b21, b25 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b20",
+    "b21",
+    "b25"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1925-04-11",
+   "scan": "richmond-planet-1925-04-11",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2419,
+    4093,
+    2810,
+    4488
+   ],
+   "area_from": "the grid finder (s0-L000-g1): 5 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:0ae74c26f51a5c634851c583ef961df9bd1b41d73379ea8bf9f7a65483da2609",
+  "map_json": "sha256:e0ebddf26d8e49d06fa41170bea945a47d168daffcbb3a2588bfe875093cd496",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-04-04/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 49 of the grid's 57 clue numbers start OCR lines in the areas named (86%, at least 40%); 49 of the 55 numbers read are start squares of the grid (89%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-04-11 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:56:53Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-04-11 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:29:14Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:29:14Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:34:15Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "305 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:34:20Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 29, loose 50, page only 1; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:34:20Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:34:20Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 9 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:34:39Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 2 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:36:41Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:36:41Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:36:41Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:10:41Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 9 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g3 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (14x13); one or two mottled blacks near the bottom read as white) stage, record ?): its quad's bounding box, grid s0-L000-g3 15x15)"
+  },
+  {
+   "at": "2026-12-13T21:47:18Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:59:14Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 8 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A26: the readings differ (the text's box is loose)",
+   "clue:A21: the readings differ (the text's box is page)",
+   "check labels-match: 79 clues for 80 slots; no clue for A21",
+   "clue:A18: reading 1 proposes 'Conjuuction signifying a choice.' be corrected to 'Conjunction' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A19: reading 1 proposes 'What you can go over in a barrel--if you want to.' be corrected to 'clue belongs to A21 (NIAGARA)' (a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '2'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D4: reading 1 proposes 'Yhat you lay out and seldom follow.' be corrected to 'What' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D5: reading 2 proposes 'Land formation found in country Zane Gray writes about.' be corrected to 'Zane Grey' (a period, a space removed, a word removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D7: reading 1 proposes 'Abbrreviation for what goes by the front of the house--not the cop.' be corrected to 'Abbreviation' (a hyphen, a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r14c15",
+   "clue:A28",
+   "clue:A62",
+   "clue:D18",
+   "clue:D33",
+   "clue:D35",
+   "clue:D38"
+  ],
+  "settled_by_model": [
+   "clue:A19"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A18",
+    "printed": "Conjuuction signifying a choice.",
+    "meant": "Conjunction",
+    "by": "reading 1",
+    "why": "misprint? as printed",
+    "class": "a period, a space removed",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A19",
+    "printed": "What you can go over in a barrel--if you want to.",
+    "meant": "clue belongs to A21 (NIAGARA)",
+    "by": "reading 1",
+    "why": "misprint? printed number 19, but the clue fits slot 21; slot 19 (NAP) has no printed clue",
+    "class": "a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '2'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D4",
+    "printed": "Yhat you lay out and seldom follow.",
+    "meant": "What",
+    "by": "reading 1",
+    "why": "misprint? as printed",
+    "class": "a period, a space removed",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D5",
+    "printed": "Land formation found in country Zane Gray writes about.",
+    "meant": "Zane Grey",
+    "by": "reading 2",
+    "why": "misprint? spelled Gray",
+    "class": "a period, a space removed, a word removed",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D7",
+    "printed": "Abbrreviation for what goes by the front of the house--not the cop.",
+    "meant": "Abbreviation",
+    "by": "reading 1",
+    "why": "misprint? double r as printed; i broken",
+    "class": "a hyphen, a period, a space removed",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r14c15",
+    "printed": "I",
+    "meant": "N",
+    "by": "reading 2",
+    "why": "key letter's right stroke missing at grid edge; NEON (D51)"
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "clue:A26",
+   "clue:A21"
+  ],
+  "doubts": [
+   {
+    "value": "clue:A19",
+    "reading": 1,
+    "where": "A19",
+    "wrote": "What you can go over in a barrel--if you want to.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "clue belongs to A21 (NIAGARA)",
+    "why": "misprint? printed number 19, but the clue fits slot 21; slot 19 (NAP) has no printed clue"
+   },
+   {
+    "value": "clue:A18",
+    "reading": 1,
+    "where": "A18",
+    "wrote": "Conjuuction signifying a choice.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Conjunction",
+    "why": "misprint? as printed"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 1,
+    "where": "D4",
+    "wrote": "Yhat you lay out and seldom follow.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "What",
+    "why": "misprint? as printed"
+   },
+   {
+    "value": "clue:D7",
+    "reading": 1,
+    "where": "D7",
+    "wrote": "Abbrreviation for what goes by the front of the house--not the cop.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation",
+    "why": "misprint? double r as printed; i broken"
+   },
+   {
+    "value": "clue:A26",
+    "reading": 1,
+    "where": "A26",
+    "wrote": "Yes, we have no B'n our 'anana today.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "B 'n; Banana",
+    "why": "apostrophes faint/broken, a gap before 'n"
+   },
+   {
+    "value": "clue:A24",
+    "reading": 1,
+    "where": "A24",
+    "wrote": "The way you feel when your mother-inlaw can't come to visit you.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "mother-in-law",
+    "why": "faint mark between in and law"
+   },
+   {
+    "value": "clue:D18",
+    "reading": 1,
+    "where": "D18",
+    "wrote": "The kind of an examination that's usually nicer than a written one.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "writ ... ten one",
+    "why": "line \"ten one.\" misplaced below D25 at top of next column; joined to \"writ\""
+   },
+   {
+    "value": "clue:D35",
+    "reading": 1,
+    "where": "D35",
+    "wrote": "Carters make 'em--but not the liver pills.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Car'ers; Carter's",
+    "why": "broken type: only a faint trace of the t"
+   },
+   {
+    "value": "clue:D61",
+    "reading": 1,
+    "where": "D61",
+    "wrote": "An abbreviation for a state named for a French king--not Minnie--soh--tah.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Minne",
+    "why": "broken letter between n and e"
+   },
+   {
+    "value": "clue:A62",
+    "reading": 1,
+    "where": "A62",
+    "wrote": "One of what the Jack of Hearts stole from the Queen.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "stile",
+    "why": "\"stole\" smudged/broken"
+   },
+   {
+    "value": "clue:A61",
+    "reading": 1,
+    "where": "A61",
+    "wrote": "What the Mohicans stole from the shoemaker.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "c in Mohicans broken"
+   },
+   {
+    "value": "clue:D38",
+    "reading": 1,
+    "where": "D38",
+    "wrote": "Mah's last name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "l of last barely visible"
+   },
+   {
+    "value": "clue:A55",
+    "reading": 1,
+    "where": "A55",
+    "wrote": "He made the raven famous--not connected with Red Raven Splits--advertisement.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "advertisement partly broken; dash starts the line"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "Bruce Cole",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "name appears only in the intro paragraph (\"as arranged by Bruce Cole\"), no separate byline"
+   },
+   {
+    "value": "clue:A21",
+    "reading": 2,
+    "where": "A21",
+    "wrote": "What you can go over in a barrel--if you want to.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "A19 (as printed)",
+    "why": "misprint? clue printed with number 19, but it fits slot 21 (NIAGARA); NAP (19 across) has no clue of its own"
+   },
+   {
+    "value": "clue:D35",
+    "reading": 2,
+    "where": "D35",
+    "wrote": "INX",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "INK",
+    "why": "misprint? key prints X (crossing EXTOL) though clue (Carter's ink) wants K"
+   },
+   {
+    "value": "cell:r14c15",
+    "reading": 2,
+    "where": "cell r14c15",
+    "wrote": "N",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "I",
+    "why": "key letter's right stroke missing at grid edge; NEON (D51)"
+   },
+   {
+    "value": "clue:A26",
+    "reading": 2,
+    "where": "A26",
+    "wrote": "Yes, we have no B 'n our 'anana today.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Yes, we have no B'n our Banana today.",
+    "why": "marks before 'n' and 'anana' are faint, may be apostrophes or broken letters"
+   },
+   {
+    "value": "clue:A24",
+    "reading": 2,
+    "where": "A24",
+    "wrote": "The way you feel when your mother-inlaw can't come to visit you.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "mother-in-law",
+    "why": "small dot between mother and inlaw"
+   },
+   {
+    "value": "clue:A27",
+    "reading": 2,
+    "where": "A27",
+    "wrote": "Congressmen and politicians have a plentiful supply of it.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "broken type: Congressmer, polit'cians"
+   },
+   {
+    "value": "clue:A28",
+    "reading": 2,
+    "where": "A28",
+    "wrote": "Plenty of politicians find themselves up one since election.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "broken type: P.enty, poli icians"
+   },
+   {
+    "value": "clue:A62",
+    "reading": 2,
+    "where": "A62",
+    "wrote": "One of what the Jack of Hearts stole from the Queen.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"stole\" smudged/broken"
+   },
+   {
+    "value": "clue:D7",
+    "reading": 2,
+    "where": "D7",
+    "wrote": "Abbrreviation for what goes by the front of the house--not the cop.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Abbreviation",
+    "why": "misprint? doubled r; i blotted"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 2,
+    "where": "D4",
+    "wrote": "Yhat you lay out and seldom follow.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "What",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A18",
+    "reading": 2,
+    "where": "A18",
+    "wrote": "Conjuuction signifying a choice.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Conjunction",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D35",
+    "reading": 2,
+    "where": "D35",
+    "wrote": "Carters make 'em--but not the liver pills.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Car ers",
+    "why": "t of Carters not printed/faint"
+   },
+   {
+    "value": "clue:D38",
+    "reading": 2,
+    "where": "D38",
+    "wrote": "Mah's last name.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "l of last faint"
+   },
+   {
+    "value": "clue:D33",
+    "reading": 2,
+    "where": "D33",
+    "wrote": "The hen cackles about it.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "n of hen broken"
+   },
+   {
+    "value": "clue:D61",
+    "reading": 2,
+    "where": "D61",
+    "wrote": "An abbreviation for a state named for a French king--not Minnie--soh--tah.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "Minnie smudged"
+   },
+   {
+    "value": "clue:A61",
+    "reading": 2,
+    "where": "A61",
+    "wrote": "What the Mohicans stole from the shoemaker.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "Mohicans broken"
+   },
+   {
+    "value": "clue:D5",
+    "reading": 2,
+    "where": "D5",
+    "wrote": "Land formation found in country Zane Gray writes about.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Zane Grey",
+    "why": "misprint? spelled Gray"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A26",
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
+   },
+   {
+    "value": "clue:A21",
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
+   },
+   {
+    "value": "clue:A18",
+    "why": "reading 1 proposes 'Conjuuction signifying a choice.' be corrected to 'Conjunction' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
+   },
+   {
+    "value": "clue:A19",
+    "why": "reading 1 proposes 'What you can go over in a barrel--if you want to.' be corrected to 'clue belongs to A21 (NIAGARA)' (a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '2'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
+   },
+   {
+    "value": "clue:D4",
+    "why": "reading 1 proposes 'Yhat you lay out and seldom follow.' be corrected to 'What' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
+   },
+   {
+    "value": "clue:D5",
+    "why": "reading 2 proposes 'Land formation found in country Zane Gray writes about.' be corrected to 'Zane Grey' (a period, a space removed, a word removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
+   },
+   {
+    "value": "clue:D7",
+    "why": "reading 1 proposes 'Abbrreviation for what goes by the front of the house--not the cop.' be corrected to 'Abbreviation' (a hyphen, a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c5": 4,
+   "r1c11": 5,
+   "r1c12": 6,
+   "r1c13": 7,
+   "r2c1": 8,
+   "r2c3": 9,
+   "r2c6": 10,
+   "r2c10": 11,
+   "r2c15": 12,
+   "r3c1": 13,
+   "r3c2": 14,
+   "r3c4": 15,
+   "r3c7": 16,
+   "r3c9": 17,
+   "r3c14": 18,
+   "r4c1": 19,
+   "r4c3": 20,
+   "r4c5": 21,
+   "r4c8": 22,
+   "r4c13": 23,
+   "r5c1": 24,
+   "r5c4": 25,
+   "r5c6": 26,
+   "r5c12": 27,
+   "r6c2": 28,
+   "r6c5": 29,
+   "r6c7": 30,
+   "r6c11": 31,
+   "r7c3": 32,
+   "r7c6": 33,
+   "r7c9": 34,
+   "r7c10": 35,
+   "r8c4": 36,
+   "r8c10": 37,
+   "r9c3": 38,
+   "r9c7": 39,
+   "r9c9": 40,
+   "r9c13": 41,
+   "r10c2": 42,
+   "r10c7": 43,
+   "r10c8": 44,
+   "r10c11": 45,
+   "r10c14": 46,
+   "r11c1": 47,
+   "r11c6": 48,
+   "r11c10": 49,
+   "r11c12": 50,
+   "r11c15": 51,
+   "r12c1": 52,
+   "r12c5": 53,
+   "r12c11": 54,
+   "r12c13": 55,
+   "r13c1": 56,
+   "r13c4": 57,
+   "r13c9": 58,
+   "r13c12": 59,
+   "r13c14": 60,
+   "r14c3": 61,
+   "r14c10": 62,
+   "r14c13": 63,
+   "r15c2": 64,
+   "r15c11": 65
+  },
+  "rule_applied": [
+   {
+    "rule": "standing_headings",
+    "name": "Try Your Luck With This Deep One",
+    "said": "Try Your Luck With This Deep One",
+    "as": "Title",
+    "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (19 puzzles), the same each week; the owner decided it is each puzzle's Title (not a standing Feature heading), so readers who wrote it as a Feature are answered by the rule",
+    "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+    "decided": {
+     "by": "owner",
+     "at": "2026-12-13",
+     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+     "question": "Should \"Try Your Luck With This Deep One\" be the Title on all 19 Richmond Planet puzzles that print it, from 1924-11-22 to 1925-08-15?",
+     "words": "yes to both, title on all 19",
+     "note": "the other yes was to a GAMES dev session's question"
+    }
+   }
+  ],
+  "transcription": "sha256:e77676ae7df6a6d3dd5655df13d9a1986d85204b2a117ca17c05ae4cb561971d",
+  "inputs": {
+   "readings/1.xd": "sha256:47efae8d9ab1c2b6bb03069b2fac63567b583d6c5d5f593e713c2d7298250b78",
+   "readings/1.doubts.tsv": "sha256:be98062cf7486de2abef4271b18fe8e2b69e8cb05b4896a1868750c9e2aa1dc1",
+   "readings/2.xd": "sha256:703c4e4d492a1bf9ba17edd410ad9d08e0ad514025ca8144f1105b132d351867",
+   "readings/2.doubts.tsv": "sha256:dc342b836ebaad4a3f0252f5ca57f6d581b5750a57eafd4ad47715301ca9212b",
+   "compare.json": "sha256:84c75fcdaffb3430f410ce885bf963d6e8d94925c24258921f3bf7e2e0e8b95c",
+   "trace.json": "sha256:e89bf03d1db1f0f937d1eeabca27a95c0db2a1f1b2467647aaaefa2321ff0083",
+   "checks.json": "sha256:d42fa72b26efc76b34601ab5a3451c6cbe8ced110e06cc76c7d04a5602d4ab78",
+   "calls.jsonl": "sha256:2798b95a14f3683cdfaf65b2c528aa3fd0657d8e3ac776760e509281dfd9dafd",
+   "../../rules/run.json": "sha256:7d31a9be1e4c0d07759016a3da9b3dd7a3b539b1a4bd54515ffb743f6c719264"
+  }
+ },
+ "pages_provenance_only_since": {
+  "sha256:693bb428780936d4b837599612f80a43d6615852f16e29e65896810623b875fe": "sha256:d2f609f47fa027390104fcf90aa69e9a0615a6a2b678844ffc80cb2ecbc94be9"
+ }
+}

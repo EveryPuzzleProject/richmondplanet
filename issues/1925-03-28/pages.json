@@ -1,0 +1,701 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-03-28",
+ "publication": "planet",
+ "made": "2026-12-13T19:25:27Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1925-03-28",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:cd9e690a1664550dbde99a357fc7b7aef0e49152cd8d15693210a7dffd85fad7",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1925-03-28",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3443,
+    4845
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:e1e92f01be9aeef814fc2293ee2aa4e2edb340a3830f7c120715cb7fe2db3841"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:15079869d791d0b110b3a4609dc30db994a7fb2ddc2b92d4d723cc9263e8038f"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:ccce6fa46c59b2bacf5eee5aa75a73d1fe400ec0b1861396115246a2e85c36fb"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:ccce6fa46c59b2bacf5eee5aa75a73d1fe400ec0b1861396115246a2e85c36fb"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      2650,
+      3890,
+      3037,
+      4285
+     ],
+     "quad": [
+      [
+       2658.3,
+       3889.9
+      ],
+      [
+       3037.4,
+       3893.9
+      ],
+      [
+       3027.2,
+       4285.4
+      ],
+      [
+       2649.6,
+       4278.7
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": true,
+     "cells": [
+      ".....###.....",
+      "......#......",
+      "..#.......#..",
+      "...#.....#...",
+      "....#...#....",
+      "#.....#.....#",
+      "##...###...##",
+      "#.....#.....#",
+      "....#...#....",
+      "...#.....#...",
+      "..#.......#..",
+      "......#......",
+      ".....###....."
+     ],
+     "pitch": 28.6,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      1568,
+      3565,
+      2355,
+      4129
+     ],
+     "quad": [
+      [
+       1568.2,
+       3570.8
+      ],
+      [
+       2350.6,
+       3565.3
+      ],
+      [
+       2355.1,
+       4124.4
+      ],
+      [
+       1571.6,
+       4128.7
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "#.....#.....#",
+      ".......#.....",
+      "....#...#....",
+      ".............",
+      "..##.....##..",
+      ".....#.#...#.",
+      "......#.....#",
+      ".#...#.#...#.",
+      ".........##..",
+      ".............",
+      "....#........",
+      ".....#.......",
+      "............#"
+     ],
+     "pitch": 41.1,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 790,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      211,
+      293,
+      281,
+      332
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SiX",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      452,
+      476,
+      1279,
+      589
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Magazine",
+     "n": 1
+    },
+    {
+     "id": "b3",
+     "box": [
+      512,
+      708,
+      808,
+      786
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HILARITIES",
+     "n": 1
+    },
+    {
+     "id": "b4",
+     "box": [
+      237,
+      882,
+      636,
+      1006
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "This Week",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      225,
+      1221,
+      646,
+      2650
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      20
+     ],
+     "first": "By Arthur Brisbane",
+     "n": 51
+    },
+    {
+     "id": "b6",
+     "box": [
+      273,
+      2852,
+      985,
+      2917
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Nevada's Ancient City 10,000 Years Old",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      225,
+      3621,
+      1022,
+      3734
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Prof. M. R. Herrington (arrow) of New York, at scene of uy",
+     "n": 4
+    },
+    {
+     "id": "b8",
+     "box": [
+      376,
+      3782,
+      832,
+      3840
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Soldier Loses Arm, but….",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      242,
+      4339,
+      555,
+      4611
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "John J. Murray was a",
+     "n": 15
+    },
+    {
+     "id": "b10",
+     "box": [
+      880,
+      711,
+      1203,
+      786
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HAPDENINCS",
+     "n": 2
+    },
+    {
+     "id": "b11",
+     "box": [
+      650,
+      870,
+      1066,
+      2700
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "And what is the wealth below",
+     "n": 68
+    },
+    {
+     "id": "b12",
+     "box": [
+      966,
+      2913,
+      1013,
+      2964
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "回",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      846,
+      4608,
+      993,
+      4640
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AUTOGASTER",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      1069,
+      867,
+      1470,
+      1860
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN\"",
+     "numbers": [],
+     "first": "Poem",
+     "n": 35
+    },
+    {
+     "id": "b15",
+     "box": [
+      1095,
+      2115,
+      1464,
+      2293
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"Jedge's Josh",
+     "n": 3
+    },
+    {
+     "id": "b16",
+     "box": [
+      1135,
+      2845,
+      1389,
+      2899
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Backs Roosvelts",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      1076,
+      3432,
+      1483,
+      3724
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "James Simpson, who started as",
+     "n": 9
+    },
+    {
+     "id": "b18",
+     "box": [
+      1076,
+      4342,
+      1480,
+      4629
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AUTOCASTER",
+     "n": 9
+    },
+    {
+     "id": "b19",
+     "box": [
+      1591,
+      273,
+      2147,
+      323
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PLANET, RICHMOND, VIRGINIA",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      1595,
+      389,
+      2406,
+      3150
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "The",
+     "n": 201
+    },
+    {
+     "id": "b21",
+     "box": [
+      1536,
+      3215,
+      2401,
+      3517
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Try Your Luck With This Deep One",
+     "n": 8
+    },
+    {
+     "id": "b22",
+     "box": [
+      1658,
+      4234,
+      1834,
+      4269
+     ],
+     "clue_lines": 0,
+     "heading": "HORIZ",
+     "numbers": [],
+     "first": "HORIZONTAL",
+     "n": 1
+    },
+    {
+     "id": "b23",
+     "box": [
+      1526,
+      4335,
+      1916,
+      4630
+     ],
+     "clue_lines": 12,
+     "heading": null,
+     "numbers": [
+      1,
+      5,
+      10,
+      12,
+      14,
+      15,
+      17,
+      18,
+      21,
+      22,
+      23,
+      24
+     ],
+     "first": "1 Fragment.",
+     "n": 12
+    },
+    {
+     "id": "b24",
+     "box": [
+      1879,
+      1965,
+      1998,
+      2016
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "wouldn't",
+     "n": 2
+    },
+    {
+     "id": "b25",
+     "box": [
+      1963,
+      4238,
+      2333,
+      4630
+     ],
+     "clue_lines": 16,
+     "heading": null,
+     "numbers": [
+      26,
+      29,
+      30,
+      32,
+      34,
+      36,
+      38,
+      41,
+      42,
+      47,
+      48,
+      49,
+      50,
+      52,
+      53,
+      54
+     ],
+     "first": "26 Jon",
+     "n": 16
+    },
+    {
+     "id": "b26",
+     "box": [
+      2394,
+      381,
+      2802,
+      3138
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "No: I know you don't un",
+     "n": 120
+    },
+    {
+     "id": "b27",
+     "box": [
+      2406,
+      3212,
+      3284,
+      3788
+     ],
+     "clue_lines": 31,
+     "heading": null,
+     "numbers": [
+      2,
+      3,
+      4,
+      6,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      15,
+      16,
+      19,
+      20,
+      24,
+      25,
+      27,
+      28,
+      31,
+      33,
+      35,
+      37,
+      39,
+      40,
+      41,
+      43,
+      44,
+      45,
+      46,
+      51,
+      52
+     ],
+     "first": "20 Unyielding.",
+     "n": 33
+    },
+    {
+     "id": "b28",
+     "box": [
+      2554,
+      3212,
+      2698,
+      3242
+     ],
+     "clue_lines": 0,
+     "heading": "VERTI",
+     "numbers": [],
+     "first": "VERTICAL.",
+     "n": 1
+    },
+    {
+     "id": "b29",
+     "box": [
+      2445,
+      4423,
+      3230,
+      4637
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "See Prize List",
+     "n": 2
+    },
+    {
+     "id": "b30",
+     "box": [
+      2844,
+      335,
+      3283,
+      903
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "READ NEW SERIA",
+     "n": 5
+    },
+    {
+     "id": "b31",
+     "box": [
+      2866,
+      1440,
+      3282,
+      3092
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      20,
+      60
+     ],
+     "first": "STRAIT-TEX",
+     "n": 76
+    },
+    {
+     "id": "b32",
+     "box": [
+      2784,
+      3200,
+      2850,
+      3224
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": ".k!",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWER TO LAST WEEK'S",
+     "line": "ANSWER TO LAST WEEK'S PUZZLE",
+     "box": [
+      2409,
+      3712,
+      3284,
+      3788
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

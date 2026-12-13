@@ -1,0 +1,103 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-02-07",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:43Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 292541,
+ "seconds": 13.4,
+ "usage": {
+  "input": 8,
+  "output": 1165,
+  "cache_read": 249298,
+  "cache_write": 42070
+ },
+ "dollars": 0.2835,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ad4ace29831d1d6fc.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:fe0c91d3602e0adcf2563813de43a66ecbfdb409b1e0f19602e1a6cf53773ee7"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33748,
+   "source": "sha256:d22a7803707882f0b1f9b0eee344deaaba9279c4d56d5122e3110190d54a4c8d"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g5",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b24",
+      "b26",
+      "b28"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "HORIZONTAL starts in b24, continues in b26 and the top of b28; VERTICAL is in b28 (two columns in one block). Answer expected in next week's issue under 'ANSWER TO LAST WEEK'S PUZZLE'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "66 of 101 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.969,
+     "share_valid": 0.534,
+     "says": "31 of the grid's 32 clue numbers start OCR lines in the areas named (97%, at least 40%); 31 of the 58 numbers read are start squares of the grid (53%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": ""
+   },
+   "notes": "Key of the 1925-01-31 puzzle. Finder box may not cover the whole grid: the grid seems to extend right past the box (b32 sits on its right edge).",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Page 6 Tabloid Magazine: one new crossword and last week's answer grid.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

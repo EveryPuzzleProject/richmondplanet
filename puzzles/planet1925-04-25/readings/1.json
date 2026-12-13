@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:aebf416e982755fed180d0175825b33e619f23c8424d94dc4791fc570281a4bd",
+  "s2-leaf0000": "sha256:47860f370bf3c8c28658459fa69444295793ce74e7adbb730ccdd5e1092a6f65"
+ },
+ "tokens": 1077971,
+ "seconds": 103.6,
+ "made": "2026-12-13T20:29:18Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:fdfd2acb803b6d2524a8ae0ac07d5502f282a3a81d0dc39a50cb14cb065f8410",
+ "doubts": "sha256:cc31bf261218ad9c3edf121739ec3d9ee3ffdc2807353a78d2cb9c5838ccec53",
+ "notes": "GRID: 11x11 (11 across by 11 down), counted on the puzzle grid on leaf0000; corners stepped with black squares.\n\nSolution: the key outlined on s2-leaf0000 (in the \"Answer to last week's puzzle\" box of the following issue). Its pattern of black squares matches this grid exactly and its words fit this puzzle's clues (GRAMMAR, CENTAUR, PLUNDER, STUTTER), so it is this puzzle's key. The key has small ornaments in its black corner squares; they are black squares (#).\n\nClue lists: HORIZONTAL (21) and VERTICAL (20). Down 28 (col 5, rows 8-11, EDEN in the key) has no printed clue; no D28 line written.\n\nHeader: headline \"Try Your Luck With This Deep One\"; constructor named only in the intro paragraph (\"arranged by Mrs. C. W. Hawley\"), so no Byline.\n\nHard to read: ink mark over A30/A31 (\"Ladies'\", \"the\", \"while\"); broken type in D6 \"introduces\" and D15 \"crucial\"; A37's number printed as \"3p\". Dot leaders after A37 and D12 (and after D1) not transcribed.\n\nSELF-CHECK: answer lengths match slots (41/41); clue numbers match grid numbering; 21 across clues = 21 across slots; 20 down clues vs 21 down slots (D28 unclued, as printed).\n",
+ "usage": {
+  "input": 26,
+  "output": 10983,
+  "cache_read": 1004418,
+  "cache_write": 62544
+ },
+ "dollars": 0.7334,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aab30b0e6af2385cc.jsonl): every model call's usage, at list prices"
+}

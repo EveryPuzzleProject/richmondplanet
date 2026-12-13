@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:24585dd0f2e7b43eeba231aac5133aa69623cf4d3b3991b5195911f635c9bf5c",
+  "s2-leaf0000": "sha256:406cc48f86e335cd65cd7286e1863045dd2b0875c199a65d1cb2589661252e8a"
+ },
+ "tokens": 1080393,
+ "seconds": 119.1,
+ "made": "2026-12-13T20:29:19Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2b5bbf07569b65ea7d95f7f297c0cf4b2085aff02bc1b6aadc745f10cfae29e5",
+ "doubts": "sha256:798d6fefd71902986ac1b907da787b6a14465afce7e1642061a3be990e76063b",
+ "notes": "# Notes\n\nGRID: 11x11 (across by down), counted on the puzzle grid on leaf0000 (Richmond Planet 1925-05-16, \"Try Your Luck With This Deep One\"). Rotationally symmetric; numbering of the printed grid matches the standard numbering.\n\nSolution: the \"Answer to Last Week's Puzzle\" grid on s2-leaf0000 (1925-05-23), the one outlined. It is this puzzle's key: same 11x11 black-square pattern, and its words fit the clues (MOON / A planet, MEND / Patch-up, RATTLESNAKE / Reptile, HAMBURG / A State in Germany).\n\nClue headings are printed swapped: the list headed VERTICAL holds the across clues (1 A planet = MOON, 5 To send out = EMIT, ...) and the list headed HORIZONTAL holds the down clues (1 Patch-up = MEND, 2 Outside diameter = OD, ...). D19 \"Same as 24 horizontal\" refers to 24 across (USN). I labelled clues by the grid direction they fit.\n\nCredit: no byline line; the intro says the puzzle \"was arranged by Miss Madeline Finn\". Heading \"Try Your Luck With This Deep One\" also heads the next week's puzzle, so given as Feature, not Title.\n\nKey oddities, written as printed: 13 across key shows \"I.\" + E (clue \"For example\"); 38 across TEEN (clue \"To pour out or empty\"); 28 down ERAN. Key r9c4 is blotted (read R from its visible stroke and RATIO). Blots in black squares of the key (r2c2, r2c10, r10c2, r10c10) are ink spots, not letters. Specks in the puzzle grid (r2c1, r9c2, r9c10) are dirt, not circles; no special squares.\n\nStray dots after A14 and A36 clue text (\"....\") are filler/leaders, not transcribed.\n\nNo words without clues. 0 `?`, 0 [unreadable].\n\nSELF-CHECK: script over out.xd grid: 23 across slots and 23 down slots; clue numbers match grid numbering exactly for both directions; every answer is taken from its slot so lengths match; 23 across + 23 down clues = 46 slots. OK.\n",
+ "usage": {
+  "input": 26,
+  "output": 12229,
+  "cache_read": 1006754,
+  "cache_write": 61384
+ },
+ "dollars": 0.753,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aaade1951cf79afda.jsonl): every model call's usage, at list prices"
+}

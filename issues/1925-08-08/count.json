@@ -1,0 +1,110 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-08-08",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:53Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:afed29144d810606a352cb1da08f0899e10365e768a9dd08a1fa6311c2176064",
+  "map.json": "sha256:ddf49e20f5cc9722235f05e9fdbde7997ab7f3f08b79432daa72b7169cc33b29"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "planet1925-08-08",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "Try Your Luck With This Deep One",
+   "grid": "s0-L000-g4",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "13x13",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 27 of the grid's 32 clue numbers start OCR lines in the areas named (84%, at least 40%); 27 of the 51 numbers read are start squares of the grid (53%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal: b25 (heading, 1-6) continued in b29; Vertical: b22, b23, continued at the top of the next column in b24. Intro b19 names the maker. Answer presumably in next week's issue (not stated).",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g2",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1925-08-08",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2636,
+    3847,
+    2790,
+    4191
+   ],
+   "rows": 11,
+   "cols": 5,
+   "filled": true,
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  },
+  {
+   "id": "s0-L000-g3",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1925-08-08",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2870,
+    3882,
+    2965,
+    4221
+   ],
+   "rows": 11,
+   "cols": 3,
+   "filled": true,
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 2,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

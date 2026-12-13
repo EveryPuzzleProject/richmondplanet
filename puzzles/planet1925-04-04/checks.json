@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:36:41Z",
+ "inputs": {
+  "readings/1.xd": "sha256:47efae8d9ab1c2b6bb03069b2fac63567b583d6c5d5f593e713c2d7298250b78",
+  "readings/2.xd": "sha256:703c4e4d492a1bf9ba17edd410ad9d08e0ad514025ca8144f1105b132d351867",
+  "compare.json": "sha256:84c75fcdaffb3430f410ce885bf963d6e8d94925c24258921f3bf7e2e0e8b95c",
+  "calls.jsonl": "sha256:2798b95a14f3683cdfaf65b2c528aa3fd0657d8e3ac776760e509281dfd9dafd",
+  "puzzle.json#pages": "sha256:693bb428780936d4b837599612f80a43d6615852f16e29e65896810623b875fe",
+  "trace.json": "sha256:e89bf03d1db1f0f937d1eeabca27a95c0db2a1f1b2467647aaaefa2321ff0083"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "15x15"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "79 clues for 80 slots; no clue for A21"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "79 clues for 80 slots; no clue for A21"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "79 clues for 80 slots; no clue for A19"
+   }
+  ]
+ }
+}

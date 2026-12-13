@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:45d67e278b283e59c159299d4942a18ad3a22681cb580521ccd74582cdb2cc83",
+  "s2-leaf0000": "sha256:b769501b4d3c7f3e87581e79acb44ae9f9502b1526c749f728aec093a0f8995b"
+ },
+ "tokens": 2097184,
+ "seconds": 166.4,
+ "made": "2026-12-13T20:28:58Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:163ba839ac2d4149453f5d94ff030880fc11dae48830da39e53cebfb0d43a213",
+ "doubts": "sha256:fea72e1c2f9448ea0acf95e377b22ff7a27bf4933d1eb2e442b753ccbc52f492",
+ "notes": "GRID: 14x14 (14 across by 14 down), counted on the puzzle grid on leaf0000 and the key on s2-leaf0000.\n\n- Source: The Richmond Planet, 1924-12-06, under the headline \"Try Your Luck With This Deep One\"; intro says \"Corris L. Prior made the puzzle\". No separate title or byline line, so only Feature and Author are given.\n- Solution: the small key outlined on s2-leaf0000 (1924-12-13, \"Answer to Last Week's Puzzle\"). Its black-square pattern and every answer slot match this grid's numbering (1 SORROW, 5 MELTED, 58/59 on the last row), so it is this puzzle's key.\n- The puzzle grid's bottom row is very faintly printed and a smudge covers row 13-14 c7-c8; the black squares at r14 c7-c8 come from the key. A faint 59 is visible at r14c9.\n- The key's bottom row is also faint: r14c1 and r14c14 show no letter (written ?), r14c2-c3 only traces.\n- Key letters that look like misprints, written as printed: r13c5 R (55 Across \"Preposition\" RT, 49 Down \"Fish\" SHRD), 24 Across ALGE. r2c12 is drawn like Q; written O (TOTAL).\n- Down list is printed with 2 before 1; written here in numeric order.\n- No circled or shaded squares. No unclued words.\n\nSELF-CHECK: script over out.xd: 14 rows of 14; numbering from the grid gives across {1..59} = 36 slots and down = 32 slots, exactly the printed clue numbers (36 across, 32 down); every answer is the slot's letters, lengths match.\n",
+ "usage": {
+  "input": 46,
+  "output": 16707,
+  "cache_read": 2003578,
+  "cache_write": 76853
+ },
+ "dollars": 1.1193,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aebcd36aebde2e68b.jsonl): every model call's usage, at list prices"
+}

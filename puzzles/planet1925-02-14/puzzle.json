@@ -1,0 +1,458 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1925-02-14",
+ "publication": "planet",
+ "issue": "1925-02-14",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1925-02-14",
+   "scan": "richmond-planet-1925-02-14",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1537,
+    3714,
+    2319,
+    4286
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:c11bd8c9ef1a): its quad's bounding box, grid s0-L000-g2 13x13",
+   "grid": "s0-L000-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1925-02-14",
+   "scan": "richmond-planet-1925-02-14",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1493,
+    3133,
+    3266,
+    4544
+   ],
+   "area_from": "OCR text blocks b16, b19, b23, b22 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b16",
+    "b19",
+    "b23",
+    "b22"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1925-02-21",
+   "scan": "richmond-planet-1925-02-21",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2625,
+    3729,
+    3013,
+    4139
+   ],
+   "area_from": "the grid finder (s0-L000-g1): 6 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:18b9e3e8612ad70307e5c66cdf209b2b92607084904c2c2f9f21da71baf61471",
+  "map_json": "sha256:6b6ee62d3abd08877ae069a888a2651081251f5872516b8976aca095fa4c6c0b",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-02-14/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-02-21 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:29:11Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:29:12Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:34:09Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "243 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:34:13Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 51, loose 18, page only 1; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:34:13Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:34:13Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:10:39Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:47:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:50:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:59:11Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "no box on the page for 1 clue(s): A12",
+   "clue:D36: reading 1 proposes 'Substance resulting from decomposition by electrolosys.' be corrected to 'electrolysis' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A32",
+   "clue:A55",
+   "clue:D56"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D36",
+    "printed": "Substance resulting from decomposition by electrolosys.",
+    "meant": "electrolysis",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "a period, a space removed",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A32",
+    "reading": 1,
+    "where": "A32",
+    "wrote": "Ship's diary.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Ship's d'ary.",
+    "why": "broken i in print"
+   },
+   {
+    "value": "clue:A55",
+    "reading": 1,
+    "where": "A55",
+    "wrote": "Load dice in order to cheat.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "d:ce",
+    "why": "broken i in print"
+   },
+   {
+    "value": "clue:D56",
+    "reading": 1,
+    "where": "D56",
+    "wrote": "Minister (Degree)",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Minster",
+    "why": "broken i, letters misaligned"
+   },
+   {
+    "value": "clue:D22",
+    "reading": 1,
+    "where": "D22",
+    "wrote": "Self.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Self. .... ..",
+    "why": "dot run after clue, probably stray marks/leaders"
+   },
+   {
+    "value": "clue:D37",
+    "reading": 1,
+    "where": "D37",
+    "wrote": "Take away.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Take away. ....",
+    "why": "dot run after clue, probably stray marks/leaders"
+   },
+   {
+    "value": "clue:D36",
+    "reading": 1,
+    "where": "D36",
+    "wrote": "Substance resulting from decomposition by electrolosys.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "electrolysis",
+    "why": "misprint?"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 1,
+    "where": "Byline",
+    "wrote": "By Denzel Baker",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "By Denzel Baker.",
+    "why": "printed with trailing period on its own line in the intro"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "Try Your Luck With This Deep One",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Title",
+    "why": "heading also used over the next week's puzzle, so taken as the feature name"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "Try Your Luck With This Deep One",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Title",
+    "why": "headline reused on the following week's puzzle, so taken as a recurring feature, not a title"
+   },
+   {
+    "value": "clue:A32",
+    "reading": 2,
+    "where": "A32",
+    "wrote": "Ship's diary.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Ship's d'ary.",
+    "why": "broken type: i of diary printed as an apostrophe-like mark"
+   },
+   {
+    "value": "clue:A55",
+    "reading": 2,
+    "where": "A55",
+    "wrote": "Load dice in order to cheat.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "broken i in dice"
+   },
+   {
+    "value": "clue:D44",
+    "reading": 2,
+    "where": "D44",
+    "wrote": "Period of time.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "broken i in Period"
+   },
+   {
+    "value": "clue:D56",
+    "reading": 2,
+    "where": "D56",
+    "wrote": "Minister (Degree)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "broken i in Minister; no closing period visible"
+   },
+   {
+    "value": "clue:A26",
+    "reading": 2,
+    "where": "A26",
+    "wrote": "An exclamation used by horsemen",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An exclamation used by horsemen.",
+    "why": "line runs to the column rule; no period visible"
+   },
+   {
+    "value": "clue:D36",
+    "reading": 2,
+    "where": "D36",
+    "wrote": "Substance resulting from decomposition by electrolosys.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? (electrolysis); decom- hyphen at line end removed"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A12",
+    "why": "no box on the page",
+    "kind": "nobox"
+   },
+   {
+    "value": "clue:D36",
+    "why": "reading 1 proposes 'Substance resulting from decomposition by electrolosys.' be corrected to 'electrolysis' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c4": 2,
+   "r1c6": 3,
+   "r1c8": 4,
+   "r1c10": 5,
+   "r1c12": 6,
+   "r2c1": 7,
+   "r2c4": 8,
+   "r2c5": 9,
+   "r2c8": 10,
+   "r2c9": 11,
+   "r2c12": 12,
+   "r2c13": 13,
+   "r3c3": 14,
+   "r3c8": 15,
+   "r3c11": 16,
+   "r4c1": 17,
+   "r4c2": 18,
+   "r4c6": 19,
+   "r4c7": 20,
+   "r4c10": 21,
+   "r4c12": 22,
+   "r5c2": 23,
+   "r5c5": 24,
+   "r5c11": 25,
+   "r6c1": 26,
+   "r6c4": 27,
+   "r6c6": 28,
+   "r6c10": 29,
+   "r6c13": 30,
+   "r7c3": 31,
+   "r7c9": 32,
+   "r8c1": 33,
+   "r8c2": 34,
+   "r8c6": 35,
+   "r8c7": 36,
+   "r8c8": 37,
+   "r8c10": 38,
+   "r8c12": 39,
+   "r9c2": 40,
+   "r9c5": 41,
+   "r9c11": 42,
+   "r10c1": 43,
+   "r10c4": 44,
+   "r10c6": 45,
+   "r10c10": 46,
+   "r10c13": 47,
+   "r11c3": 48,
+   "r11c5": 49,
+   "r11c8": 50,
+   "r11c9": 51,
+   "r12c1": 52,
+   "r12c2": 53,
+   "r12c4": 54,
+   "r12c8": 55,
+   "r12c12": 56,
+   "r13c2": 57,
+   "r13c6": 58,
+   "r13c10": 59
+  },
+  "rule_applied": [
+   {
+    "rule": "standing_headings",
+    "name": "Try Your Luck With This Deep One",
+    "said": "Try Your Luck With This Deep One",
+    "as": "Title",
+    "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (19 puzzles), the same each week; the owner decided it is each puzzle's Title (not a standing Feature heading), so readers who wrote it as a Feature are answered by the rule",
+    "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+    "decided": {
+     "by": "owner",
+     "at": "2026-12-13",
+     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+     "question": "Should \"Try Your Luck With This Deep One\" be the Title on all 19 Richmond Planet puzzles that print it, from 1924-11-22 to 1925-08-15?",
+     "words": "yes to both, title on all 19",
+     "note": "the other yes was to a GAMES dev session's question"
+    }
+   }
+  ],
+  "transcription": "sha256:899bf0840262525f40d4e9a3da75b850859d3af43d556ed8f78205f01ab58994",
+  "inputs": {
+   "readings/1.xd": "sha256:1c3d56468eca1ddd5da749d63379d42b34ae0890b9bb20a196d7be7fea34d8fd",
+   "readings/1.doubts.tsv": "sha256:5c45960bbf58339cb45ae066cbe4f7573beaa8ecb72783a6d75e9226782f3617",
+   "readings/2.xd": "sha256:1c3d56468eca1ddd5da749d63379d42b34ae0890b9bb20a196d7be7fea34d8fd",
+   "readings/2.doubts.tsv": "sha256:794e5bb732f0f57380a08aadae1238047e7ffbd3b8824505db76513fab2b7ccb",
+   "compare.json": "sha256:f68760b9bd125a6767522e3a81fef11690591baf4fe75fa4629cbb338efa45ad",
+   "trace.json": "sha256:4c7ebedc0b8276ff49a7c4b2a534614a4b06086ce958108f7208af4065afd927",
+   "checks.json": "sha256:4b5d4da5dd477ac8510a8933595bce84bb1e82a6243bc450b0875ce693a64263",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:7d31a9be1e4c0d07759016a3da9b3dd7a3b539b1a4bd54515ffb743f6c719264"
+  }
+ }
+}

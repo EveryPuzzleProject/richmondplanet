@@ -1,0 +1,26 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/2",
+ "issue": "1924-10-25",
+ "made": "2026-12-13T21:46:35Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [],
+ "counts": {
+  "paired": 0,
+  "pinned": 0,
+  "unsolved": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1924-10-25/count.json": "sha256:006c6af3dda0b4f33878b165dea36c6e95a250ab64f23ac9e0555c7d2b8f0cd0",
+  "1924-11-01/count.json": "sha256:072a8e4ff6c6fef9a26e44948cef33e427796df2e2ecb26607a8632e47a73396",
+  "1924-11-15/count.json": "sha256:29d13fc0700f53885a7869444e29ffa22b9eff470d47e779b6ca9fa730453a2e",
+  "1924-10-25/pages.json": "sha256:228bae02d9594c482b6137aad1d6a14add1aa88974e6c8e2ae3e8a41ce6932f7",
+  "1924-11-01/pages.json": "sha256:e0b9201b796ee027deac1a9628c4fbe5e23eb9048488923b46d851883e300404",
+  "1924-11-15/pages.json": "sha256:870bf91eb9c95d292b924195f1273aeac79437af349c0bf2f15221ba4e370aad",
+  "rules/harvest.json": "sha256:957458f235a84b683ea754b0abfdb23cfa287547f0f2f39d1e0487a40f2b70cc",
+  "rules/pins.tsv": "none"
+ }
+}

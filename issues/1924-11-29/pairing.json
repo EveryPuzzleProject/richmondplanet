@@ -1,0 +1,100 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/2",
+ "issue": "1924-11-29",
+ "made": "2026-12-13T21:46:35Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "planet1924-11-29",
+   "title": "Try Your Luck With This Deep One",
+   "size": "12x13",
+   "rule": [
+    "later issue",
+    "same issue"
+   ],
+   "window": [
+    "1924-11-29",
+    "1924-12-06",
+    "1924-12-13"
+   ],
+   "candidates": [
+    {
+     "issue": "1924-12-06",
+     "page": "s0-L000",
+     "scan": "richmond-planet-1924-12-06",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      2645,
+      3890,
+      3042,
+      4294
+     ],
+     "by": "grid finder",
+     "key": "s0-L000-g2",
+     "copy_of": "s0-L000-g2",
+     "window_at": null,
+     "mismatches": 11,
+     "title": "ANSWER TO LAST WEEK'S PUZZLE",
+     "answers": {
+      "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+      "title": "",
+      "folio": null
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      11
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1924-12-06",
+    "source": "scan",
+    "scan": "richmond-planet-1924-12-06",
+    "leaf": 0,
+    "page": "s0-L000",
+    "box": [
+     2645,
+     3890,
+     3042,
+     4294
+    ],
+    "by": "grid finder",
+    "key": "s0-L000-g2",
+    "mismatches": 11,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "unsolved": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1924-11-29/count.json": "sha256:49691cb8bd3cef5bb8184eee10344664bd3a2267a11f5096f68e3ea637ddd03e",
+  "1924-12-06/count.json": "sha256:6285812841ecd53baa50e4a0785df11590b5ff51cc782eff82d664942cd7e50a",
+  "1924-12-13/count.json": "sha256:1490801e070dfc2e3d838da8497d251131fbe4321897bb0f395c04d7d303ab3b",
+  "1924-11-29/pages.json": "sha256:76de06e36cfac52cef7157cbddb438b655a65d84da36316d5a6e7133e2981b1d",
+  "1924-12-06/pages.json": "sha256:fac0d2d344647efaa379081144b0ae5d15d93b256b180e7e92fe64ebced2828e",
+  "1924-12-13/pages.json": "sha256:0793d121dabf514c1abb01a5f0e92e89e98b3670889ccf127093dd66235c6e8f",
+  "rules/harvest.json": "sha256:957458f235a84b683ea754b0abfdb23cfa287547f0f2f39d1e0487a40f2b70cc",
+  "rules/pins.tsv": "none"
+ }
+}

@@ -1,0 +1,799 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1924-12-13",
+ "publication": "planet",
+ "made": "2026-12-13T19:25:27Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1924-12-13",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:713fe8fdf5094772eeff52ce24117209c4ccafbf6e044914e3e50909e40813a6",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1924-12-13",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3316,
+    4758
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:b769501b4d3c7f3e87581e79acb44ae9f9502b1526c749f728aec093a0f8995b"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:80dae507ff3361592185efe1034957a4d4b1dc40d6eb05bdde6198634ab88081"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:49b6172502365cc9fb6f99511c9d3399fb97f3acdd6432b1e8021dab62db63a3"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:49b6172502365cc9fb6f99511c9d3399fb97f3acdd6432b1e8021dab62db63a3"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      2594,
+      3792,
+      2977,
+      4190
+     ],
+     "quad": [
+      [
+       2593.7,
+       3795.4
+      ],
+      [
+       2977.2,
+       3792.0
+      ],
+      [
+       2976.2,
+       4184.7
+      ],
+      [
+       2595.1,
+       4189.6
+      ]
+     ],
+     "rows": 14,
+     "cols": 14,
+     "filled": true,
+     "cells": [
+      "......##......",
+      ".#.#..##..#.#.",
+      ".....#..#.....",
+      "...#......#...",
+      "....#....#....",
+      "..##......##..",
+      "##....##....##",
+      "##....##....##",
+      "..##......##..",
+      "....#....#....",
+      "...#......#...",
+      ".....#..#.....",
+      ".#.#..##..#.#.",
+      ".......#......"
+     ],
+     "pitch": 26.5,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      1489,
+      3413,
+      2279,
+      4033
+     ],
+     "quad": [
+      [
+       1492.4,
+       3419.4
+      ],
+      [
+       2279.5,
+       3412.9
+      ],
+      [
+       2279.2,
+       4030.8
+      ],
+      [
+       1488.6,
+       4032.8
+      ]
+     ],
+     "rows": 13,
+     "cols": 15,
+     "filled": false,
+     "cells": [
+      ".......#.......",
+      "......#.#......",
+      ".....#...#.....",
+      ".#..#.....#..#.",
+      ".##....#....##.",
+      "...#.......#...",
+      "#...#.#.#.#...#",
+      "...#.......#...",
+      ".##....#....##.",
+      ".#..#.....#..#.",
+      ".....#...#.....",
+      "......#.#......",
+      "..............."
+     ],
+     "pitch": 47.8,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 843,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      146,
+      273,
+      214,
+      319
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SIX",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      191,
+      688,
+      363,
+      777
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HINTS",
+     "n": 1
+    },
+    {
+     "id": "b3",
+     "box": [
+      188,
+      934,
+      919,
+      1820
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "What I Think About 1925",
+     "n": 23
+    },
+    {
+     "id": "b4",
+     "box": [
+      192,
+      2542,
+      973,
+      2676
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Mary's little lamb was awarded the grand championship at the",
+     "n": 6
+    },
+    {
+     "id": "b5",
+     "box": [
+      160,
+      3120,
+      572,
+      4565
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      1
+     ],
+     "first": "By Arthur",
+     "n": 56
+    },
+    {
+     "id": "b6",
+     "box": [
+      386,
+      444,
+      1218,
+      573
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Magazine",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      450,
+      689,
+      744,
+      761
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HILARITIES",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      243,
+      1874,
+      745,
+      1958
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Mary HAD a Litue",
+     "n": 1
+    },
+    {
+     "id": "b9",
+     "box": [
+      582,
+      2771,
+      992,
+      4566
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "air, sung from poles far apart.",
+     "n": 75
+    },
+    {
+     "id": "b10",
+     "box": [
+      224,
+      2818,
+      327,
+      2859
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "hie",
+     "n": 1
+    },
+    {
+     "id": "b11",
+     "box": [
+      450,
+      3029,
+      513,
+      3091
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "iral",
+     "n": 2
+    },
+    {
+     "id": "b12",
+     "box": [
+      819,
+      682,
+      1143,
+      756
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HAPPENINGS",
+     "n": 1
+    },
+    {
+     "id": "b13",
+     "box": [
+      670,
+      1457,
+      872,
+      1721
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "John H.Perry",
+     "n": 5
+    },
+    {
+     "id": "b14",
+     "box": [
+      735,
+      1896,
+      901,
+      1935
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Lan.",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      1234,
+      246,
+      2323,
+      2632
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      7
+     ],
+     "first": "PLANET, RIOHMOND, VIRGINLA",
+     "n": 138
+    },
+    {
+     "id": "b16",
+     "box": [
+      1213,
+      676,
+      1399,
+      753
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HELPS",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      1086,
+      887,
+      1411,
+      942
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Photo Through Air",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      1044,
+      2505,
+      1448,
+      2657
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Above is a photograph of Presi-",
+     "n": 6
+    },
+    {
+     "id": "b19",
+     "box": [
+      992,
+      2756,
+      1396,
+      3723
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Poem",
+     "n": 34
+    },
+    {
+     "id": "b20",
+     "box": [
+      1065,
+      3860,
+      1151,
+      3895
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CRIME",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      1027,
+      4012,
+      1366,
+      4213
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Josh",
+     "n": 7
+    },
+    {
+     "id": "b22",
+     "box": [
+      1525,
+      2724,
+      2316,
+      3119
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Providegce",
+     "n": 36
+    },
+    {
+     "id": "b23",
+     "box": [
+      1462,
+      3197,
+      2329,
+      3413
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Try Your Lu",
+     "n": 6
+    },
+    {
+     "id": "b24",
+     "box": [
+      1402,
+      3315,
+      1445,
+      3340
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OW",
+     "n": 1
+    },
+    {
+     "id": "b25",
+     "box": [
+      1465,
+      4061,
+      1908,
+      4604
+     ],
+     "clue_lines": 18,
+     "heading": "VERTI",
+     "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      9,
+      10,
+      11,
+      12,
+      15,
+      18,
+      22,
+      23,
+      26,
+      28
+     ],
+     "first": "VERTICAL",
+     "n": 23
+    },
+    {
+     "id": "b26",
+     "box": [
+      1910,
+      2024,
+      2324,
+      2700
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SALLY WHIRLED ABOUT. HER",
+     "n": 26
+    },
+    {
+     "id": "b27",
+     "box": [
+      1903,
+      4059,
+      2225,
+      4600
+     ],
+     "clue_lines": 22,
+     "heading": null,
+     "numbers": [
+      30,
+      32,
+      33,
+      34,
+      35,
+      38,
+      39,
+      40,
+      41,
+      42,
+      44,
+      45,
+      47,
+      48,
+      50,
+      52,
+      54,
+      55,
+      57,
+      58,
+      60,
+      61
+     ],
+     "first": "30 The point of a pen.",
+     "n": 22
+    },
+    {
+     "id": "b28",
+     "box": [
+      2306,
+      331,
+      2754,
+      2768
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN ",
+     "numbers": [],
+     "first": "h of you",
+     "n": 111
+    },
+    {
+     "id": "b29",
+     "box": [
+      2316,
+      2807,
+      2725,
+      3122
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Wa...",
+     "n": 15
+    },
+    {
+     "id": "b30",
+     "box": [
+      2343,
+      3188,
+      3224,
+      3720
+     ],
+     "clue_lines": 32,
+     "heading": "HORIZ",
+     "numbers": [
+      1,
+      7,
+      14,
+      16,
+      17,
+      18,
+      20,
+      21,
+      22,
+      24,
+      25,
+      27,
+      29,
+      32,
+      34,
+      36,
+      37,
+      38,
+      39,
+      43,
+      45,
+      46,
+      48,
+      49,
+      51,
+      53,
+      56,
+      57,
+      59,
+      61,
+      62,
+      63
+     ],
+     "first": "HORIZONTAL",
+     "n": 35
+    },
+    {
+     "id": "b31",
+     "box": [
+      2562,
+      4305,
+      2605,
+      4329
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "E.",
+     "n": 1
+    },
+    {
+     "id": "b32",
+     "box": [
+      2783,
+      1237,
+      3214,
+      1274
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"FATHER OF RADIO\" DAUGHTER.",
+     "n": 1
+    },
+    {
+     "id": "b33",
+     "box": [
+      2777,
+      1335,
+      3217,
+      1568
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "New York—Five million radio fans",
+     "n": 9
+    },
+    {
+     "id": "b34",
+     "box": [
+      2778,
+      1650,
+      3213,
+      1791
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      0
+     ],
+     "first": "Have the Plauet sent to your ad.",
+     "n": 5
+    },
+    {
+     "id": "b35",
+     "box": [
+      2807,
+      2221,
+      3186,
+      3110
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Beautiful Girl",
+     "n": 34
+    },
+    {
+     "id": "b36",
+     "box": [
+      2718,
+      3286,
+      2779,
+      3319
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "MAE",
+     "n": 1
+    },
+    {
+     "id": "b37",
+     "box": [
+      2643,
+      4345,
+      3008,
+      4522
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "241MKDOW2",
+     "n": 2
+    },
+    {
+     "id": "b38",
+     "box": [
+      3045,
+      4360,
+      3144,
+      4403
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Na174",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWER TO LAST WEEK'S",
+     "line": "ANSWER TO LAST WEEK'S PUZZLE",
+     "box": [
+      2343,
+      3636,
+      3224,
+      3720
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

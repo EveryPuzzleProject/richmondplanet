@@ -1,0 +1,8 @@
+where	wrote	confidence	how	alternative	why
+Feature	Try Your Luck With This Deep One	likely	context	Title	headline reused on the following week's puzzle, so taken as a recurring feature, not a title
+A32	Ship's diary.	likely	context	Ship's d'ary.	broken type: i of diary printed as an apostrophe-like mark
+A55	Load dice in order to cheat.	likely	sight		broken i in dice
+D44	Period of time.	likely	sight		broken i in Period
+D56	Minister (Degree)	likely	sight		broken i in Minister; no closing period visible
+A26	An exclamation used by horsemen	likely	sight	An exclamation used by horsemen.	line runs to the column rule; no period visible
+D36	Substance resulting from decomposition by electrolosys.	likely	sight		misprint? (electrolysis); decom- hyphen at line end removed

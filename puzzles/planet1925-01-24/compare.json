@@ -1,0 +1,52 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T20:34:03Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:7d4986debece07a80b6d845ff6ef1e10d5c0ff169e9029b10b0ff5168f5c423f",
+  "readings/2.xd": "sha256:8ba08e11b2b207c41f27c526667c109078a2416b209816f189890369d129d366"
+ },
+ "counts": {
+  "values": 116,
+  "agreed": 115,
+  "differ": 1,
+  "agreement": 0.9914,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 81,
+    "agreed": 81
+   },
+   "clue": {
+    "values": 31,
+    "agreed": 31
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Byline",
+   "kind": "header",
+   "values": {
+    "1": null,
+    "2": "by Magdalee Tuck"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "a header one reader did not write: which line is which header is a person's call"
+   }
+  }
+ ]
+}

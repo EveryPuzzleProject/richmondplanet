@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:45d67e278b283e59c159299d4942a18ad3a22681cb580521ccd74582cdb2cc83",
+  "s2-leaf0000": "sha256:b769501b4d3c7f3e87581e79acb44ae9f9502b1526c749f728aec093a0f8995b"
+ },
+ "tokens": 1429859,
+ "seconds": 171.3,
+ "made": "2026-12-13T20:28:57Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:c562f1c59021d0a0ad63f1b0e3c21184b56e97f96badf7f103b80b79417c0721",
+ "doubts": "sha256:bc019c7e9cbc91589b0b4109f4053c5afd5ff707c91de85187637b7f1cd98589",
+ "notes": "GRID: 14x14 (across by down), counted on the puzzle grid on leaf0000 (numbers 1..58 visible; bottom row cut at the edge) and on the key.\n\nKey used: the small \"Answer to last week's puzzle\" grid on s2-leaf0000, outlined by the key finder. Its pattern and letters fit this grid's numbering and every clue (SORROW/MELTED, NADAB, RIMNUT, KUTCH, TOLEDO, SWANEE...), so it is this puzzle's key.\n\nCredit: printed only in the intro sentence \"Corris L. Prior made the puzzle which we are publishing this week...\"; no separate byline, so no Byline header.\n\nVertical list prints 2 before 1 (2 A cowboy exhibition, 1 A musical composition); written in grid order.\n\nKey problems: bottom row of the key is faded: r14c1 and r14c14 show no trace (written ?), c2-c3 only faint marks. r13c5 printed R (55 Preposition reads RT, 49 Fish reads SHRD): looks like a key misprint for A, written as printed. 24 Seaweed reads ALGE in the key. 38 \"Fractions of one hundred\" = TENTHS as printed.\n\nSmudge over r13-r14 c7-c8 in both puzzle grid and key; those are black squares.\n\nNo circled or shaded squares. All grid words have printed clues.\n\nSELF-CHECK: script over out.xd: 36 across + 32 down clues = 68 = slot count; numbering of the grid matches every clue number; every answer length matches its slot; all checks passed.\n",
+ "usage": {
+  "input": 32,
+  "output": 18417,
+  "cache_read": 1342604,
+  "cache_write": 68806
+ },
+ "dollars": 0.981,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa6f869ddd56937dd.jsonl): every model call's usage, at list prices"
+}

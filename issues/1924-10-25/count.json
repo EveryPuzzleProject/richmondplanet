@@ -1,0 +1,116 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1924-10-25",
+ "publication": "planet",
+ "made": "2026-12-13T21:10:21Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:228bae02d9594c482b6137aad1d6a14add1aa88974e6c8e2ae3e8a41ce6932f7",
+  "map.json": "sha256:f9cd84451755ebc64d95a844367d4fe05e8db0722e83423c51a1ed770d0d515e",
+  "decisions.jsonl": "sha256:c2a4a03ee5ce131e16f1e1d35f94981b1e382a7e8da86a849d4cb26849312db2"
+ },
+ "repeats_confirmed": [
+  {
+   "grid": "s0-L000-g2",
+   "same_as": "1924-10-18/s0-L000-g2",
+   "by": "Claude (agent), for the owner",
+   "at": "2026-12-13T21:10:20Z"
+  }
+ ],
+ "parts_confirmed": [],
+ "puzzles": [],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g3",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1924-10-25",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    1546,
+    2021,
+    1991,
+    2589
+   ],
+   "rows": 11,
+   "cols": 9,
+   "filled": true,
+   "title": "Correct Answer to Cross Word Puzzle",
+   "answers": {
+    "quote": "Correct Answer to Cross Word Puzzle",
+    "title": ""
+   },
+   "twins": []
+  },
+  {
+   "id": "s0-L000-g4",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1924-10-25",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    1207,
+    2030,
+    1550,
+    2445
+   ],
+   "rows": 8,
+   "cols": 7,
+   "filled": true,
+   "title": "Correct Answer to Cross Word Puzzle",
+   "answers": {
+    "quote": "Correct Answer to Cross Word Puzzle",
+    "title": ""
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [
+  {
+   "id": "s0-L000-g1",
+   "page": "s0-L000",
+   "kind": "advertisement",
+   "notes": "checkered border of the Hi-Ja hair dressing advertisement ('DISCOVERED')",
+   "box": [
+    1638,
+    410,
+    2421,
+    1320
+   ],
+   "rows": 39,
+   "cols": 37
+  }
+ ],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid split",
+   "why": "g3 and g4 are two halves of one printed answer grid; the lower-left rows below g4 (b18 area) are in neither box"
+  }
+ ],
+ "counts": {
+  "printed": 0,
+  "by_kind": {
+   "crossword": 0,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 0,
+  "letter_grid": 0,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 2,
+  "not_puzzles": 1,
+  "doubts": 1
+ },
+ "repeats_out": [
+  "planet1924-10-25"
+ ]
+}

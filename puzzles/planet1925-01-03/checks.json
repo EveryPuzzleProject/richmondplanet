@@ -1,0 +1,91 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:34:01Z",
+ "inputs": {
+  "readings/1.xd": "sha256:02c3f8b5355361ffdeb4dd51341cada6f5637ac5fb50d32ae46a3fa54324cbd9",
+  "readings/2.xd": "sha256:abf729cfd15247ba87106396ac0ab92ee1653c5b772e9058130a661b529ba08e",
+  "compare.json": "sha256:09888ff8634d4dec3de5891452f47e46ded53b7bc180b1b1d9734990fe82878c",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:158abab7a08a49067ede36963a9061c639f8b3a8b6a9d0cae946f193b93d936e",
+  "trace.json": "sha256:05957d9a96352a151e50c51f07c2970037adbeb90e86ef837b50954f911d00f9"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 6,
+ "failed": 2,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "61 clues for 62 slots; no clue for A37, A41, A43, A46, A49, A53, D36, D40, D42, D44, D47, D51; no slot for A36, A39, A42, A44, A47, A50, D37, D41, D43, D46, D49"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": false,
+   "says": "reading 1: answer not the slot's: A40, A45, A48, A51, A52, D38, D39, D50; reading 2: answer not the slot's: A40, A45, A48, A51, A52, D38, D39, D50"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "61 clues for 62 slots; no clue for A37, A41, A43, A46, A49, A53, D36, D40, D42, D44, D47, D51; no slot for A36, A39, A42, A44, A47, A50, D37, D41, D43, D46, D49"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A40, A45, A48, A51, A52, D38, D39, D50"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "61 clues for 62 slots; no clue for A37, A41, A43, A46, A49, A53, D36, D40, D42, D44, D47, D51; no slot for A36, A39, A42, A44, A47, A50, D37, D41, D43, D46, D49"
+   },
+   {
+    "code": "answers-fit",
+    "ok": false,
+    "says": "answer not the slot's: A40, A45, A48, A51, A52, D38, D39, D50"
+   }
+  ]
+ }
+}

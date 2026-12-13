@@ -1,0 +1,473 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1925-03-21",
+ "publication": "planet",
+ "issue": "1925-03-21",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1925-03-21",
+   "scan": "richmond-planet-1925-03-21",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1564,
+    3521,
+    2319,
+    4096
+   ],
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (12x12); bottom row barely printed (only stubs of its rules): its bottom edge placed by pitch, and it reads all white, unreliable) stage, record ?): its quad's bounding box, grid s0-L000-g2 13x13",
+   "grid": "s0-L000-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1925-03-21",
+   "scan": "richmond-planet-1925-03-21",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1502,
+    3190,
+    3263,
+    4601
+   ],
+   "area_from": "OCR text blocks b26, b28, b29 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b26",
+    "b28",
+    "b29"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1925-03-28",
+   "scan": "richmond-planet-1925-03-28",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2650,
+    3890,
+    3037,
+    4285
+   ],
+   "area_from": "the grid finder (s0-L000-g1): 3 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:928ba7499e7363e1076fc664d6cedf12c5bfc9f246d6479bbfbbd03fe025743c",
+  "map_json": "sha256:135c652207ce94588abd14e57ab60e6b0c3af06d7dcde2b10332a09682fd1ab0",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-03-21/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 45 of the grid's 46 clue numbers start OCR lines in the areas named (98%, at least 40%); 45 of the 54 numbers read are start squares of the grid (83%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-03-28 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:56:53Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-03-28 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:29:12Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:29:13Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:34:13Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "236 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:34:15Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 56, loose 8, page only 0; squares grid loose, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:34:15Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:34:15Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:34:39Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 2 wait for a person"
+  },
+  {
+   "at": "2026-12-13T21:11:05Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T21:11:06Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g2 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (12x12); bottom row barely printed (only stubs of its rules): its bottom edge placed by pitch, and it reads all white, unreliable) stage, record ?): its quad's bounding box, grid s0-L000-g2 13x13)"
+  },
+  {
+   "at": "2026-12-13T21:47:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:50:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T21:59:12Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T21:59:33Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: planet1925-03-21 (its date's next free letter (pinned in fixes/xdids.tsv)), batch planet-1924-25; edition made, manifest held (not-published: the edition of the batch planet-1924-25 has not been published)",
+   "state": "shipped"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "Try Your Luck With This Deep One",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Title: Try Your Luck With This Deep One",
+    "why": "heading may be the puzzle's own title rather than a recurring feature; the next week's page prints the same heading"
+   },
+   {
+    "value": "grid",
+    "reading": 1,
+    "where": "grid",
+    "wrote": "13x13, row 13 EDGES###LAYER",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "12 rows as drawn",
+    "why": "puzzle diagram shows only 12 rows (bottom row not printed, cut); row 13 and its pattern taken from the answer key, which matches A53/A54 clues"
+   },
+   {
+    "value": "clue:A6",
+    "reading": 1,
+    "where": "A6",
+    "wrote": "Begin.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Begin. ....",
+    "why": "trailing leader dots printed after the clue, left out as filler"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 1,
+    "where": "A17",
+    "wrote": "Personal pronoun.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Personal pronoun. ..",
+    "why": "trailing leader dots printed after the clue, left out as filler"
+   },
+   {
+    "value": "clue:A18",
+    "reading": 1,
+    "where": "A18",
+    "wrote": "Aged.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Aged. ......",
+    "why": "trailing leader dots printed after the clue, left out as filler"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 1,
+    "where": "A13",
+    "wrote": "Machine to sow with.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Mach'ne",
+    "why": "broken type in \"Machine\""
+   },
+   {
+    "value": "clue:A49",
+    "reading": 1,
+    "where": "A49",
+    "wrote": "Instrument for sewing.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "sew'ng",
+    "why": "broken type in \"sewing\""
+   },
+   {
+    "value": "clue:A6",
+    "reading": 2,
+    "where": "A6",
+    "wrote": "Begin.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Begin. ....",
+    "why": "trailing leader dots after the clue left out as filler"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 2,
+    "where": "A17",
+    "wrote": "Personal pronoun.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Personal pronoun. ..",
+    "why": "trailing leader dots after the clue left out as filler"
+   },
+   {
+    "value": "clue:A18",
+    "reading": 2,
+    "where": "A18",
+    "wrote": "Aged.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Aged. ......",
+    "why": "trailing leader dots after the clue left out as filler"
+   },
+   {
+    "value": "clue:A54",
+    "reading": 2,
+    "where": "A54",
+    "wrote": "Stratum",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Stratum.",
+    "why": "no period visible; last line of column, may be faint"
+   },
+   {
+    "value": "grid",
+    "reading": 2,
+    "where": "grid",
+    "wrote": "13 rows: bottom row EDGES###LAYER",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "12 rows",
+    "why": "puzzle grid's 13th row is faint and cut off at the bottom (no numbers or black squares visible); its squares and the blacks at c6-c8 taken from the answer key and clues A53/A54"
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c9": 6,
+   "r1c10": 7,
+   "r1c11": 8,
+   "r1c12": 9,
+   "r1c13": 10,
+   "r2c1": 11,
+   "r2c6": 12,
+   "r2c8": 13,
+   "r3c1": 14,
+   "r3c4": 15,
+   "r3c7": 16,
+   "r3c12": 17,
+   "r4c1": 18,
+   "r4c3": 19,
+   "r4c5": 20,
+   "r4c11": 21,
+   "r5c1": 22,
+   "r5c4": 23,
+   "r5c6": 24,
+   "r5c10": 25,
+   "r6c2": 26,
+   "r6c5": 27,
+   "r6c8": 28,
+   "r6c9": 29,
+   "r7c3": 30,
+   "r7c9": 31,
+   "r8c2": 32,
+   "r8c6": 33,
+   "r8c8": 34,
+   "r8c12": 35,
+   "r9c1": 36,
+   "r9c6": 37,
+   "r9c7": 38,
+   "r9c10": 39,
+   "r9c13": 40,
+   "r10c1": 41,
+   "r10c5": 42,
+   "r10c9": 43,
+   "r10c11": 44,
+   "r11c1": 45,
+   "r11c4": 46,
+   "r11c10": 47,
+   "r11c12": 48,
+   "r12c1": 49,
+   "r12c3": 50,
+   "r12c8": 51,
+   "r12c11": 52,
+   "r13c1": 53,
+   "r13c9": 54
+  },
+  "rule_applied": [
+   {
+    "rule": "standing_headings",
+    "name": "Try Your Luck With This Deep One",
+    "said": "Try Your Luck With This Deep One",
+    "as": "Title",
+    "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (19 puzzles), the same each week; the owner decided it is each puzzle's Title (not a standing Feature heading), so readers who wrote it as a Feature are answered by the rule",
+    "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+    "decided": {
+     "by": "owner",
+     "at": "2026-12-13",
+     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+     "question": "Should \"Try Your Luck With This Deep One\" be the Title on all 19 Richmond Planet puzzles that print it, from 1924-11-22 to 1925-08-15?",
+     "words": "yes to both, title on all 19",
+     "note": "the other yes was to a GAMES dev session's question"
+    }
+   }
+  ],
+  "transcription": "sha256:0474983e8bcb2a9df9a60742ae43630f938e2f73fc6ba493178278e3041d7166",
+  "inputs": {
+   "readings/1.xd": "sha256:6b8655d3165735871164be86ba1e61f8a527c8314e9f1c94a02d0b3c71d4e2bf",
+   "readings/1.doubts.tsv": "sha256:b7b0319ac9c4e73d6e09a79cde9ff8d42d5cdca91424f3fae92c9c0a2119dcc1",
+   "readings/2.xd": "sha256:abd38f1ac4712f56aaefc80b5419e3a2f41a04dc08db4075042b27f5e62d3fc5",
+   "readings/2.doubts.tsv": "sha256:45a7ac5fa7dde79a043f926df9297f86de900c7221cc96ccc12e22c39f6d1502",
+   "compare.json": "sha256:c142656e8fdf7df03e0da5d9c3392e4a138c6218423b3b3972f3881bafc4130f",
+   "trace.json": "sha256:302c42ca7950e64a489c2efacec9eb3c52e5d83b41959eead0a29b08f27c93a0",
+   "checks.json": "sha256:b35f265120ecfe05f9e0b59177ce0e4b2f1dd2cbf01b3dc62e4e106a31794a6a",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:7d31a9be1e4c0d07759016a3da9b3dd7a3b539b1a4bd54515ffb743f6c719264"
+  }
+ },
+ "pages_provenance_only_since": {
+  "sha256:75cac0d309556bb55ea02642b57bc64d0503efdc1a94ad06de55e42b20f306ca": "sha256:0f11547b5109ad30814b9c4e0d801b8709a99450dac824685e45f4f794fe32f6"
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T21:59:33Z",
+  "xdid": "planet1925-03-21",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "planet-1924-25",
+  "xd": "xd/planet1925-03-21.xd",
+  "xd_sha256": "sha256:847e97fa580c3720bcf82e19bcaa0eaf668c322d05b57b9009d57088611491a8",
+  "xd_fp": "df1a8ae8e6d9",
+  "transcription": "sha256:0474983e8bcb2a9df9a60742ae43630f938e2f73fc6ba493178278e3041d7166",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1925-03-21",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/planet1925-03-21.xd",
+   "sha256": "847e97fa580c3720bcf82e19bcaa0eaf668c322d05b57b9009d57088611491a8",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch planet-1924-25 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g74c11db",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "9327091f78c4763e"
+  },
+  "grade": "clean"
+ }
+}

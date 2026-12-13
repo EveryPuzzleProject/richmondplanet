@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:b332146da55de3199c14e29c6f01e58f39e7cc63071a08caaf5d04638dc748f1",
+  "s2-leaf0000": "sha256:199a463e0992cb0eb06e816241fef203320706c2cd7cc07ea8a043fb88d899b2"
+ },
+ "tokens": 2069775,
+ "seconds": 206.0,
+ "made": "2026-12-13T20:29:14Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:703c4e4d492a1bf9ba17edd410ad9d08e0ad514025ca8144f1105b132d351867",
+ "doubts": "sha256:dc342b836ebaad4a3f0252f5ca57f6d581b5750a57eafd4ad47715301ca9212b",
+ "notes": "GRID: 15x15 (counted 15 across by 15 down on the puzzle grid; matches key).\n\nSolution used: \"LAST WEEK'S PUZZLE\" key on s2-leaf0000 (lower right, the outlined one). Its block pattern matches this grid square for square and its words fit the clues (PREP, MAST, ANANA, NIAGARA...).\n\nTitle from the headline \"Try Your Luck With This Deep One\". Author from the intro paragraph (\"this cross-word puzzle as arranged by Bruce Cole\"); no separate credit line, so no Byline header.\n\nNumbering: across clue for NIAGARA is printed as \"19\"; written as A21. 19 across (NAP) has no printed clue. 23 down's number prints like \"2³\". 25 down is printed at the top of the last column, out of order (before the end of 18 down's \"ten one.\"); placed in order here.\n\nKey oddities: 35 down reads INX in the key (X from EXTOL); the clue points to INK. Key cell r14c15 has a damaged letter, read as N (NEON). Two round spots in the key at r8c2 and r8c15 are specks on black squares, not letters.\n\nClue text is often broken type; several spelling errors kept as printed (Conjuuction, Yhat, Abbrreviation, Zane Gray, enuf).\n\nNo circled or shaded squares.\n\nSELF-CHECK: script over out.xd: grid 15 rows x 15, all rows equal; 40 across slots / 39 across clues (A19 NAP unclued), 40 down slots / 40 down clues; every clue number is a slot start in the grid's numbering; every answer equals its slot's letters and length.\n",
+ "usage": {
+  "input": 44,
+  "output": 21742,
+  "cache_read": 1966720,
+  "cache_write": 81269
+ },
+ "dollars": 1.2347,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af665f2dc56517f4b.jsonl): every model call's usage, at list prices"
+}

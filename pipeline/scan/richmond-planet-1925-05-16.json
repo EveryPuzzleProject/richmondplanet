@@ -1,0 +1,141 @@
+{
+ "scan:richmond-planet-1925-05-16/0000": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:24585dd0f2e7b43eeba231aac5133aa69623cf4d3b3991b5195911f635c9bf5c"
+   },
+   "made": "2026-12-13T19:21:02+00:00",
+   "output": "sha256:d88be37eda408a865695ed5e95ecdd09d3d7094c0457d16531e680644244083c",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-13T19:21:01+00:00",
+   "output": "sha256:24585dd0f2e7b43eeba231aac5133aa69623cf4d3b3991b5195911f635c9bf5c",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:24585dd0f2e7b43eeba231aac5133aa69623cf4d3b3991b5195911f635c9bf5c"
+   },
+   "made": "2026-12-13T19:21:01+00:00",
+   "output": "sha256:d88be37eda408a865695ed5e95ecdd09d3d7094c0457d16531e680644244083c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:24585dd0f2e7b43eeba231aac5133aa69623cf4d3b3991b5195911f635c9bf5c"
+   },
+   "made": "2026-12-13T19:21:21+00:00",
+   "output": "sha256:ad9d92e387c0fcd3ca1a15f6ba17aad45dc331c60285cab86897565295a9147f",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:richmond-planet-1925-05-16/0000#fit-15b2351d7758bfed": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:4485b7f379411923eb4f5782089cb9c3d6bc679a35706c4f0845b15dd272a8a0",
+    "image": "sha256:24585dd0f2e7b43eeba231aac5133aa69623cf4d3b3991b5195911f635c9bf5c"
+   },
+   "made": "2026-12-13T19:32:14+00:00",
+   "output": "sha256:eeec194a4b21a290619b6b3b9f85e10443ade85e84dc30bde1ea64c57471efed",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:richmond-planet-1925-05-16/0000#fit-4cd1615d896bd289": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:c40de7f6d85cf4ba31fbcea4c3975d986e2a37e49b7b0307150c6c1753df0a79",
+    "image": "sha256:24585dd0f2e7b43eeba231aac5133aa69623cf4d3b3991b5195911f635c9bf5c"
+   },
+   "made": "2026-12-13T19:57:11+00:00",
+   "output": "sha256:3a53cd0f83bc2f54bc291981216e543ea70067f31c36ae0cae5f9f65843262b8",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:richmond-planet-1925-05-16/0000#fit-593068fc93fd9c43": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:b2eecdac4bbce6484c713ce05deccd3943ada8f068b046e7ec5658e59c900d43",
+    "image": "sha256:24585dd0f2e7b43eeba231aac5133aa69623cf4d3b3991b5195911f635c9bf5c"
+   },
+   "made": "2026-12-13T19:57:11+00:00",
+   "output": "sha256:ff3da4c0a8208339b8a42a8e6d346400c060dda6a8f54f8b79e800c1bb07e33c",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:richmond-planet-1925-05-16/0000#fit-a80c714f13b6b912": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:fc75b88d67b2d9e48504f50ecc51de867a4da91d7a8b2c444205632d9daa7167",
+    "image": "sha256:24585dd0f2e7b43eeba231aac5133aa69623cf4d3b3991b5195911f635c9bf5c"
+   },
+   "made": "2026-12-13T19:57:11+00:00",
+   "output": "sha256:a032baca9501ae1f1af6995810dfb65f2f672ae1b9407a77b8883f05987c4677",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:richmond-planet-1925-05-16/0000#fit-b66db85d48910f2b": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:5bf6530074a9bd2d7a8df8e5245d8c4aa04275202bdb11148a49bb61db8b5479",
+    "image": "sha256:24585dd0f2e7b43eeba231aac5133aa69623cf4d3b3991b5195911f635c9bf5c"
+   },
+   "made": "2026-12-13T19:32:14+00:00",
+   "output": "sha256:2daa4591e97d4a766d6e216038715346f47ab470182ab6a943b8292a576b44ed",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ }
+}

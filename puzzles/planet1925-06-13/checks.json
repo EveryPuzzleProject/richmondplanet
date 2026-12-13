@@ -1,0 +1,91 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:34:35Z",
+ "inputs": {
+  "readings/1.xd": "sha256:b6da41272ec01c21407bee3b144c96ed58d0956afc8c5526b2024d963dc6f4fc",
+  "readings/2.xd": "sha256:b6da41272ec01c21407bee3b144c96ed58d0956afc8c5526b2024d963dc6f4fc",
+  "compare.json": "sha256:b2709b70e13bae04e6526f1865f0bd599c18220a3b302f818d6869e270d0aafa",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:35a6b09756ecdb58a226d64fefa651ae8b62d07fa126f7bb6f680e2bc936cdc1",
+  "trace.json": "sha256:43c2f78f4a7a1c256ef2ff8d1d91581872186a4c56379f89a007b73dc10c079c"
+ },
+ "of": "the merge of readings 1 and 2 with the calls",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "13x13"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "61 clues for 62 slots; no clue for A8"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “A girl's name.” at A10, D27"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "61 clues for 62 slots; no clue for A8"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "61 clues for 62 slots; no clue for A8"
+   },
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “A girl's name.”"
+   }
+  ]
+ }
+}

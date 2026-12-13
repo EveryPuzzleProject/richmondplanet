@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:ab3366b3030d56db4ebc43f283b8e282b0a372c700719049ae06ed0717056a64",
+  "s2-leaf0000": "sha256:78f0c6ab689862d66ccdc6670b1a55f765934cf8dc64833978b99edb6e8f33df"
+ },
+ "tokens": 1203397,
+ "seconds": 133.0,
+ "made": "2026-12-13T20:29:21Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b6da41272ec01c21407bee3b144c96ed58d0956afc8c5526b2024d963dc6f4fc",
+ "doubts": "sha256:200552fba55c94231edc2d88d994bccae49dcdbd05cb1d650a7aeaad4787e271",
+ "notes": "# Notes\n\n- GRID: 13x13 (counted on the puzzle grid on leaf0000; the key agrees).\n- Solution: \"ANSWER TO LAST WEEK'S PUZZLE\" on s2-leaf0000 (the grid outlined there). It is this puzzle's: 13x13, same black-square pattern, and 3 Across reads TIMPSON (the intro says the constructor, of Timpson, Texas, included her home town).\n- Title from the heading \"Try Your Luck With This Deep One\". No byline; Author taken from the intro text (\"arranged by Mrs. Bert Leaf, of Timpson, Texas\").\n- Numbering: the printed grid puts \"16\" in r3c7 (a lone G square that starts no word) and leaves r3c9 (ASPEN) unnumbered. Clue 16 \"A tree of North America\" is ASPEN; standard numbering gives 16 to r3c9, so out.xd follows the clue list (shape doubt).\n- Word with no printed clue: 8 Across (r1c12-13, AL). The Horizontal list goes 3, 10; 8 appears only as a Down clue.\n- Bottom row of the puzzle grid is faintly printed (no 52, the black r13c3 not visible); taken from the key.\n- Heading misprint \"HORIONTAL.\" (not part of the xd). Clue misprints kept as printed: Townshiv, waf, Thislte. Key prints ENDEARS for \"To make more beloved.\"\n- Clue type is broken in places (A1, D1, D4, A41 \"writ'ng\", D11 \"Li'eutenant\", D42 \"Let 't stand\"); written as the obvious words, the less certain ones in doubts.\n- SELF-CHECK: script work/check.py: 13x13 grid, rows equal length; 62 slots, 61 clues (32 A, 29 D); every clue number matches a slot, every answer matches its slot; only slot without a clue is A8 (none printed).\n",
+ "usage": {
+  "input": 28,
+  "output": 14257,
+  "cache_read": 1122790,
+  "cache_write": 66322
+ },
+ "dollars": 0.8414,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab428f4f6cc532f8f.jsonl): every model call's usage, at list prices"
+}

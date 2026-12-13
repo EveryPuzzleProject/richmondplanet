@@ -1,0 +1,120 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1924-11-01",
+ "publication": "planet",
+ "issue": "1924-11-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 15
+ },
+ "title_printed": "OUR SECOND CROSS-WORD PUZZLE.",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1924-11-01",
+   "scan": "richmond-planet-1924-11-01",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1704,
+    3646,
+    2339,
+    4221
+   ],
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (14x15); a few mottled blacks at the left and bottom edges read as white) stage, record ?): its quad's bounding box, grid s0-L000-g2 15x15",
+   "grid": "s0-L000-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1924-11-01",
+   "scan": "richmond-planet-1924-11-01",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1588,
+    3234,
+    3351,
+    4650
+   ],
+   "area_from": "OCR text blocks b20, b24, b23, b31 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b20",
+    "b24",
+    "b23",
+    "b31"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:62f8fc63578cbef740353d3db5720c3e860773913e937857e8e4d8af165e80bb",
+  "map_json": "sha256:2917be3df8698be699750c7f797fd208574dfa42ee812bf66e648dbc6e6994bf",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "answer to this puzzle",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [],
+  "held": [
+   "pages (solution): the issue its key would print in (1924-11-08) is not saved, and no key in the issues searched fits"
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "none",
+   "pairing_json": "issues/1924-11-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 64 of the grid's 68 clue numbers start OCR lines in the areas named (94%, at least 40%); 64 of the 73 numbers read are start squares of the grid (88%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-13T19:56:52Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:14:01Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g2 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (14x15); a few mottled blacks at the left and bottom edges read as white) stage, record ?): its quad's bounding box, grid s0-L000-g2 15x15)"
+  }
+ ],
+ "pages_provenance_only_since": {
+  "sha256:afe58922fa286aef03d9a7d2e086f9cf5bd0746d65bb2155a1c6cd555d9cbeb2": "sha256:5e4dd8c8e0ea6d4c9af25fd3a4b2ed0c9e4d26f214ec1049a7ba800dd2630324"
+ }
+}

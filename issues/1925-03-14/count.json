@@ -1,0 +1,87 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-03-14",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:53Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:a9b4a467c8567f0fcffd026bdcd30ebe4f6b32915150a43480516e9b44de1e95",
+  "map.json": "sha256:41335ab0f92839e82e6f15a3a817580729ae8188524e19cce3eedd59476b9a0e"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "planet1925-03-14",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "Try Your Luck With This Deep One",
+   "grid": "s0-L000-g3",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x15",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 52 of the grid's 58 clue numbers start OCR lines in the areas named (90%, at least 40%); 52 of the 64 numbers read are start squares of the grid (81%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Heading and introduction in b19. HORIZONTAL runs b20 -> b22 -> top of b24; VERTICAL starts in b24 and continues in b28. 'See Prize List on Page 7' (b25) is about prizes, not the solution.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g1",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1925-03-14",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2633,
+    3897,
+    3010,
+    4284
+   ],
+   "rows": 16,
+   "cols": 15,
+   "filled": true,
+   "title": "",
+   "answers": {
+    "quote": "",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

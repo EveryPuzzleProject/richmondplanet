@@ -1,0 +1,647 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-07-04",
+ "publication": "planet",
+ "made": "2026-12-13T21:17:29Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1925-07-04",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:142fd7b63abaaa54c2a162b9a0111c618e13827a954e100f4c8b7d53365abeea",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1925-07-04",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3440,
+    4772
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:839a991542f6eb968124e69b9b2b6beaa609ee083f2692b27e1c7e2bb4d11979"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:6931f9adf3e9f1a04f8b68c3afd8516a7d7353100cf8eecd980eac4ddfefd99e"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:97a814aba3f06965ee22e0010ff32da7bea93e4c258d7c7f1d712daacf11b47d"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:97a814aba3f06965ee22e0010ff32da7bea93e4c258d7c7f1d712daacf11b47d"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      2660,
+      3864,
+      3041,
+      4244
+     ],
+     "quad": [
+      [
+       2671.3,
+       3864.3
+      ],
+      [
+       3040.8,
+       3866.5
+      ],
+      [
+       3028.4,
+       4244.4
+      ],
+      [
+       2659.7,
+       4243.5
+      ]
+     ],
+     "rows": 9,
+     "cols": 9,
+     "filled": true,
+     "cells": [
+      "....#....",
+      ".......#.",
+      ".........",
+      "....#....",
+      "#..###..#",
+      "....#....",
+      ".........",
+      ".......#.",
+      "....#...."
+     ],
+     "pitch": 37.7,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g3",
+     "box": [
+      1581,
+      3578,
+      2345,
+      4137
+     ],
+     "quad": [
+      [
+       1580.8,
+       3590.9
+      ],
+      [
+       2344.5,
+       3577.9
+      ],
+      [
+       2344.5,
+       4129.4
+      ],
+      [
+       1583.8,
+       4137.4
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "......#......",
+      "....#...#....",
+      ".........#...",
+      "..........#..",
+      ".......#...#.",
+      "........#....",
+      "......#.....#",
+      "....#...#....",
+      ".....#.#...#.",
+      "..........#..",
+      "...#.....#...",
+      "....#...#....",
+      "............."
+     ],
+     "pitch": 50.6,
+     "from": "drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (6x12); bottom row printed faint with no bottom rule; about 7 grey/mottled blacks (mostly left side) read as white)"
+    }
+   ],
+   "lines": 850,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      236,
+      248,
+      300,
+      286
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "si8",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      463,
+      419,
+      1292,
+      536
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Magazine",
+     "n": 1
+    },
+    {
+     "id": "b3",
+     "box": [
+      516,
+      648,
+      824,
+      737
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HILARITIES",
+     "n": 1
+    },
+    {
+     "id": "b4",
+     "box": [
+      248,
+      813,
+      655,
+      948
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "This Week",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      232,
+      1167,
+      650,
+      2646
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "By Arthur Brisbane",
+     "n": 56
+    },
+    {
+     "id": "b6",
+     "box": [
+      236,
+      2797,
+      982,
+      2857
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Marines Guarding President at Swampscott, Mass.",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      219,
+      3422,
+      1008,
+      3686
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AUTOCASTER",
+     "n": 7
+    },
+    {
+     "id": "b8",
+     "box": [
+      227,
+      4380,
+      1056,
+      4591
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Joe Mad-Wa-Osh, 42, of Clo-",
+     "n": 11
+    },
+    {
+     "id": "b9",
+     "box": [
+      881,
+      648,
+      1221,
+      741
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HAPPENINGS",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      655,
+      811,
+      1080,
+      2643
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "about electricity, when Bonbright",
+     "n": 74
+    },
+    {
+     "id": "b11",
+     "box": [
+      1340,
+      239,
+      1856,
+      278
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THL HIUEMUND PLANEI. KU",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      1078,
+      801,
+      1476,
+      1725
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Poem",
+     "n": 33
+    },
+    {
+     "id": "b13",
+     "box": [
+      1094,
+      1989,
+      1467,
+      2340
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Jeage'sJosh",
+     "n": 9
+    },
+    {
+     "id": "b14",
+     "box": [
+      1152,
+      2799,
+      1367,
+      2842
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Snow Babies!",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      1075,
+      4195,
+      1484,
+      4542
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AUTOCASTER",
+     "n": 14
+    },
+    {
+     "id": "b16",
+     "box": [
+      1622,
+      291,
+      2390,
+      1417
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TheNERVOUS",
+     "n": 31
+    },
+    {
+     "id": "b17",
+     "box": [
+      1573,
+      661,
+      2534,
+      3109
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BEGIN HERE TODAY",
+     "n": 147
+    },
+    {
+     "id": "b18",
+     "box": [
+      1587,
+      3195,
+      1856,
+      3287
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Try Your Lu",
+     "n": 1
+    },
+    {
+     "id": "b19",
+     "box": [
+      1526,
+      3399,
+      2404,
+      3545
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "f you l'ke mental exercise, that' a! stimu'at'cn. There are ",
+     "n": 5
+    },
+    {
+     "id": "b20",
+     "box": [
+      1653,
+      4228,
+      1822,
+      4259
+     ],
+     "clue_lines": 0,
+     "heading": "HORIO",
+     "numbers": [],
+     "first": "HORIONTAL.",
+     "n": 1
+    },
+    {
+     "id": "b21",
+     "box": [
+      1532,
+      4324,
+      1967,
+      4588
+     ],
+     "clue_lines": 7,
+     "heading": null,
+     "numbers": [
+      6,
+      11,
+      12,
+      14,
+      16,
+      18,
+      19
+     ],
+     "first": "To make a deduction.",
+     "n": 10
+    },
+    {
+     "id": "b22",
+     "box": [
+      1971,
+      4225,
+      2403,
+      4580
+     ],
+     "clue_lines": 11,
+     "heading": null,
+     "numbers": [
+      20,
+      22,
+      23,
+      24,
+      26,
+      28,
+      30,
+      32,
+      33,
+      35,
+      37
+     ],
+     "first": "20 Evening meals.",
+     "n": 15
+    },
+    {
+     "id": "b23",
+     "box": [
+      2376,
+      312,
+      2794,
+      3106
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"But I want you to understand",
+     "n": 116
+    },
+    {
+     "id": "b24",
+     "box": [
+      2409,
+      2485,
+      3292,
+      3777
+     ],
+     "clue_lines": 46,
+     "heading": "VERTI",
+     "numbers": [
+      1,
+      2,
+      3,
+      4,
+      5,
+      6,
+      8,
+      10,
+      13,
+      16,
+      17,
+      20,
+      21,
+      23,
+      25,
+      26,
+      27,
+      28,
+      29,
+      31,
+      34,
+      38,
+      39,
+      40,
+      41,
+      42,
+      43,
+      44,
+      45,
+      46,
+      47,
+      48,
+      49,
+      50,
+      51,
+      52,
+      53,
+      54,
+      55,
+      56,
+      57
+     ],
+     "first": "2 Exclamation of surprise.",
+     "n": 61
+    },
+    {
+     "id": "b25",
+     "box": [
+      2457,
+      4355,
+      3244,
+      4569
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Patronize Our",
+     "n": 2
+    },
+    {
+     "id": "b26",
+     "box": [
+      2871,
+      719,
+      3287,
+      2374
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      20,
+      609
+     ],
+     "first": "STRAIT-TEX",
+     "n": 76
+    },
+    {
+     "id": "b27",
+     "box": [
+      2699,
+      2141,
+      2783,
+      2174
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "\"Thy,",
+     "n": 1
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWER TO LAST WEEK'S",
+     "line": "ANSWER TO LAST WEEK'S PUZZLE",
+     "box": [
+      2409,
+      3698,
+      3289,
+      3777
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ],
+   "covered_by_drawn": [
+    {
+     "k": 1,
+     "box": [
+      1639,
+      3786,
+      2345,
+      4055
+     ],
+     "rows": 6,
+     "cols": 12,
+     "from": "answer-layout",
+     "drawn": 0,
+     "share": 1.0
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ },
+ "drawn": [
+  "richmond-planet-1925-07-04/0/[[1582, 3590], [2347, 3577], [2347, 4132], [1585, 4140]]/13x13"
+ ],
+ "provenance_only_since": [
+  "sha256:6b580e64b17394e20e72df2aa8d29633b4f832bde011718fa86b24ba7cba50c1"
+ ]
+}

@@ -1,0 +1,127 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/2",
+ "issue": "1925-02-07",
+ "made": "2026-12-13T21:46:35Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "planet1925-02-07",
+   "title": "Try Your Luck With This Deep One",
+   "size": "14x14",
+   "rule": [
+    "later issue",
+    "same issue"
+   ],
+   "window": [
+    "1925-02-07",
+    "1925-02-14",
+    "1925-02-21"
+   ],
+   "candidates": [
+    {
+     "issue": "1925-02-14",
+     "page": "s0-L000",
+     "scan": "richmond-planet-1925-02-14",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      136,
+      2643,
+      796,
+      3303
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:d298709c5fab",
+     "mismatches": 4,
+     "lettered": 0.513,
+     "title": "",
+     "answers": {},
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      4
+     ]
+    },
+    {
+     "issue": "1925-02-21",
+     "page": "s0-L000",
+     "scan": "richmond-planet-1925-02-21",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      1518,
+      2885,
+      2307,
+      3674
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:6d7283e623fd",
+     "mismatches": 2,
+     "lettered": 0.812,
+     "title": "",
+     "answers": {},
+     "relation": "later issue",
+     "era": 0,
+     "distance": 2,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      2,
+      1,
+      1,
+      2
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1925-02-14",
+    "source": "scan",
+    "scan": "richmond-planet-1925-02-14",
+    "leaf": 0,
+    "page": "s0-L000",
+    "box": [
+     136,
+     2643,
+     796,
+     3303
+    ],
+    "by": "key finder pattern fit",
+    "key": "fit:sha256:d298709c5fab",
+    "mismatches": 4,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "unsolved": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1925-02-07/count.json": "sha256:39ae87a5638477b259c1d1a7e65b062c053d2f8612de259d14bddc429aa82501",
+  "1925-02-14/count.json": "sha256:838eda3673366c2dfd0ea58704ee49071ddc0761ab4be533e3c5bc9aff4d2ce7",
+  "1925-02-21/count.json": "sha256:3bfc74c6869d3404994538d944bb46389ca5196ca3171b2a9ae6bb6c54df9751",
+  "1925-02-07/pages.json": "sha256:fe0c91d3602e0adcf2563813de43a66ecbfdb409b1e0f19602e1a6cf53773ee7",
+  "1925-02-14/pages.json": "sha256:18b9e3e8612ad70307e5c66cdf209b2b92607084904c2c2f9f21da71baf61471",
+  "1925-02-21/pages.json": "sha256:e2a5af482fd21adce395842a4154f8ee7fc079baf84210d1db7e4135729ab20d",
+  "rules/harvest.json": "sha256:957458f235a84b683ea754b0abfdb23cfa287547f0f2f39d1e0487a40f2b70cc",
+  "rules/pins.tsv": "none"
+ }
+}

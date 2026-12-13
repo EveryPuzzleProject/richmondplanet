@@ -1,0 +1,97 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1925-03-28",
+ "publication": "planet",
+ "issue": "1925-03-28",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1925-03-28",
+   "scan": "richmond-planet-1925-03-28",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1568,
+    3565,
+    2355,
+    4129
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:ccce6fa46c59): its quad's bounding box, grid s0-L000-g2 13x13",
+   "grid": "s0-L000-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1925-03-28",
+   "scan": "richmond-planet-1925-03-28",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1526,
+    3212,
+    3284,
+    4630
+   ],
+   "area_from": "OCR text blocks b23, b25, b27 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b23",
+    "b25",
+    "b27"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:ea6d6bf9414b94995c49b11050f995e7244b28b560615f17f88d6ea85947beb1",
+  "map_json": "sha256:94a6ac6d3b8963c86b4c7f3fa4135d0e2fe9b620cf88e1ae8c619aa093866b3c",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "held": [
+   "pages (solution): no printed key in the window fits the puzzle's black squares (nearest: 1925-04-11 richmond-planet-1925-04-11 leaf 0 box [2419, 4093, 2810, 4488], answer-layout: 44 squares disagree, at most 21 for a fit)"
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "none",
+   "pairing_json": "issues/1925-03-28/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window",
+   "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:17:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  }
+ ]
+}

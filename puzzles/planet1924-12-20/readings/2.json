@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:8936561d74dfeff864935e614e979b4ea60a24d2f95b6869a5f7271af035af2c",
+  "s2-leaf0000": "sha256:9bdc5a8b9772071483a3238f1236445874ee7f9edea4fde6d9e41a4ab652416c"
+ },
+ "tokens": 878571,
+ "seconds": 78.6,
+ "made": "2026-12-13T20:29:02Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:6663d4f2aa52870e1e818fc46ab35cdd568d7a2a36153363df6957ac82026211",
+ "doubts": "sha256:6e86b53d7938db2555017b80d6a2d88a1cc7f98f5d32b7bc147ed835fea21f01",
+ "notes": "GRID: 11x11 (counted on the puzzle grid, leaf0000; 25 black squares).\n\n- Puzzle: \"Try Your Luck With This Deep One\", Richmond Planet 1924-12-20. The intro says the puzzle \"was arranged by Alex Franz\"; there is no separate byline, so only Author is given.\n- Solution: the single 11x11 grid under \"ANSWER TO LAST WEEK'S PUZZLE\" on s2-leaf0000 (1924-12-27), the one outlined. Its black-square pattern matches this grid exactly and every answer fits its clue, so it is this puzzle's key.\n- Clues: the \"VERTICAL\" list comes first, then the across list follows with no visible heading (the line at the top of the right-hand clue column is blotted). The across list runs on into a separate column at the top right (27-39).\n- No circled or shaded squares. Many single unchecked letters (e.g. r1c6 G, r2c1 H, r4c6 N, r11c6 R) are parts of only one numbered word; no multi-letter word lacks a clue.\n- Some clues have no final period as printed (D2, D10, D21, D28, D36).\n\nSELF-CHECK: 23 across / 23 down clues for 23 / 23 slots; all answer lengths and letters match the grid; clue numbers match the grid's standard numbering.\n",
+ "usage": {
+  "input": 22,
+  "output": 8322,
+  "cache_read": 816312,
+  "cache_write": 53915
+ },
+ "dollars": 0.5994,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-abef6e38e9e11ee56.jsonl): every model call's usage, at list prices"
+}

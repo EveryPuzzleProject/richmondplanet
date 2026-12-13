@@ -1,0 +1,131 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1925-02-07",
+ "publication": "planet",
+ "issue": "1925-02-07",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 14,
+  "rows": 14
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1925-02-07",
+   "scan": "richmond-planet-1925-02-07",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1563,
+    3514,
+    2336,
+    4061
+   ],
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (split into g2 10x10, g3, g4); blacks print light grey: the tool reads only 6 of them, nearly all blacks read as white) stage, record ?): its quad's bounding box, grid s0-L000-g5 14x14",
+   "grid": "s0-L000-g5",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1925-02-07",
+   "scan": "richmond-planet-1925-02-07",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1521,
+    3157,
+    3287,
+    4574
+   ],
+   "area_from": "OCR text blocks b24, b26, b28 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b24",
+    "b26",
+    "b28"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1925-02-14",
+   "scan": "richmond-planet-1925-02-14",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    136,
+    2643,
+    796,
+    3303
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:d298709c5fab): 4 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 2 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:fe0c91d3602e0adcf2563813de43a66ecbfdb409b1e0f19602e1a6cf53773ee7",
+  "map_json": "sha256:5738da123d42fb8313baaace1d2b783d161877e32a63f126c7b1d0fc359f39da",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [
+   "numbers-fit: 31 of the grid's 32 clue numbers start OCR lines in the areas named (97%, at least 40%); 31 of the 58 numbers read are start squares of the grid (53%, at least 90%)"
+  ],
+  "pairing": {
+   "version": "pair/2",
+   "decision": "paired",
+   "pairing_json": "issues/1925-02-07/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "counted",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 31 of the grid's 31 clue numbers start OCR lines in the areas named (100%, at least 40%); 31 of the 58 numbers read are start squares of the grid (53%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-02-14 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:56:53Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 31 of the grid's 32 clue numbers start OCR lines in the areas named (97%, at least 40%); 31 of the 58 numbers read are start squares of the grid (53%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-02-14 leaf 0"
+  },
+  {
+   "at": "2026-12-13T21:17:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-02-14 leaf 0"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g5 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (split into g2 10x10, g3, g4); blacks print light grey: the tool reads only 6 of them, nearly all blacks read as white) stage, record ?): its quad's bounding box, grid s0-L000-g5 14x14)"
+  }
+ ],
+ "pages_provenance_only_since": {
+  "sha256:c1d842e2e8d6df80bc3d11a3f713f38da3e6bb126713a9ec5a9033d85b3eb91a": "sha256:6ff0cbbc9ee285003df692258475c7fc35ce676a03d64dc5f7e1d7489d28e70e"
+ }
+}

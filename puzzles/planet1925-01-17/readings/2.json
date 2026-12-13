@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa",
+  "s2-leaf0000": "sha256:3bfbfab9fe1c8501bf96c3f11ab8ef9ae2ec932623a45085702ee060cc488c98"
+ },
+ "tokens": 1070442,
+ "seconds": 98.8,
+ "made": "2026-12-13T20:29:07Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:dce6c3d4d099936914655a5a2e51ea1754d5653d11b5c57843b733aba2a9ce0a",
+ "doubts": "sha256:b474edb7091aba729abc6a890bc7bfe42caf4a384f16bae06754ae62cfa44364",
+ "notes": "GRID: 11x11 (counted on the puzzle grid on leaf0000: 11 columns, 11 rows; the bottom row is faintly printed, with only \"42\" and some rules visible).\n\nSolution: the \"Answer to last week's puzzle\" grid on s2-leaf0000 (the one outlined). Its black-square pattern matches this puzzle's grid and numbering exactly, and its answers fit the clues (USURP, ALLAH, EMPIRICAL...). The black squares at r2c4 and r2c8 in the key carry a small white dot (printing artifact); read as black.\n\nHeaders: the heading \"Try Your Luck With This Deep One\" is printed again over the next week's puzzle on s2-leaf0000, so it is given as Feature, not Title. The constructor is named only in the intro paragraph (\"Mrs. H. A. Jones has this week arranged a crossword puzzle...\"); no credit line, so no Byline.\n\nClues: Horizontal list in two columns below the grid; Vertical list starts at the bottom of the second column (1-5) and continues in the column to the right of the grid (6-40). D15 and D22 and D40 print without a closing period (D40's status unclear). D15's answer in the key is PORCHES (plural) against \"One of the approaches\".\n\nGrid row 11 of the puzzle diagram is mostly unprinted; its black square (r11c6) is from the key.\n\nNo circled/shaded squares. No unclued words.\n\nSELF-CHECK: script work/check.py over out.xd: grid 11x11, 50 slots (25 across, 25 down), 50 clues, no missing or extra clue numbers, every answer matches its slot length and letters.\n",
+ "usage": {
+  "input": 26,
+  "output": 10011,
+  "cache_read": 1002769,
+  "cache_write": 57636
+ },
+ "dollars": 0.6891,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a332dacb1e61e5ff4.jsonl): every model call's usage, at list prices"
+}

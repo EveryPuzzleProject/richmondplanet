@@ -1,0 +1,409 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1924-12-27",
+ "publication": "planet",
+ "issue": "1924-12-27",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 9,
+  "rows": 9
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1924-12-27",
+   "scan": "richmond-planet-1924-12-27",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1526,
+    3489,
+    2286,
+    4066
+   ],
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (8x9); top row was cut from its box) stage, record ?): its quad's bounding box, grid s0-L000-g3 9x9",
+   "grid": "s0-L000-g3",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1924-12-27",
+   "scan": "richmond-planet-1924-12-27",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1483,
+    4077,
+    2362,
+    4678
+   ],
+   "area_from": "OCR text blocks b29, b30 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b29",
+    "b30"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1925-01-03",
+   "scan": "richmond-planet-1925-01-03",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2579,
+    3785,
+    2959,
+    4187
+   ],
+   "area_from": "the grid finder (s0-L000-g2): 2 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:342ffff7bc1b2fd339ca848e9ea02268e36fa55501239764d6f91a824460f343",
+  "map_json": "sha256:152533dacddf0ba61629adb713f89690e9ba3feaee6d4d8b1523b5996ca1870c",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1924-12-27/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 27 of the grid's 28 clue numbers start OCR lines in the areas named (96%, at least 40%); 27 of the 31 numbers read are start squares of the grid (87%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-01-03 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:56:52Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-01-03 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:29:02Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:29:03Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:33:56Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "121 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:33:58Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 24, loose 12, page only 0; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:33:58Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:33:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:10:35Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g3 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (8x9); top row was cut from its box) stage, record ?): its quad's bounding box, grid s0-L000-g3 9x9)"
+  },
+  {
+   "at": "2026-12-13T21:47:08Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:59:02Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/7",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "clue:A12: reading 1 proposes 'exclamation.' be corrected to 'exdlamation.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A16: reading 1 proposes 'Deed' be corrected to 'Deep' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A12",
+    "printed": "exclamation.",
+    "meant": "exdlamation.",
+    "by": "reading 1",
+    "why": "c in exclamation blotted; misprint?",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A16",
+    "printed": "Deed",
+    "meant": "Deep",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "the printed word is a real spelling",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A16",
+    "reading": 1,
+    "where": "A16",
+    "wrote": "Deed mud or slush.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Deep mud or slush.",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 1,
+    "where": "A13",
+    "wrote": "Grandchild (Scot.),",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Grandchild (Scot.).",
+    "why": "punctuation looks like a comma; possibly a broken period"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 1,
+    "where": "D4",
+    "wrote": "A ray of light.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A ray of light,",
+    "why": "end mark broken, period or comma"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 1,
+    "where": "A19",
+    "wrote": "Light Infantry (Abbr.).",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Light Infantry (Abbr.)",
+    "why": "faint smudged period after paren"
+   },
+   {
+    "value": "clue:A12",
+    "reading": 1,
+    "where": "A12",
+    "wrote": "An exclamation.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An exdlamation.",
+    "why": "c in exclamation blotted; misprint?"
+   },
+   {
+    "value": "cell:r4c9",
+    "reading": 1,
+    "where": "cell r4c9",
+    "wrote": "E",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "F",
+    "why": "key letter oddly shaped, tiny type"
+   },
+   {
+    "value": "cell:r2c9",
+    "reading": 1,
+    "where": "cell r2c9",
+    "wrote": "S",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "key letter small and smudged"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 2,
+    "where": "A16",
+    "wrote": "Deed mud or slush.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Deep mud or slush.",
+    "why": "misprint? (Deed for Deep)"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 2,
+    "where": "A19",
+    "wrote": "Light Infantry (Abbr.).",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Light Infantry (Abbr.),",
+    "why": "broken mark after the parenthesis, period or comma"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 2,
+    "where": "D4",
+    "wrote": "A ray of light.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A ray of light,",
+    "why": "damaged mark after light"
+   },
+   {
+    "value": "clue:A13",
+    "reading": 2,
+    "where": "A13",
+    "wrote": "Grandchild (Scot.),",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Grandchild (Scot.).",
+    "why": "comma printed where a period is usual"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A12",
+    "why": "reading 1 proposes 'exclamation.' be corrected to 'exdlamation.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
+   },
+   {
+    "value": "clue:A16",
+    "why": "reading 1 proposes 'Deed' be corrected to 'Deep' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
+   }
+  ],
+  "numbers": {
+   "r1c2": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r2c1": 6,
+   "r2c3": 7,
+   "r2c5": 8,
+   "r2c9": 9,
+   "r3c1": 10,
+   "r3c2": 11,
+   "r3c4": 12,
+   "r3c8": 13,
+   "r4c1": 14,
+   "r4c3": 15,
+   "r4c6": 16,
+   "r4c7": 17,
+   "r5c2": 18,
+   "r5c7": 19,
+   "r6c1": 20,
+   "r6c4": 21,
+   "r6c6": 22,
+   "r6c9": 23,
+   "r7c1": 24,
+   "r7c4": 25,
+   "r7c5": 26,
+   "r7c8": 27,
+   "r8c3": 28,
+   "r8c7": 29,
+   "r9c2": 30,
+   "r9c6": 31
+  },
+  "rule_applied": [
+   {
+    "rule": "standing_headings",
+    "name": "Try Your Luck With This Deep One",
+    "said": "Try Your Luck With This Deep One",
+    "as": "Title",
+    "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (19 puzzles), the same each week; the owner decided it is each puzzle's Title (not a standing Feature heading), so readers who wrote it as a Feature are answered by the rule",
+    "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+    "decided": {
+     "by": "owner",
+     "at": "2026-12-13",
+     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+     "question": "Should \"Try Your Luck With This Deep One\" be the Title on all 19 Richmond Planet puzzles that print it, from 1924-11-22 to 1925-08-15?",
+     "words": "yes to both, title on all 19",
+     "note": "the other yes was to a GAMES dev session's question"
+    }
+   }
+  ],
+  "transcription": "sha256:143903ab98df04d77bd0b89cbfbdd558fe70a8ead7ce711dc2b1d9b9c7ab3015",
+  "inputs": {
+   "readings/1.xd": "sha256:cac89f5864e50db8a29fc1037745b2ba1613965301d999b409c63854210f2a9a",
+   "readings/1.doubts.tsv": "sha256:c6d18127f9f07e9fc791ca18491169d7779d47131450f59ad2a8bbd49d5b951c",
+   "readings/2.xd": "sha256:cac89f5864e50db8a29fc1037745b2ba1613965301d999b409c63854210f2a9a",
+   "readings/2.doubts.tsv": "sha256:879bbadf0d2876a9e8088203127c493fd7670c463fd2147c4c6c8ef6b53ba438",
+   "compare.json": "sha256:7d0d9aa3d1e7c6dff93b22186d6cf0eccfe4cd39d3e73c5742d94661bedc4573",
+   "trace.json": "sha256:a5e645b298ca33604e9f93737fe4f9227b9d3395791cd8fef4bb8f7159900dbb",
+   "checks.json": "sha256:a6bdca78df897d58025116e25962efa5bc023842293595202558dea6d569f176",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:7d31a9be1e4c0d07759016a3da9b3dd7a3b539b1a4bd54515ffb743f6c719264"
+  }
+ },
+ "pages_provenance_only_since": {
+  "sha256:6f105a00186a3b111c1c3368577d0ffc0aec23c53ce981ab6f2c891eb45baae4": "sha256:f3a7597c528ede3a5469641377e22df44f1219e543b16b3e9ec5c5837a0852e4"
+ }
+}

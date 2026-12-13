@@ -1,0 +1,149 @@
+{
+ "format": "issue-map/1",
+ "issue": "1924-10-25",
+ "publication": "planet",
+ "made": "2026-12-13T19:31:28Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 455716,
+ "seconds": 31.6,
+ "usage": {
+  "input": 12,
+  "output": 2699,
+  "cache_read": 406975,
+  "cache_write": 46030
+ },
+ "dollars": 0.3656,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a4428a6063836604f.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:228bae02d9594c482b6137aad1d6a14add1aa88974e6c8e2ae3e8a41ce6932f7"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33515,
+   "source": "sha256:7d524bb041d6a0807c21db43fa1dd30239a5c1bf64bb28d8195a28e7e0d00ac8"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "advertisement",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "checkered border of the Hi-Ja hair dressing advertisement ('DISCOVERED')",
+   "checks": [],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "crossword",
+   "title": "",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b21",
+      "b23"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "Correct Answer to Cross Word Puzzle",
+    "page": "s0-L000",
+    "where": "page"
+   },
+   "notes": "reprint of the first puzzle (1924-10-18) by Cedric C. French; intro in b20, no heading printed over the grid. Its solved grid is printed above it on this page (g3+g4).",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "57 of 84 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.8,
+     "share_valid": 1.0,
+     "says": "48 of the grid's 60 clue numbers start OCR lines in the areas named (80%, at least 40%); 48 of the 48 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "not found in the OCR of s0-L000 (best 0.6)"
+    },
+    {
+     "check": "solution-page",
+     "ok": true,
+     "says": "s0-L000 is a page of the issue"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g3",
+   "kind": "answer grid",
+   "title": "Correct Answer to Cross Word Puzzle",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Correct Answer to Cross Word Puzzle",
+    "title": ""
+   },
+   "notes": "right part of one printed answer grid that the finder split in two (left part is g4); heading in b24. Answers the 1924-10-18 puzzle, reprinted below as g2.",
+   "checks": [],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g4",
+   "kind": "answer grid",
+   "title": "Correct Answer to Cross Word Puzzle",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "Correct Answer to Cross Word Puzzle",
+    "title": ""
+   },
+   "notes": "left part of the same printed answer grid as g3 (finder split it); the bottom-left three rows of the left part (around b18) fall outside both boxes.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [
+  {
+   "page": "s0-L000",
+   "what": "grid split",
+   "why": "g3 and g4 are two halves of one printed answer grid; the lower-left rows below g4 (b18 area) are in neither box"
+  }
+ ],
+ "notes": "No new puzzle this issue: the first puzzle (1924-10-18) is reprinted under its solved grid. One crossword, one answer grid (detected as g3+g4), one ad border.",
+ "counts": {
+  "grids": 4,
+  "gridless": 0,
+  "doubts": 1,
+  "links": 4,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 2,
+   "advertisement": 1
+  }
+ }
+}

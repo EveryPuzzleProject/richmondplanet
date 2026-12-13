@@ -1,0 +1,605 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-02-14",
+ "publication": "planet",
+ "made": "2026-12-13T19:25:27Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1925-02-14",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:0bdfaa507825b06d5909e1a0b0ec6d65ddafd1436aba003e8cdbbf575afc8d67",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1925-02-14",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3417,
+    4772
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:273f95397f0e7bc7eabf0285f007d2c7ec6cc8dc9e7aa155cd24aee2161e81a4"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:7844c0befaa202b6539627ebd94b9fb6c1e474bfeaf1831da529c78931f10881"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:c11bd8c9ef1a36d7f91f03f454dc3fcd6b1693c6f65cb087985d235c14a0922c"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:c11bd8c9ef1a36d7f91f03f454dc3fcd6b1693c6f65cb087985d235c14a0922c"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      2639,
+      4098,
+      3029,
+      4491
+     ],
+     "quad": [
+      [
+       2641.7,
+       4103.2
+      ],
+      [
+       3029.1,
+       4097.7
+      ],
+      [
+       3023.9,
+       4490.6
+      ],
+      [
+       2638.9,
+       4491.1
+      ]
+     ],
+     "rows": 14,
+     "cols": 14,
+     "filled": true,
+     "cells": [
+      ".............#",
+      "......##......",
+      "..#........#..",
+      ".#....##....#.",
+      "....#....#....",
+      "...#.#..#.#...",
+      "#.....##.....#",
+      "#.....##.....#",
+      "...#.#..#.#...",
+      "....#....#....",
+      ".#....##....#.",
+      "..#........#..",
+      "......##......",
+      ".............."
+     ],
+     "pitch": 26.6,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      1537,
+      3714,
+      2319,
+      4286
+     ],
+     "quad": [
+      [
+       1536.9,
+       3732.4
+      ],
+      [
+       2319.4,
+       3714.0
+      ],
+      [
+       2317.2,
+       4275.4
+      ],
+      [
+       1540.9,
+       4286.1
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "#...#...#...#",
+      "..#...#...#..",
+      ".#....#....#.",
+      "....#...#....",
+      "#..#.....#..#",
+      "....#...#....",
+      ".#...###...#.",
+      "....#...#....",
+      "#..#.....#..#",
+      "....#...#....",
+      ".#....#....#.",
+      "..#...#...#..",
+      "#...#...#...#"
+     ],
+     "pitch": 50.9,
+     "from": "answer-layout"
+    }
+   ],
+   "lines": 885,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      202,
+      219,
+      264,
+      253
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SIX",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      191,
+      1131,
+      606,
+      2612
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      100
+     ],
+     "first": "By Arthur Brisbane",
+     "n": 62
+    },
+    {
+     "id": "b3",
+     "box": [
+      423,
+      386,
+      1143,
+      512
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Magazi",
+     "n": 1
+    },
+    {
+     "id": "b4",
+     "box": [
+      323,
+      2695,
+      1294,
+      2770
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "UNT VERNON HOME OF WASHINC",
+     "n": 1
+    },
+    {
+     "id": "b5",
+     "box": [
+      406,
+      3552,
+      730,
+      3607
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "home of Washington.",
+     "n": 2
+    },
+    {
+     "id": "b6",
+     "box": [
+      256,
+      3795,
+      1399,
+      4536
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HERE'S NEW WASHINGTON YARN",
+     "n": 44
+    },
+    {
+     "id": "b7",
+     "box": [
+      227,
+      4002,
+      642,
+      4552
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "last cantury has leep told the story",
+     "n": 21
+    },
+    {
+     "id": "b8",
+     "box": [
+      615,
+      776,
+      1031,
+      2603
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      62,
+      433
+     ],
+     "first": "would progress rapidly. Unfortu-",
+     "n": 72
+    },
+    {
+     "id": "b9",
+     "box": [
+      732,
+      3537,
+      1404,
+      3603
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Thé hooe is in Virginia, a short distane from Wesitagton",
+     "n": 2
+    },
+    {
+     "id": "b10",
+     "box": [
+      1300,
+      195,
+      2136,
+      248
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TEE RIUHMOND PLANET, RICHMOND, VIRGINIA",
+     "n": 1
+    },
+    {
+     "id": "b11",
+     "box": [
+      1033,
+      758,
+      1436,
+      1583
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Poem",
+     "n": 27
+    },
+    {
+     "id": "b12",
+     "box": [
+      1072,
+      1871,
+      1434,
+      2077
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Jedge's Josh",
+     "n": 5
+    },
+    {
+     "id": "b13",
+     "box": [
+      1726,
+      304,
+      2375,
+      1414
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NERVOUS",
+     "n": 39
+    },
+    {
+     "id": "b14",
+     "box": [
+      1572,
+      805,
+      1981,
+      3057
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      1
+     ],
+     "first": "ve at a",
+     "n": 101
+    },
+    {
+     "id": "b15",
+     "box": [
+      1496,
+      3165,
+      2365,
+      3699
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Try Your Luck With This Deep One",
+     "n": 18
+    },
+    {
+     "id": "b16",
+     "box": [
+      1493,
+      4319,
+      1844,
+      4543
+     ],
+     "clue_lines": 7,
+     "heading": "HORIZ",
+     "numbers": [
+      1,
+      3,
+      5,
+      7,
+      8,
+      10,
+      12
+     ],
+     "first": "HORIZONTAL",
+     "n": 8
+    },
+    {
+     "id": "b17",
+     "box": [
+      1976,
+      2045,
+      2376,
+      2163
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THE WRECK LAID A FORE.",
+     "n": 3
+    },
+    {
+     "id": "b18",
+     "box": [
+      1977,
+      2241,
+      2381,
+      3050
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "guess just how far he had walked,",
+     "n": 34
+    },
+    {
+     "id": "b19",
+     "box": [
+      1932,
+      4334,
+      2344,
+      4544
+     ],
+     "clue_lines": 7,
+     "heading": null,
+     "numbers": [
+      14,
+      15,
+      17,
+      19,
+      21,
+      23,
+      24
+     ],
+     "first": "14 To discharg? slowly.",
+     "n": 8
+    },
+    {
+     "id": "b20",
+     "box": [
+      2377,
+      318,
+      2781,
+      2172
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "cautiously into the kitchen. Nobod",
+     "n": 81
+    },
+    {
+     "id": "b21",
+     "box": [
+      2379,
+      2250,
+      2779,
+      3047
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "to talk to Henry for a minute.\"",
+     "n": 34
+    },
+    {
+     "id": "b22",
+     "box": [
+      2386,
+      3133,
+      3266,
+      4023
+     ],
+     "clue_lines": 30,
+     "heading": null,
+     "numbers": [
+      1,
+      3,
+      4,
+      5,
+      6,
+      7,
+      11,
+      13,
+      14,
+      16,
+      18,
+      20,
+      22,
+      26,
+      27,
+      29,
+      30,
+      34,
+      35,
+      36,
+      37,
+      39,
+      43,
+      44,
+      46,
+      47,
+      49,
+      51,
+      53,
+      56
+     ],
+     "first": "5 Part of a book.",
+     "n": 39
+    },
+    {
+     "id": "b23",
+     "box": [
+      2387,
+      3137,
+      2821,
+      3785
+     ],
+     "clue_lines": 24,
+     "heading": "VERTI",
+     "numbers": [
+      25,
+      26,
+      28,
+      29,
+      31,
+      32,
+      33,
+      35,
+      38,
+      40,
+      41,
+      42,
+      43,
+      45,
+      46,
+      48,
+      50,
+      52,
+      54,
+      55,
+      56,
+      57,
+      58,
+      59
+     ],
+     "first": "25 For example (abbr.)",
+     "n": 25
+    },
+    {
+     "id": "b24",
+     "box": [
+      2844,
+      1373,
+      3279,
+      3034
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      3,
+      600
+     ],
+     "first": "STRAIT-TEX",
+     "n": 79
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWER TO LAST WEEK'S",
+     "line": "ANSWER TO LAST WEEK'S PUZZLE",
+     "box": [
+      2386,
+      3939,
+      3266,
+      4023
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ }
+}

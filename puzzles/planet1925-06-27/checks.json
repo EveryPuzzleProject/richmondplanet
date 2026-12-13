@@ -1,0 +1,81 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:36:43Z",
+ "inputs": {
+  "readings/1.xd": "sha256:e0e92a7eed7db5b3adae9f00879e5a40fd1ab990334767a87091e8afe8b7d19a",
+  "readings/2.xd": "sha256:fd2023767377597bc8f0a0bb93a4c57c4e6b680a6d0681b978b00a6c548ac909",
+  "compare.json": "sha256:34441ac4cc2e68b02d602ef755ef75f568e0a3c5a153025bdba5579fc5c7b59e",
+  "calls.jsonl": "sha256:ab6791ac9055799f7b938d18df67103fb0993f4e4a05f19eac4d21c9419bcfc3",
+  "puzzle.json#pages": "sha256:d79d2995c42af196f845868aede3beaeeecec02bd99f9bc480fd4389e71f3891",
+  "trace.json": "sha256:c5f376a98922adbe19c9eff6b60b20326c2a14101b7e22514a00b9bc0a20d87b"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (1 differences unsettled: reading 1's value stands in)",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "9x9"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "27 clues for 28 slots; no clue for D18"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "27 clues for 28 slots; no clue for D18"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "26 clues for 28 slots; no clue for D18, D21"
+   }
+  ]
+ }
+}
