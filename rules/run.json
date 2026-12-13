@@ -14,7 +14,14 @@
    "as": "Feature",
    "from": "1924-11-22",
    "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
-   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)"
+   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+   "declined": {
+    "by": "owner",
+    "at": "2026-12-13",
+    "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+    "words": "could be a title",
+    "read_as": "the PM session reads it as: the heading is the puzzle's Title, not a standing Feature"
+   }
   }
  ]
 }
