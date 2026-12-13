@@ -150,18 +150,24 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:10:31Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key",
+   "state": "held"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "hold",
   "grade": null,
   "held": [
    "shape: reading 1: puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key"
   ],
   "waits": [
-   "header:Title: the readings differ (not adjudicated)",
-   "header:Feature: the readings differ (not adjudicated)",
+   "header:Title: publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
    "clue:A18: the readings differ (not adjudicated)",
    "cell:r14c1: reading 1 guessed “?” (key's bottom-left corner faded/missing; no trace of a letter)",
    "cell:r14c14: reading 1 guessed “?” (key's bottom-right square blank/faded; no trace of a letter)",
@@ -193,8 +199,6 @@
   ],
   "marked_wrong": [],
   "unsettled": [
-   "header:Title",
-   "header:Feature",
    "clue:A18"
   ],
   "doubts": [
@@ -442,35 +446,38 @@
   "waits_on": [
    {
     "value": "header:Title",
-    "why": "the readings differ (not adjudicated)"
-   },
-   {
-    "value": "header:Feature",
-    "why": "the readings differ (not adjudicated)"
+    "why": "publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
+    "kind": "rule"
    },
    {
     "value": "clue:A18",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (not adjudicated)",
+    "kind": "differ"
    },
    {
     "value": "cell:r14c1",
-    "why": "reading 1 guessed “?” (key's bottom-left corner faded/missing; no trace of a letter)"
+    "why": "reading 1 guessed “?” (key's bottom-left corner faded/missing; no trace of a letter)",
+    "kind": "guess"
    },
    {
     "value": "cell:r14c14",
-    "why": "reading 1 guessed “?” (key's bottom-right square blank/faded; no trace of a letter)"
+    "why": "reading 1 guessed “?” (key's bottom-right square blank/faded; no trace of a letter)",
+    "kind": "guess"
    },
    {
     "value": "cell:r14c1",
-    "why": "reading 2 guessed “?” (key's bottom row barely printed; no trace of a letter)"
+    "why": "reading 2 guessed “?” (key's bottom row barely printed; no trace of a letter)",
+    "kind": "guess"
    },
    {
     "value": "cell:r14c2",
-    "why": "reading 2 guessed “O” (key bottom row barely printed; only a faint fragment of the top of a letter)"
+    "why": "reading 2 guessed “O” (key bottom row barely printed; only a faint fragment of the top of a letter)",
+    "kind": "guess"
    },
    {
     "value": "cell:r14c14",
-    "why": "reading 2 guessed “?” (key's last square printed blank, no trace of a letter)"
+    "why": "reading 2 guessed “?” (key's last square printed blank, no trace of a letter)",
+    "kind": "guess"
    }
   ],
   "numbers": {
@@ -534,6 +541,15 @@
    "r14c1": 58,
    "r14c9": 59
   },
+  "rule_proposed": {
+   "rule": "standing_headings",
+   "name": "Try Your Luck With This Deep One",
+   "said": "Try Your Luck With This Deep One",
+   "as": "Feature",
+   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
+   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+   "decided": null
+  },
   "transcription": "sha256:e126037eb3f96bbc03add8fcd67a77b7a1597aa6b406ef0aa472e6047dcf0fc8",
   "inputs": {
    "readings/1.xd": "sha256:c562f1c59021d0a0ad63f1b0e3c21184b56e97f96badf7f103b80b79417c0721",
@@ -544,7 +560,7 @@
    "trace.json": "sha256:1cdaa75299521525f337f55297e5e02392fd76c7efe0092c4f4176925c314f71",
    "checks.json": "sha256:2713db1b2dc8b116f5f72bae9a5ed6a6688283fe9e28a040ae96f1812cad44bb",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+   "../../rules/run.json": "sha256:44144f99b4153d59721c8abb2bc299ebbaff1c3031419b5a78746d284a51a797"
   }
  }
 }

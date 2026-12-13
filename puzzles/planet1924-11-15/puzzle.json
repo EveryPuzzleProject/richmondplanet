@@ -160,10 +160,17 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 4 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:10:29Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
@@ -356,15 +363,18 @@
   "waits_on": [
    {
     "value": "header:Title",
-    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)",
+    "kind": "differ"
    },
    {
     "value": "clue:D3",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:A19",
-    "why": "reading 1 guessed “A receptical for drain water” (letters after \"receptic\" smudged; a and l uncertain)"
+    "why": "reading 1 guessed “A receptical for drain water” (letters after \"receptic\" smudged; a and l uncertain)",
+    "kind": "guess"
    }
   ],
   "numbers": {
@@ -408,7 +418,7 @@
    "trace.json": "sha256:99eb6ff7650fd84b21150ae7c1803a7d09b5734971d6c378e96e9aa1b8db59a5",
    "checks.json": "sha256:aa4d4b294fb9a3b522ca04c343eaadf808a420237b40855004c714a502e83220",
    "calls.jsonl": "sha256:710a76c680d585eeef39ac4b0056804d337f82680cf3a6dea84f44fae33cc340",
-   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+   "../../rules/run.json": "sha256:44144f99b4153d59721c8abb2bc299ebbaff1c3031419b5a78746d284a51a797"
   }
  }
 }

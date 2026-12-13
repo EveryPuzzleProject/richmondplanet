@@ -146,14 +146,22 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 2 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:10:35Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
   "waits": [
+   "header:Title: publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
    "clue:A12: reading 1 proposes 'exclamation.' be corrected to 'exdlamation.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
    "clue:A16: reading 1 proposes 'Deed' be corrected to 'Deep' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
   ],
@@ -302,12 +310,19 @@
   ],
   "waits_on": [
    {
+    "value": "header:Title",
+    "why": "publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
+    "kind": "rule"
+   },
+   {
     "value": "clue:A12",
-    "why": "reading 1 proposes 'exclamation.' be corrected to 'exdlamation.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'exclamation.' be corrected to 'exdlamation.' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A16",
-    "why": "reading 1 proposes 'Deed' be corrected to 'Deep' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'Deed' be corrected to 'Deep' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -343,6 +358,15 @@
    "r9c2": 30,
    "r9c6": 31
   },
+  "rule_proposed": {
+   "rule": "standing_headings",
+   "name": "Try Your Luck With This Deep One",
+   "said": "Try Your Luck With This Deep One",
+   "as": "Feature",
+   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
+   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+   "decided": null
+  },
   "transcription": "sha256:cac89f5864e50db8a29fc1037745b2ba1613965301d999b409c63854210f2a9a",
   "inputs": {
    "readings/1.xd": "sha256:cac89f5864e50db8a29fc1037745b2ba1613965301d999b409c63854210f2a9a",
@@ -353,7 +377,7 @@
    "trace.json": "sha256:a5e645b298ca33604e9f93737fe4f9227b9d3395791cd8fef4bb8f7159900dbb",
    "checks.json": "sha256:a6bdca78df897d58025116e25962efa5bc023842293595202558dea6d569f176",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+   "../../rules/run.json": "sha256:44144f99b4153d59721c8abb2bc299ebbaff1c3031419b5a78746d284a51a797"
   }
  }
 }

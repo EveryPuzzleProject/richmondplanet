@@ -1,10 +1,20 @@
 {
- "_about": "The Richmond Planet's run rules (blitz run/decide.py). headers_not_printed: headers the paper did not print, so their absence is no reason to wait.",
+ "_about": "The Richmond Planet's run rules (blitz run/decide.py). headers_not_printed: headers the paper did not print, so their absence is no reason to wait. standing_headings: a heading printed over every puzzle, the same each week, which is a Feature, not the puzzle's title; proposed until the owner decides it (no `decided`), so the puzzles it covers wait on that one question. Rules carry from/until dates where they hold for part of the run.",
  "headers_not_printed": [
   {
    "header": "Title",
-   "why": "from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (the readers record it as Feature); no puzzle had a title of its own",
-   "source": "richmondplanet puzzles.tsv heading column"
+   "why": "from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (see standing_headings); no puzzle from then on had a title of its own. Before then (10-18, 11-01, 11-15) each printed a title of its own",
+   "source": "richmondplanet puzzles.tsv heading column",
+   "from": "1924-11-22"
+  }
+ ],
+ "standing_headings": [
+  {
+   "name": "Try Your Luck With This Deep One",
+   "as": "Feature",
+   "from": "1924-11-22",
+   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
+   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)"
   }
  ]
 }

@@ -3,39 +3,23 @@
  "version": "count/2",
  "issue": "1924-10-25",
  "publication": "planet",
- "made": "2026-12-13T19:31:51Z",
+ "made": "2026-12-13T21:10:21Z",
  "tool": "blitz 0.1.0",
  "inputs": {
   "pages.json": "sha256:228bae02d9594c482b6137aad1d6a14add1aa88974e6c8e2ae3e8a41ce6932f7",
-  "map.json": "sha256:f9cd84451755ebc64d95a844367d4fe05e8db0722e83423c51a1ed770d0d515e"
+  "map.json": "sha256:f9cd84451755ebc64d95a844367d4fe05e8db0722e83423c51a1ed770d0d515e",
+  "decisions.jsonl": "sha256:c2a4a03ee5ce131e16f1e1d35f94981b1e382a7e8da86a849d4cb26849312db2"
  },
- "repeats_confirmed": [],
- "parts_confirmed": [],
- "puzzles": [
+ "repeats_confirmed": [
   {
-   "pid": "planet1924-10-25",
-   "kind": "crossword",
-   "in_scope": true,
-   "scope_why": "the paper's weekly crossword",
-   "title": "",
    "grid": "s0-L000-g2",
-   "page": "s0-L000",
-   "twins": [],
-   "size": "11x16",
-   "state": "located",
-   "held": [],
-   "doubts": [
-    "solution-quote: not found in the OCR of s0-L000 (best 0.6)"
-   ],
-   "solution_pointer": {
-    "quote": "Correct Answer to Cross Word Puzzle",
-    "page": "s0-L000",
-    "where": "page"
-   },
-   "notes": "reprint of the first puzzle (1924-10-18) by Cedric C. French; intro in b20, no heading printed over the grid. Its solved grid is printed above it on this page (g3+g4).",
-   "letter_grid": true
+   "same_as": "1924-10-18/s0-L000-g2",
+   "by": "Claude (agent), for the owner",
+   "at": "2026-12-13T21:10:20Z"
   }
  ],
+ "parts_confirmed": [],
+ "puzzles": [],
  "answer_grids": [
   {
    "id": "s0-L000-g3",
@@ -106,18 +90,18 @@
   }
  ],
  "counts": {
-  "printed": 1,
+  "printed": 0,
   "by_kind": {
-   "crossword": 1,
+   "crossword": 0,
    "cryptic": 0,
    "variety": 0,
    "diagramless": 0
   },
-  "in_scope": 1,
-  "letter_grid": 1,
+  "in_scope": 0,
+  "letter_grid": 0,
   "letter_grid_unknown": 0,
   "by_state": {
-   "located": 1,
+   "located": 0,
    "counted": 0,
    "held": 0,
    "out": 0
@@ -125,5 +109,8 @@
   "answer_grids": 2,
   "not_puzzles": 1,
   "doubts": 1
- }
+ },
+ "repeats_out": [
+  "planet1924-10-25"
+ ]
 }

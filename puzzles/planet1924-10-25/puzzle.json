@@ -72,7 +72,7 @@
   }
  },
  "batches": [],
- "state": "held",
+ "state": "out",
  "log": [
   {
    "at": "2026-12-13T19:31:51Z",
@@ -87,6 +87,20 @@
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:10:21Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "out",
+   "says": "a reprint of 1924-10-18/s0-L000-g2: the same puzzle printed again in a later issue, confirmed by Claude (agent), for the owner 2026-12-13 (issues/1924-10-25/decisions.jsonl)"
   }
- ]
+ ],
+ "out_from": {
+  "repeat_confirmed": "s0-L000-g2",
+  "same_as": "1924-10-18/s0-L000-g2",
+  "by": "Claude (agent), for the owner",
+  "at": "2026-12-13T21:10:20Z"
+ },
+ "out": "a reprint of 1924-10-18/s0-L000-g2: the same puzzle printed again in a later issue, confirmed by Claude (agent), for the owner 2026-12-13 (issues/1924-10-25/decisions.jsonl)"
 }

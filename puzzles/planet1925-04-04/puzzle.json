@@ -172,14 +172,22 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 8 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:10:41Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 9 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
   "waits": [
+   "header:Title: publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
    "clue:A26: the readings differ (the text's box is loose)",
    "clue:A21: the readings differ (the text's box is page)",
    "check labels-match: 79 clues for 80 slots; no clue for A21",
@@ -585,32 +593,44 @@
   ],
   "waits_on": [
    {
+    "value": "header:Title",
+    "why": "publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
+    "kind": "rule"
+   },
+   {
     "value": "clue:A26",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:A21",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:A18",
-    "why": "reading 1 proposes 'Conjuuction signifying a choice.' be corrected to 'Conjunction' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'Conjuuction signifying a choice.' be corrected to 'Conjunction' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:A19",
-    "why": "reading 1 proposes 'What you can go over in a barrel--if you want to.' be corrected to 'clue belongs to A21 (NIAGARA)' (a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '2'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'What you can go over in a barrel--if you want to.' be corrected to 'clue belongs to A21 (NIAGARA)' (a hyphen, a period, a space removed, other: '(', other: ')', other: '1', other: '2'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D4",
-    "why": "reading 1 proposes 'Yhat you lay out and seldom follow.' be corrected to 'What' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'Yhat you lay out and seldom follow.' be corrected to 'What' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D5",
-    "why": "reading 2 proposes 'Land formation found in country Zane Gray writes about.' be corrected to 'Zane Grey' (a period, a space removed, a word removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 2 proposes 'Land formation found in country Zane Gray writes about.' be corrected to 'Zane Grey' (a period, a space removed, a word removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D7",
-    "why": "reading 1 proposes 'Abbrreviation for what goes by the front of the house--not the cop.' be corrected to 'Abbreviation' (a hyphen, a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'Abbrreviation for what goes by the front of the house--not the cop.' be corrected to 'Abbreviation' (a hyphen, a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -680,6 +700,15 @@
    "r15c2": 64,
    "r15c11": 65
   },
+  "rule_proposed": {
+   "rule": "standing_headings",
+   "name": "Try Your Luck With This Deep One",
+   "said": "Try Your Luck With This Deep One",
+   "as": "Feature",
+   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
+   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+   "decided": null
+  },
   "transcription": "sha256:02dd5258631d6250b5c13689558342e7b700ad4f527728f50dc2fab973529845",
   "inputs": {
    "readings/1.xd": "sha256:47efae8d9ab1c2b6bb03069b2fac63567b583d6c5d5f593e713c2d7298250b78",
@@ -690,7 +719,7 @@
    "trace.json": "sha256:e89bf03d1db1f0f937d1eeabca27a95c0db2a1f1b2467647aaaefa2321ff0083",
    "checks.json": "sha256:d42fa72b26efc76b34601ab5a3451c6cbe8ced110e06cc76c7d04a5602d4ab78",
    "calls.jsonl": "sha256:2798b95a14f3683cdfaf65b2c528aa3fd0657d8e3ac776760e509281dfd9dafd",
-   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+   "../../rules/run.json": "sha256:44144f99b4153d59721c8abb2bc299ebbaff1c3031419b5a78746d284a51a797"
   }
  }
 }

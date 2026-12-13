@@ -153,16 +153,28 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 2 wait for a person"
+  },
+  {
+   "at": "2026-12-13T21:11:05Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T21:11:06Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
   "waits": [
-   "header:Title: the readings differ (not adjudicated)",
-   "header:Feature: the readings differ (not adjudicated)"
+   "header:Title: publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes"
   ],
   "solved_not_read": [],
   "settled_by_model": [],
@@ -173,10 +185,7 @@
   "misprints_waiting": [],
   "key_letters_from_sense": [],
   "marked_wrong": [],
-  "unsettled": [
-   "header:Title",
-   "header:Feature"
-  ],
+  "unsettled": [],
   "doubts": [
    {
     "value": "header:Feature",
@@ -302,11 +311,8 @@
   "waits_on": [
    {
     "value": "header:Title",
-    "why": "the readings differ (not adjudicated)"
-   },
-   {
-    "value": "header:Feature",
-    "why": "the readings differ (not adjudicated)"
+    "why": "publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
+    "kind": "rule"
    }
   ],
   "numbers": {
@@ -369,21 +375,30 @@
    {
     "rule": "headers_not_printed",
     "header": "Title",
-    "why": "from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (the readers record it as Feature); no puzzle had a title of its own",
+    "why": "from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (see standing_headings); no puzzle from then on had a title of its own. Before then (10-18, 11-01, 11-15) each printed a title of its own",
     "source": "richmondplanet puzzles.tsv heading column"
    }
   ],
-  "transcription": "sha256:7bf38f223a07d258bce0c534f8f2d33fb52cbd649c6bf0e24b0122b229307bc4",
+  "rule_proposed": {
+   "rule": "standing_headings",
+   "name": "Try Your Luck With This Deep One",
+   "said": "Try Your Luck With This Deep One",
+   "as": "Feature",
+   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
+   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+   "decided": null
+  },
+  "transcription": "sha256:1cdd24d41291c6ff093f0486c5633192e6b16785ea1915e5f2ff2c2ab2dd8ff6",
   "inputs": {
    "readings/1.xd": "sha256:6b8655d3165735871164be86ba1e61f8a527c8314e9f1c94a02d0b3c71d4e2bf",
    "readings/1.doubts.tsv": "sha256:b7b0319ac9c4e73d6e09a79cde9ff8d42d5cdca91424f3fae92c9c0a2119dcc1",
    "readings/2.xd": "sha256:abd38f1ac4712f56aaefc80b5419e3a2f41a04dc08db4075042b27f5e62d3fc5",
    "readings/2.doubts.tsv": "sha256:45a7ac5fa7dde79a043f926df9297f86de900c7221cc96ccc12e22c39f6d1502",
-   "compare.json": "sha256:ba030513a40ae4ce4e34d86dcb8ee948736740246ba658952abe534a61c06fad",
+   "compare.json": "sha256:c142656e8fdf7df03e0da5d9c3392e4a138c6218423b3b3972f3881bafc4130f",
    "trace.json": "sha256:302c42ca7950e64a489c2efacec9eb3c52e5d83b41959eead0a29b08f27c93a0",
-   "checks.json": "sha256:eaa745f51262f0b6bd4d92d0a60ec77e97fe934f1ca8f159b24c1615ca3ec7ec",
+   "checks.json": "sha256:b35f265120ecfe05f9e0b59177ce0e4b2f1dd2cbf01b3dc62e4e106a31794a6a",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+   "../../rules/run.json": "sha256:44144f99b4153d59721c8abb2bc299ebbaff1c3031419b5a78746d284a51a797"
   }
  }
 }

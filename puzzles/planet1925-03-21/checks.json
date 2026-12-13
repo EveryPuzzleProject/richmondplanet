@@ -2,11 +2,11 @@
  "format": "checks/1",
  "tool": "blitz 0.1.0",
  "version": "checks/5",
- "made": "2026-12-13T20:34:15Z",
+ "made": "2026-12-13T21:11:05Z",
  "inputs": {
   "readings/1.xd": "sha256:6b8655d3165735871164be86ba1e61f8a527c8314e9f1c94a02d0b3c71d4e2bf",
   "readings/2.xd": "sha256:abd38f1ac4712f56aaefc80b5419e3a2f41a04dc08db4075042b27f5e62d3fc5",
-  "compare.json": "sha256:ba030513a40ae4ce4e34d86dcb8ee948736740246ba658952abe534a61c06fad",
+  "compare.json": "sha256:c142656e8fdf7df03e0da5d9c3392e4a138c6218423b3b3972f3881bafc4130f",
   "calls.jsonl": null,
   "puzzle.json#pages": "sha256:75cac0d309556bb55ea02642b57bc64d0503efdc1a94ad06de55e42b20f306ca",
   "trace.json": "sha256:302c42ca7950e64a489c2efacec9eb3c52e5d83b41959eead0a29b08f27c93a0"

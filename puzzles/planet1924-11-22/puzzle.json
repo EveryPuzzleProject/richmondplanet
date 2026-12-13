@@ -172,14 +172,22 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 11 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:10:30Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 12 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
   "waits": [
+   "header:Title: publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
    "header:Author: the readings differ (the text's box is page)",
    "clue:A2: the readings differ (the text's box is loose)",
    "clue:A4: the readings differ (the text's box is page)",
@@ -506,44 +514,59 @@
   ],
   "waits_on": [
    {
+    "value": "header:Title",
+    "why": "publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
+    "kind": "rule"
+   },
+   {
     "value": "header:Author",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:A2",
-    "why": "the readings differ (the text's box is loose)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:A4",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D39",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:D53",
-    "why": "the readings differ (the text's box is page)"
+    "why": "the readings differ (the text's box is page)",
+    "kind": "differ"
    },
    {
     "value": "clue:A38",
-    "why": "no box on the page"
+    "why": "no box on the page",
+    "kind": "nobox"
    },
    {
     "value": "clue:A2",
-    "why": "reading 1 proposes 'Southern State (abbre)' be corrected to 'A4' (a space removed, other: '(', other: ')', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'Southern State (abbre)' be corrected to 'A4' (a space removed, other: '(', other: ')', other: '4'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D12",
-    "why": "reading 1 proposes 'Nothing' be corrected to 'NIL' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'Nothing' be corrected to 'NIL' (more than two letters of a word, the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D38",
-    "why": "reading 1 proposes 'Frame work of the body' be corrected to 'D39' (a space removed, other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'Frame work of the body' be corrected to 'D39' (a space removed, other: '3', other: '9'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    },
    {
     "value": "clue:D52",
-    "why": "reading 1 proposes 'Toward' be corrected to 'D53' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes 'Toward' be corrected to 'D53' (other: '3', other: '5'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -604,6 +627,15 @@
    "r13c6": 55,
    "r13c10": 56
   },
+  "rule_proposed": {
+   "rule": "standing_headings",
+   "name": "Try Your Luck With This Deep One",
+   "said": "Try Your Luck With This Deep One",
+   "as": "Feature",
+   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
+   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+   "decided": null
+  },
   "transcription": "sha256:d7aa43cf6ee2b8721fda7314e90b5e2e5ea3c2ffe8ed89b49497e631d1adb832",
   "inputs": {
    "readings/1.xd": "sha256:842b1fd9c64d32120ec8610b0f94f06de54ead599e538d6e9be3f64cd1e6604e",
@@ -614,7 +646,7 @@
    "trace.json": "sha256:c51a512f28f4add1652f9b4135bea3a6ea59433e890416efa91165c2c09a320b",
    "checks.json": "sha256:c9a1bdf6c0baa5a1056c2e93788f917327fd48481317e4e4d09003c635984e6f",
    "calls.jsonl": "sha256:e54220bad101760479c2b2295b19031c0839c042b65ea2d1cfa2efa8c646b82e",
-   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+   "../../rules/run.json": "sha256:44144f99b4153d59721c8abb2bc299ebbaff1c3031419b5a78746d284a51a797"
   }
  }
 }

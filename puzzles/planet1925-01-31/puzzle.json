@@ -156,17 +156,29 @@
    "step": "adjudicate",
    "tool": "blitz 0.1.0",
    "says": "0 values to the adjudicator, 3 wait for a person"
+  },
+  {
+   "at": "2026-12-13T21:11:03Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T21:11:04Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
-  "version": "decide/6",
+  "version": "decide/7",
   "decision": "wait",
   "grade": null,
   "held": [],
   "waits": [
-   "header:Title: the readings differ (not adjudicated)",
-   "header:Feature: the readings differ (not adjudicated)",
-   "clue:D4: the readings differ (not adjudicated)",
+   "header:Title: publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
+   "clue:D4: the readings differ (the text's box is loose)",
    "clue:D50: reading 1 proposes '(abbre.' be corrected to '(abbre.).' (a period, other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call"
   ],
   "solved_not_read": [
@@ -203,8 +215,6 @@
   ],
   "marked_wrong": [],
   "unsettled": [
-   "header:Title",
-   "header:Feature",
    "clue:D4"
   ],
   "doubts": [
@@ -452,19 +462,18 @@
   "waits_on": [
    {
     "value": "header:Title",
-    "why": "the readings differ (not adjudicated)"
-   },
-   {
-    "value": "header:Feature",
-    "why": "the readings differ (not adjudicated)"
+    "why": "publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
+    "kind": "rule"
    },
    {
     "value": "clue:D4",
-    "why": "the readings differ (not adjudicated)"
+    "why": "the readings differ (the text's box is loose)",
+    "kind": "differ"
    },
    {
     "value": "clue:D50",
-    "why": "reading 1 proposes '(abbre.' be corrected to '(abbre.).' (a period, other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call"
+    "why": "reading 1 proposes '(abbre.' be corrected to '(abbre.).' (a period, other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call",
+    "kind": "correction"
    }
   ],
   "numbers": {
@@ -542,21 +551,30 @@
    {
     "rule": "headers_not_printed",
     "header": "Title",
-    "why": "from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (the readers record it as Feature); no puzzle had a title of its own",
+    "why": "from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (see standing_headings); no puzzle from then on had a title of its own. Before then (10-18, 11-01, 11-15) each printed a title of its own",
     "source": "richmondplanet puzzles.tsv heading column"
    }
   ],
-  "transcription": "sha256:c0f67a22d828a7c131efb24da0b5c72b1a16752cbfed6278e111acef719d4792",
+  "rule_proposed": {
+   "rule": "standing_headings",
+   "name": "Try Your Luck With This Deep One",
+   "said": "Try Your Luck With This Deep One",
+   "as": "Feature",
+   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
+   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+   "decided": null
+  },
+  "transcription": "sha256:f094a82f319c2f4c3900ae7071e30d1a5eba3e2f8f74da151259379e210b6daa",
   "inputs": {
    "readings/1.xd": "sha256:921eab2f84f4423779209939a073f81730fc957931666ed534ba450e023bdf0a",
    "readings/1.doubts.tsv": "sha256:380b82dc3880336f2f61d222dd5a8666e6fc0c4ee53bf8d14c37e237f5bda147",
    "readings/2.xd": "sha256:a44cde4933af08dd127237504cc322d600b606891931c82665c26b8d9c7c10f7",
    "readings/2.doubts.tsv": "sha256:3369cc5789f132ffd0f3b6654e28db72d4459d8a930154a07c80b343a290c246",
-   "compare.json": "sha256:4ce62277e380c853e58e6faaca76e7b8c3b33b68737c23c3c3abd8a7643dbde7",
+   "compare.json": "sha256:065ca41644333e5b2e747e2d268ae7953f9a39e67723fcfabc550bdf2744116f",
    "trace.json": "sha256:8200e54960d0758ad10840dd4f2453c256fc07740a203f139f0680e79da8b616",
-   "checks.json": "sha256:b99d9d03220ec3411076de779e01444f824342def55f1a00a0dee64dab90dd2a",
+   "checks.json": "sha256:96437cab3c3562ea22b9f00e719c61c7a71fe10da14fc54d09e7a543738385ce",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+   "../../rules/run.json": "sha256:44144f99b4153d59721c8abb2bc299ebbaff1c3031419b5a78746d284a51a797"
   }
  }
 }

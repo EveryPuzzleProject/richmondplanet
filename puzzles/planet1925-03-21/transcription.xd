@@ -85,4 +85,4 @@ D50. For example. (abbr.) ~ EG
 D52. Near. ~ BY
 
 
-Publication rule: no Title: from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (the readers record it as Feature); no puzzle had a title of its own (rules/run.json headers_not_printed; richmondplanet puzzles.tsv heading column)
+Publication rule: no Title: from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (see standing_headings); no puzzle from then on had a title of its own. Before then (10-18, 11-01, 11-15) each printed a title of its own (rules/run.json headers_not_printed; richmondplanet puzzles.tsv heading column)
