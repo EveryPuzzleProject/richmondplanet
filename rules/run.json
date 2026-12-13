@@ -1,26 +1,30 @@
 {
- "_about": "The Richmond Planet's run rules (blitz run/decide.py). headers_not_printed: headers the paper did not print, so their absence is no reason to wait. standing_headings: a heading printed over every puzzle, the same each week, which is a Feature, not the puzzle's title; proposed until the owner decides it (no `decided`), so the puzzles it covers wait on that one question. Rules carry from/until dates where they hold for part of the run.",
- "headers_not_printed": [
-  {
-   "header": "Title",
-   "why": "from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (see standing_headings); no puzzle from then on had a title of its own. Before then (10-18, 11-01, 11-15) each printed a title of its own",
-   "source": "richmondplanet puzzles.tsv heading column",
-   "from": "1924-11-22"
-  }
- ],
+ "_about": "The Richmond Planet's run rules (blitz run/decide.py). standing_headings: the heading printed over every puzzle from 1924-11-22, the same each week, decided by the owner as each puzzle's Title. Rules carry from/until dates where they hold for part of the run.",
  "standing_headings": [
   {
    "name": "Try Your Luck With This Deep One",
-   "as": "Feature",
+   "as": "Title",
    "from": "1924-11-22",
-   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
+   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (19 puzzles), the same each week; the owner decided it is each puzzle's Title (not a standing Feature heading), so readers who wrote it as a Feature are answered by the rule",
    "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
-   "declined": {
+   "was": [
+    {
+     "declined": {
+      "by": "owner",
+      "at": "2026-12-13",
+      "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+      "words": "could be a title",
+      "read_as": "the PM session reads it as: the heading is the puzzle's Title, not a standing Feature"
+     }
+    }
+   ],
+   "decided": {
     "by": "owner",
     "at": "2026-12-13",
     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
-    "words": "could be a title",
-    "read_as": "the PM session reads it as: the heading is the puzzle's Title, not a standing Feature"
+    "question": "Should \"Try Your Luck With This Deep One\" be the Title on all 19 Richmond Planet puzzles that print it, from 1924-11-22 to 1925-08-15?",
+    "words": "yes to both, title on all 19",
+    "note": "the other yes was to a GAMES dev session's question"
    }
   }
  ]
