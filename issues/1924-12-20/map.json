@@ -1,0 +1,105 @@
+{
+ "format": "issue-map/1",
+ "issue": "1924-12-20",
+ "publication": "planet",
+ "made": "2026-12-13T19:31:33Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 527502,
+ "seconds": 27.4,
+ "usage": {
+  "input": 14,
+  "output": 1990,
+  "cache_read": 480985,
+  "cache_write": 44513
+ },
+ "dollars": 0.3586,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a132951640291b89d.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:2b35782e194b498bbb1234a24b5ac65ea14d5b0903c0dbd4f60bb6952470abc1"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33167,
+   "source": "sha256:8936561d74dfeff864935e614e979b4ea60a24d2f95b6869a5f7271af035af2c"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g2",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b17",
+      "b20",
+      "b23",
+      "b26"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Maker named in the introduction (b16). Only one list heading is printed ('VERTICAL', b17); the second list starts unheaded partway down b20 and continues in b23 and b26 at the top of the next column, above the answer heading. The list order around b20 is jumbled in print. Grid finder size 11x11 may be off; check the grid's bottom rows.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "44 of 54 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.974,
+     "share_valid": 1.0,
+     "says": "38 of the grid's 39 clue numbers start OCR lines in the areas named (97%, at least 40%); 38 of the 38 numbers read are start squares of the grid (100%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Solution of the puzzle printed 1924-12-13.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Page 6 Tabloid Magazine: one new crossword and last week's answer grid.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

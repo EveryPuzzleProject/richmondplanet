@@ -1,0 +1,105 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-04-11",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:46Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 455438,
+ "seconds": 25.0,
+ "usage": {
+  "input": 12,
+  "output": 2175,
+  "cache_read": 407916,
+  "cache_write": 45335
+ },
+ "dollars": 0.3518,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a00c53ba38c1f2bf9.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:ea2625dcae3f0b4ad5f1c1d83b14d95767641344eca24d1c7e26cb7bfae66a03"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33515,
+   "source": "sha256:199a463e0992cb0eb06e816241fef203320706c2cd7cc07ea8a043fb88d899b2"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g3",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b34",
+      "b28",
+      "b31",
+      "b33"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "HORIZONTAL list is b34, right of the grid; VERTICAL list is b28 and b31 under the grid, ending with b33 at the top of the next column above the HORIZONTAL heading. Intro b26 names the maker.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "44 of 54 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.854,
+     "share_valid": 0.972,
+     "says": "35 of the grid's 41 clue numbers start OCR lines in the areas named (85%, at least 40%); 35 of the 36 numbers read are start squares of the grid (97%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "LAST WEEK'S PUZZLE.",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "LAST WEEK'S PUZZLE.",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Solved grid of the puzzle printed in the previous issue.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Page 6 Tabloid Magazine: one new crossword and last week's answer grid.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

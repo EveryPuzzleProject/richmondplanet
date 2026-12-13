@@ -1,0 +1,105 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-08-01",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:51Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 293555,
+ "seconds": 12.6,
+ "usage": {
+  "input": 8,
+  "output": 1143,
+  "cache_read": 250010,
+  "cache_write": 42394
+ },
+ "dollars": 0.2849,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a656224365bb8b65c.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:a2aa891b7e4be6e071c6f2e35524e6b51dc4f8761a4bab4bbc0c077659c0a549"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33354,
+   "source": "sha256:7b0e90655a4aa6fa09eccc880ef1e63d17420f64ca67394c42f04159e4037a91"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g4",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b25",
+      "b29",
+      "b34",
+      "b39"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Horizontal clues in b25, b29 and the top of b34; Vertical starts mid-b34 and continues in b39. Introduction (maker W. J. Davis) in b23. Answer expected in next week's issue under 'ANSWER TO LAST WEEK'S PUZZLE'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "57 of 67 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.907,
+     "share_valid": 0.98,
+     "says": "49 of the grid's 54 clue numbers start OCR lines in the areas named (91%, at least 40%); 49 of the 50 numbers read are start squares of the grid (98%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Solved grid of the previous week's (1925-07-25) puzzle; small and dark print.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Page 6 Tabloid Magazine: one new crossword plus last week's answer grid.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

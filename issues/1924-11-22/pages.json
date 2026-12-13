@@ -1,0 +1,835 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1924-11-22",
+ "publication": "planet",
+ "made": "2026-12-13T19:51:01Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1924-11-22",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:58f25aefb0c1747a5d840b0dd3d4a4807172acca63986f04fc63db82d77b2eb3",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1924-11-22",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3359,
+    4810
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:ddb26d6781be29efa38f3b737f55cf39dcbbd28ac592289961d08d6dcfcef4da"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:98d8a1dc8e20a9a2728f61bbbe0b0ba82a77f80d8c8871717046029d0af19eb2"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:03e6f89cb7ed6f43f93ca6f1983fbef0fc5b0265e94ddddd0e0a7e8b25641823"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:03e6f89cb7ed6f43f93ca6f1983fbef0fc5b0265e94ddddd0e0a7e8b25641823"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      2570,
+      3691,
+      2958,
+      4100
+     ],
+     "quad": [
+      [
+       2570.6,
+       3691.4
+      ],
+      [
+       2958.3,
+       3690.7
+      ],
+      [
+       2956.6,
+       4096.6
+      ],
+      [
+       2569.9,
+       4099.7
+      ]
+     ],
+     "rows": 10,
+     "cols": 10,
+     "filled": true,
+     "cells": [
+      "..#.##.#..",
+      ".#......#.",
+      "#.#....#.#",
+      "...#..#...",
+      "#........#",
+      ".........#",
+      "...#..#...",
+      "..#....#.#",
+      ".#......#.",
+      "..#......."
+     ],
+     "pitch": 38.0,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g3",
+     "box": [
+      1708,
+      3473,
+      2095,
+      3885
+     ],
+     "quad": [
+      [
+       1707.5,
+       3475.0
+      ],
+      [
+       2094.9,
+       3473.0
+      ],
+      [
+       2094.9,
+       3885.3
+      ],
+      [
+       1707.5,
+       3885.3
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": false,
+     "cells": [
+      "#...#...#...#",
+      ".#....#....#.",
+      "..#.......#..",
+      "...#.....#...",
+      "#...#...#...#",
+      ".....#.#.....",
+      ".#....#......",
+      ".....#.#.....",
+      "#...#...#...#",
+      "...#.....#...",
+      "..........#..",
+      "......#......",
+      "....#...#...."
+     ],
+     "pitch": 30.9,
+     "from": "drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (13x12))"
+    }
+   ],
+   "lines": 937,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      129,
+      225,
+      203,
+      272
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SIX",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      187,
+      683,
+      349,
+      759
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HINTS",
+     "n": 1
+    },
+    {
+     "id": "b3",
+     "box": [
+      147,
+      919,
+      949,
+      1367
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN ",
+     "numbers": [],
+     "first": "BAKER",
+     "n": 14
+    },
+    {
+     "id": "b4",
+     "box": [
+      107,
+      1534,
+      559,
+      2703
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Leaving Dr. Gray comfortably en-",
+     "n": 47
+    },
+    {
+     "id": "b5",
+     "box": [
+      115,
+      2766,
+      568,
+      4574
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "cannot imagine heaven without",
+     "n": 80
+    },
+    {
+     "id": "b6",
+     "box": [
+      375,
+      434,
+      1207,
+      560
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Magazine",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      440,
+      674,
+      738,
+      750
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HILARITIES",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      324,
+      1396,
+      1002,
+      1763
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TheLife of the Party",
+     "n": 10
+    },
+    {
+     "id": "b9",
+     "box": [
+      572,
+      1819,
+      971,
+      2829
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Poem",
+     "n": 39
+    },
+    {
+     "id": "b10",
+     "box": [
+      563,
+      3718,
+      1007,
+      3906
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THIS DAY AND AGE",
+     "n": 6
+    },
+    {
+     "id": "b11",
+     "box": [
+      564,
+      3965,
+      1004,
+      4153
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "VANITY TOUCHED",
+     "n": 7
+    },
+    {
+     "id": "b12",
+     "box": [
+      567,
+      4210,
+      1006,
+      4373
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THE BOY'S RIGHT",
+     "n": 6
+    },
+    {
+     "id": "b13",
+     "box": [
+      561,
+      4429,
+      1004,
+      4566
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "LAZY LARRY WRITES",
+     "n": 4
+    },
+    {
+     "id": "b14",
+     "box": [
+      805,
+      670,
+      1132,
+      745
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HAPPENINGS",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      603,
+      3046,
+      979,
+      3248
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "thJedge'sJosh",
+     "n": 4
+    },
+    {
+     "id": "b16",
+     "box": [
+      1205,
+      665,
+      1384,
+      741
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HELPS",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      1040,
+      814,
+      1419,
+      924
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ED PURDY'S PHILOS",
+     "n": 3
+    },
+    {
+     "id": "b18",
+     "box": [
+      1102,
+      992,
+      1443,
+      1072
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "ANCIENT HISTORY",
+     "n": 3
+    },
+    {
+     "id": "b19",
+     "box": [
+      1014,
+      1018,
+      1186,
+      1101
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Dexter:",
+     "n": 3
+    },
+    {
+     "id": "b20",
+     "box": [
+      1003,
+      1160,
+      1446,
+      1296
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BLONDE BESS OPINES",
+     "n": 4
+    },
+    {
+     "id": "b21",
+     "box": [
+      1003,
+      1355,
+      1443,
+      1539
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TRUTHFUL",
+     "n": 8
+    },
+    {
+     "id": "b22",
+     "box": [
+      1000,
+      1600,
+      1446,
+      1736
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "SMART STUFF",
+     "n": 5
+    },
+    {
+     "id": "b23",
+     "box": [
+      999,
+      1797,
+      1443,
+      1986
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "WHICH REMINDS US",
+     "n": 7
+    },
+    {
+     "id": "b24",
+     "box": [
+      1002,
+      2018,
+      1443,
+      2227
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FINIS",
+     "n": 7
+    },
+    {
+     "id": "b25",
+     "box": [
+      1069,
+      2287,
+      1373,
+      2381
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "THRIFTY TIPS",
+     "n": 2
+    },
+    {
+     "id": "b26",
+     "box": [
+      1002,
+      2435,
+      1455,
+      4307
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "by FLO.",
+     "n": 65
+    },
+    {
+     "id": "b27",
+     "box": [
+      1007,
+      4014,
+      1868,
+      4592
+     ],
+     "clue_lines": 21,
+     "heading": "VERTI",
+     "numbers": [
+      0,
+      2,
+      3,
+      4,
+      5,
+      6,
+      7,
+      8,
+      10,
+      12,
+      13,
+      15,
+      18,
+      20,
+      22,
+      24,
+      26,
+      27,
+      28,
+      29,
+      30
+     ],
+     "first": "VERTICAL",
+     "n": 28
+    },
+    {
+     "id": "b28",
+     "box": [
+      1498,
+      200,
+      2722,
+      3066
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      15
+     ],
+     "first": "LANET, RIOHMOND, VIRGINIA",
+     "n": 302
+    },
+    {
+     "id": "b29",
+     "box": [
+      1450,
+      3135,
+      2271,
+      3360
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Try Your Luck With This Deep One",
+     "n": 6
+    },
+    {
+     "id": "b30",
+     "box": [
+      1697,
+      4044,
+      1795,
+      4075
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "(abbre.)",
+     "n": 1
+    },
+    {
+     "id": "b31",
+     "box": [
+      1892,
+      3988,
+      2263,
+      4565
+     ],
+     "clue_lines": 18,
+     "heading": "HORIZ",
+     "numbers": [
+      2,
+      6,
+      9,
+      11,
+      14,
+      16,
+      34,
+      35,
+      37,
+      38,
+      40,
+      43,
+      44,
+      46,
+      48,
+      49,
+      51,
+      52
+     ],
+     "first": "34 Every",
+     "n": 20
+    },
+    {
+     "id": "b32",
+     "box": [
+      2328,
+      3140,
+      3216,
+      3598
+     ],
+     "clue_lines": 27,
+     "heading": null,
+     "numbers": [
+      18,
+      19,
+      21,
+      22,
+      23,
+      25,
+      26,
+      27,
+      29,
+      31,
+      32,
+      33,
+      36,
+      38,
+      39,
+      41,
+      42,
+      43,
+      45,
+      47,
+      48,
+      50,
+      51,
+      52,
+      54,
+      55,
+      56
+     ],
+     "first": "18 Act",
+     "n": 28
+    },
+    {
+     "id": "b33",
+     "box": [
+      2550,
+      4269,
+      2589,
+      4294
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "E",
+     "n": 1
+    },
+    {
+     "id": "b34",
+     "box": [
+      2803,
+      255,
+      3066,
+      335
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Fall Wear",
+     "n": 1
+    },
+    {
+     "id": "b35",
+     "box": [
+      2777,
+      1398,
+      3177,
+      1566
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Here is a coat of black cabele",
+     "n": 4
+    },
+    {
+     "id": "b36",
+     "box": [
+      2768,
+      1689,
+      3201,
+      1821
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Have the Plauet sent to your ad-",
+     "n": 5
+    },
+    {
+     "id": "b37",
+     "box": [
+      2793,
+      2199,
+      3170,
+      3088
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "All Admire Her",
+     "n": 35
+    },
+    {
+     "id": "b38",
+     "box": [
+      2595,
+      4267,
+      3011,
+      4534
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      174
+     ],
+     "first": "E",
+     "n": 7
+    },
+    {
+     "id": "b39",
+     "box": [
+      3152,
+      3351,
+      3172,
+      3368
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "i.",
+     "n": 1
+    },
+    {
+     "id": "b40",
+     "box": [
+      2975,
+      4434,
+      3177,
+      4514
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "É",
+     "n": 4
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWER TO LAST WEEK'S",
+     "line": "ANSWER TO LAST WEEK'S PUZZLE",
+     "box": [
+      2336,
+      3508,
+      3216,
+      3598
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ],
+   "covered_by_drawn": [
+    {
+     "k": 0,
+     "box": [
+      1736,
+      3472,
+      2095,
+      3888
+     ],
+     "rows": 13,
+     "cols": 12,
+     "from": "answer-layout",
+     "drawn": 0,
+     "share": 0.99
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ },
+ "drawn": [
+  "richmond-planet-1924-11-22/0/[[1710, 3473], [2098, 3471], [2098, 3888], [1710, 3888]]/13x13"
+ ]
+}

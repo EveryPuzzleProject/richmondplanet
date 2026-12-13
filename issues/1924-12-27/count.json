@@ -1,0 +1,85 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1924-12-27",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:52Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:342ffff7bc1b2fd339ca848e9ea02268e36fa55501239764d6f91a824460f343",
+  "map.json": "sha256:152533dacddf0ba61629adb713f89690e9ba3feaee6d4d8b1523b5996ca1870c"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "planet1924-12-27",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "Try Your Luck With This Deep One",
+   "grid": "s0-L000-g3",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "9x9",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Maker named in the introduction under the heading. HORIZONTAL list in b29, VERTICAL starts at the foot of b29 and continues in b30; the bottom lines of b30 are a subscription notice, not clues. The answer is presumably printed as next week's 'answer to last week's puzzle', but no pointer is printed.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g1",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1924-12-27",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2616,
+    3636,
+    3002,
+    4044
+   ],
+   "rows": 11,
+   "cols": 11,
+   "filled": true,
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

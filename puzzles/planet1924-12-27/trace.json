@@ -1,0 +1,1855 @@
+{
+ "format": "trace/1",
+ "tool": "blitz 0.1.0",
+ "toolset": "xword-ocr==1.0.1",
+ "version": "trace/3 (the B§4c aligner: split gutter lines, context tie-break; high 0.85, low 0.60, margin 0.05; squares tight only on an exact black pattern, from the 1.0 layout and answer-layout records, else 0.x's extract)",
+ "request": "trace/3",
+ "made": "2026-12-13T20:33:58Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:cac89f5864e50db8a29fc1037745b2ba1613965301d999b409c63854210f2a9a",
+  "readings/2.xd": "sha256:cac89f5864e50db8a29fc1037745b2ba1613965301d999b409c63854210f2a9a",
+  "puzzle.json#pages": "sha256:6f105a00186a3b111c1c3368577d0ffc0aec23c53ce981ab6f2c891eb45baae4"
+ },
+ "pages": {
+  "richmond-planet-1924-12-27/0": "ocr record ocr/4 3e5d6627ace0"
+ },
+ "counts": {
+  "clues": {
+   "tight": 24,
+   "loose": 12,
+   "page": 0
+  },
+  "headers": {
+   "tight": 3,
+   "loose": 0,
+   "page": 0
+  },
+  "squares": {
+   "grid": "loose",
+   "solution": "loose"
+  }
+ },
+ "seconds": 1.48,
+ "values": {
+  "clue:A1": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.048,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1502,
+      4132,
+      1688,
+      4162
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "1 | To obstruct.",
+   "aligned_text": "1 To obstruct.",
+   "tightness": "loose"
+  },
+  "clue:A4": {
+   "status": "high",
+   "score": 0.923,
+   "margin": 0.79,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1550,
+      4157,
+      1745,
+      4188
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "flying mammal.",
+   "aligned_text": "4 A flying mammal.",
+   "tightness": "tight"
+  },
+  "clue:A7": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.034,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1505,
+      4182,
+      1752,
+      4212
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "7 | Goddess of Grain.",
+   "aligned_text": "7 Goddess of Grain.",
+   "tightness": "loose"
+  },
+  "clue:A10": {
+   "status": "doubtful",
+   "score": 0.957,
+   "margin": 0.047,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1486,
+      4205,
+      1891,
+      4236
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "10 | God be willing (Latin Abor.)",
+   "aligned_text": "10 God be willing (Latin Abbr.)",
+   "tightness": "loose"
+  },
+  "clue:A12": {
+   "status": "high",
+   "score": 0.933,
+   "margin": 0.076,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1486,
+      4229,
+      1736,
+      4259
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "12 | An exdlamation.",
+   "aligned_text": "12 An exclamation.",
+   "tightness": "tight"
+  },
+  "clue:A13": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.067,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1487,
+      4253,
+      1767,
+      4283
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "13 | Grandchild (Scot.),",
+   "aligned_text": "13 Grandchild (Scot.),",
+   "tightness": "tight"
+  },
+  "clue:A14": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.067,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1487,
+      4279,
+      1757,
+      4306
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "14 | Ardor for a cause.",
+   "aligned_text": "14 Ardor for a cause.",
+   "tightness": "tight"
+  },
+  "clue:A16": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.067,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1486,
+      4300,
+      1785,
+      4334
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "16 | Deed mud or slush.",
+   "aligned_text": "16 Deed mud or slush.",
+   "tightness": "tight"
+  },
+  "clue:A18": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.091,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1486,
+      4326,
+      1714,
+      4356
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "18 | Nickel (abbr.)",
+   "aligned_text": "18 Nickel (abbr.)",
+   "tightness": "tight"
+  },
+  "clue:A19": {
+   "status": "high",
+   "score": 0.944,
+   "margin": 0.062,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1484,
+      4350,
+      1823,
+      4385
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "19 | ght Infantry (Abbr.),",
+   "aligned_text": "19 Light Infantry (Abbr.).",
+   "tightness": "tight"
+  },
+  "clue:A20": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.125,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1484,
+      4376,
+      1669,
+      4407
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20 | To throw.",
+   "aligned_text": "20 To throw.",
+   "tightness": "tight"
+  },
+  "clue:A22": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.056,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1484,
+      4397,
+      1815,
+      4432
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22 | A stupid fellow; lout.",
+   "aligned_text": "22 A stupid fellow; lout.",
+   "tightness": "tight"
+  },
+  "clue:A24": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.045,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1484,
+      4423,
+      1851,
+      4456
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "24 | Personal pronoun—plural.",
+   "aligned_text": "24 Personal pronoun--plural.",
+   "tightness": "loose"
+  },
+  "clue:A25": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.077,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1486,
+      4449,
+      1730,
+      4479
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "25 | Used in rowing.",
+   "aligned_text": "25 Used in rowing.",
+   "tightness": "tight"
+  },
+  "clue:A27": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.111,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1484,
+      4473,
+      1648,
+      4500
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "27 | Negative.",
+   "aligned_text": "27 Negative.",
+   "tightness": "tight"
+  },
+  "clue:A28": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.077,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1484,
+      4495,
+      1712,
+      4525
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28 | French author.",
+   "aligned_text": "28 French author.",
+   "tightness": "tight"
+  },
+  "clue:A30": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.059,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1483,
+      4516,
+      1803,
+      4550
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "30 | A measure of length.",
+   "aligned_text": "30 A measure of length.",
+   "tightness": "tight"
+  },
+  "clue:A31": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.1,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1483,
+      4542,
+      1723,
+      4574
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "31 | A boy's name.",
+   "aligned_text": "31 A boy's name.",
+   "tightness": "tight"
+  },
+  "clue:D2": {
+   "status": "doubtful",
+   "score": 0.979,
+   "margin": -0.021,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1550,
+      4625,
+      1874,
+      4655
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Suffix meaning affected by.",
+   "aligned_text": "2 Suffix meaning affected by.",
+   "tightness": "loose"
+  },
+  "clue:D3": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.032,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1497,
+      4650,
+      1741,
+      4677
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "3 | Actual existence.",
+   "aligned_text": "3 Actual existence.",
+   "tightness": "loose"
+  },
+  "clue:D4": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.043,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1948,
+      4112,
+      2170,
+      4144
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "4 | A ray of light,",
+   "aligned_text": "4 A ray of light.",
+   "tightness": "loose"
+  },
+  "clue:D5": {
+   "status": "doubtful",
+   "score": 0.917,
+   "margin": 0.047,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1949,
+      4138,
+      2161,
+      4169
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "5 | For fnstance.",
+   "aligned_text": "5 For instance.",
+   "tightness": "loose"
+  },
+  "clue:D6": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.03,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1951,
+      4155,
+      2245,
+      4198
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "6 | A hand cutting tool.",
+   "aligned_text": "6 A hand cutting tool.",
+   "tightness": "loose"
+  },
+  "clue:D8": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.043,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1948,
+      4186,
+      2202,
+      4220
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "8 | Rhodium (Abbr.).",
+   "aligned_text": "8 Rhodium (Abbr.).",
+   "tightness": "loose"
+  },
+  "clue:D9": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.053,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1942,
+      4210,
+      2125,
+      4242
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "9 | To observe.",
+   "aligned_text": "9 To observe.",
+   "tightness": "tight"
+  },
+  "clue:D11": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.038,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1933,
+      4234,
+      2362,
+      4264
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "11 | The second planet from the sun.",
+   "aligned_text": "11 The second planet from the sun.",
+   "tightness": "loose"
+  },
+  "clue:D13": {
+   "status": "doubtful",
+   "score": 1.0,
+   "margin": 0.02,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1931,
+      4254,
+      2350,
+      4315
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "13 | A constellation noted for its | group of three bright stars.",
+   "aligned_text": "13 A constellation noted for its group of three bright stars.",
+   "tightness": "loose"
+  },
+  "clue:D15": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.071,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1930,
+      4310,
+      2183,
+      4336
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "15 | The、 atmosphere.",
+   "aligned_text": "15 The atmosphere.",
+   "tightness": "tight"
+  },
+  "clue:D17": {
+   "status": "high",
+   "score": 0.947,
+   "margin": 0.124,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1929,
+      4332,
+      2111,
+      4363
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "17 | Not iwell.",
+   "aligned_text": "17 Not well.",
+   "tightness": "tight"
+  },
+  "clue:D20": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.05,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1929,
+      4349,
+      2291,
+      4392
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "20 | Central part of a wheel.",
+   "aligned_text": "20 Central part of a wheel.",
+   "tightness": "tight"
+  },
+  "clue:D21": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.167,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1929,
+      4382,
+      2064,
+      4414
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "21 | Noisy.",
+   "aligned_text": "21 Noisy.",
+   "tightness": "tight"
+  },
+  "clue:D22": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.083,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1925,
+      4405,
+      2143,
+      4436
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "22 | A crustacean.",
+   "aligned_text": "22 A crustacean.",
+   "tightness": "tight"
+  },
+  "clue:D23": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.143,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1927,
+      4431,
+      2092,
+      4460
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "23 | A speck.",
+   "aligned_text": "23 A speck.",
+   "tightness": "tight"
+  },
+  "clue:D26": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.091,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1927,
+      4453,
+      2128,
+      4482
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "26 | Before noon.",
+   "aligned_text": "26 Before noon.",
+   "tightness": "tight"
+  },
+  "clue:D28": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.077,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1922,
+      4477,
+      2160,
+      4507
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "28 | To accomplish.",
+   "aligned_text": "28 To accomplish.",
+   "tightness": "tight"
+  },
+  "clue:D29": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.1,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1926,
+      4499,
+      2102,
+      4529
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "29 | Therefore.",
+   "aligned_text": "29 Therefore.",
+   "tightness": "tight"
+  },
+  "header:Title": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.8,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1550,
+      3271,
+      2297,
+      3350
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "Try Your Luck With This Deep One",
+   "aligned_text": "Try Your Luck With This Deep One",
+   "tightness": "tight"
+  },
+  "header:Author": {
+   "status": "none",
+   "score": 1.0,
+   "margin": 0.024,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1711,
+      3345,
+      2123,
+      3376
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "By A. Morene, Hampton Institute.",
+   "aligned_text": "A. Morene",
+   "tightness": "tight",
+   "within": "header:Byline"
+  },
+  "header:Byline": {
+   "status": "high",
+   "score": 1.0,
+   "margin": 0.923,
+   "boxes": [
+    {
+     "page": "richmond-planet-1924-12-27/0",
+     "box": [
+      1711,
+      3345,
+      2123,
+      3376
+     ],
+     "scan": "richmond-planet-1924-12-27",
+     "leaf": 0
+    }
+   ],
+   "ocr": "By A. Morene, Hampton Institute.",
+   "aligned_text": "By A. Morene, Hampton Institute.",
+   "tightness": "tight"
+  }
+ },
+ "squares": {
+  "grid": {
+   "tightness": "loose",
+   "page": {
+    "scan": "richmond-planet-1924-12-27",
+    "leaf": 0
+   },
+   "black_mismatches": null,
+   "from": "the grid's area in puzzle.json, divided evenly; no puzzle grid of 9x9 in answer-layout stage layout/10 70a7d5d0866a",
+   "cells": {
+    "r1c1": [
+     1526,
+     3489,
+     1610,
+     3553
+    ],
+    "r1c2": [
+     1610,
+     3489,
+     1695,
+     3553
+    ],
+    "r1c3": [
+     1695,
+     3489,
+     1779,
+     3553
+    ],
+    "r1c4": [
+     1779,
+     3489,
+     1864,
+     3553
+    ],
+    "r1c5": [
+     1864,
+     3489,
+     1948,
+     3553
+    ],
+    "r1c6": [
+     1948,
+     3489,
+     2033,
+     3553
+    ],
+    "r1c7": [
+     2033,
+     3489,
+     2117,
+     3553
+    ],
+    "r1c8": [
+     2117,
+     3489,
+     2202,
+     3553
+    ],
+    "r1c9": [
+     2202,
+     3489,
+     2286,
+     3553
+    ],
+    "r2c1": [
+     1526,
+     3553,
+     1610,
+     3617
+    ],
+    "r2c2": [
+     1610,
+     3553,
+     1695,
+     3617
+    ],
+    "r2c3": [
+     1695,
+     3553,
+     1779,
+     3617
+    ],
+    "r2c4": [
+     1779,
+     3553,
+     1864,
+     3617
+    ],
+    "r2c5": [
+     1864,
+     3553,
+     1948,
+     3617
+    ],
+    "r2c6": [
+     1948,
+     3553,
+     2033,
+     3617
+    ],
+    "r2c7": [
+     2033,
+     3553,
+     2117,
+     3617
+    ],
+    "r2c8": [
+     2117,
+     3553,
+     2202,
+     3617
+    ],
+    "r2c9": [
+     2202,
+     3553,
+     2286,
+     3617
+    ],
+    "r3c1": [
+     1526,
+     3617,
+     1610,
+     3681
+    ],
+    "r3c2": [
+     1610,
+     3617,
+     1695,
+     3681
+    ],
+    "r3c3": [
+     1695,
+     3617,
+     1779,
+     3681
+    ],
+    "r3c4": [
+     1779,
+     3617,
+     1864,
+     3681
+    ],
+    "r3c5": [
+     1864,
+     3617,
+     1948,
+     3681
+    ],
+    "r3c6": [
+     1948,
+     3617,
+     2033,
+     3681
+    ],
+    "r3c7": [
+     2033,
+     3617,
+     2117,
+     3681
+    ],
+    "r3c8": [
+     2117,
+     3617,
+     2202,
+     3681
+    ],
+    "r3c9": [
+     2202,
+     3617,
+     2286,
+     3681
+    ],
+    "r4c1": [
+     1526,
+     3681,
+     1610,
+     3745
+    ],
+    "r4c2": [
+     1610,
+     3681,
+     1695,
+     3745
+    ],
+    "r4c3": [
+     1695,
+     3681,
+     1779,
+     3745
+    ],
+    "r4c4": [
+     1779,
+     3681,
+     1864,
+     3745
+    ],
+    "r4c5": [
+     1864,
+     3681,
+     1948,
+     3745
+    ],
+    "r4c6": [
+     1948,
+     3681,
+     2033,
+     3745
+    ],
+    "r4c7": [
+     2033,
+     3681,
+     2117,
+     3745
+    ],
+    "r4c8": [
+     2117,
+     3681,
+     2202,
+     3745
+    ],
+    "r4c9": [
+     2202,
+     3681,
+     2286,
+     3745
+    ],
+    "r5c1": [
+     1526,
+     3745,
+     1610,
+     3810
+    ],
+    "r5c2": [
+     1610,
+     3745,
+     1695,
+     3810
+    ],
+    "r5c3": [
+     1695,
+     3745,
+     1779,
+     3810
+    ],
+    "r5c4": [
+     1779,
+     3745,
+     1864,
+     3810
+    ],
+    "r5c5": [
+     1864,
+     3745,
+     1948,
+     3810
+    ],
+    "r5c6": [
+     1948,
+     3745,
+     2033,
+     3810
+    ],
+    "r5c7": [
+     2033,
+     3745,
+     2117,
+     3810
+    ],
+    "r5c8": [
+     2117,
+     3745,
+     2202,
+     3810
+    ],
+    "r5c9": [
+     2202,
+     3745,
+     2286,
+     3810
+    ],
+    "r6c1": [
+     1526,
+     3810,
+     1610,
+     3874
+    ],
+    "r6c2": [
+     1610,
+     3810,
+     1695,
+     3874
+    ],
+    "r6c3": [
+     1695,
+     3810,
+     1779,
+     3874
+    ],
+    "r6c4": [
+     1779,
+     3810,
+     1864,
+     3874
+    ],
+    "r6c5": [
+     1864,
+     3810,
+     1948,
+     3874
+    ],
+    "r6c6": [
+     1948,
+     3810,
+     2033,
+     3874
+    ],
+    "r6c7": [
+     2033,
+     3810,
+     2117,
+     3874
+    ],
+    "r6c8": [
+     2117,
+     3810,
+     2202,
+     3874
+    ],
+    "r6c9": [
+     2202,
+     3810,
+     2286,
+     3874
+    ],
+    "r7c1": [
+     1526,
+     3874,
+     1610,
+     3938
+    ],
+    "r7c2": [
+     1610,
+     3874,
+     1695,
+     3938
+    ],
+    "r7c3": [
+     1695,
+     3874,
+     1779,
+     3938
+    ],
+    "r7c4": [
+     1779,
+     3874,
+     1864,
+     3938
+    ],
+    "r7c5": [
+     1864,
+     3874,
+     1948,
+     3938
+    ],
+    "r7c6": [
+     1948,
+     3874,
+     2033,
+     3938
+    ],
+    "r7c7": [
+     2033,
+     3874,
+     2117,
+     3938
+    ],
+    "r7c8": [
+     2117,
+     3874,
+     2202,
+     3938
+    ],
+    "r7c9": [
+     2202,
+     3874,
+     2286,
+     3938
+    ],
+    "r8c1": [
+     1526,
+     3938,
+     1610,
+     4002
+    ],
+    "r8c2": [
+     1610,
+     3938,
+     1695,
+     4002
+    ],
+    "r8c3": [
+     1695,
+     3938,
+     1779,
+     4002
+    ],
+    "r8c4": [
+     1779,
+     3938,
+     1864,
+     4002
+    ],
+    "r8c5": [
+     1864,
+     3938,
+     1948,
+     4002
+    ],
+    "r8c6": [
+     1948,
+     3938,
+     2033,
+     4002
+    ],
+    "r8c7": [
+     2033,
+     3938,
+     2117,
+     4002
+    ],
+    "r8c8": [
+     2117,
+     3938,
+     2202,
+     4002
+    ],
+    "r8c9": [
+     2202,
+     3938,
+     2286,
+     4002
+    ],
+    "r9c1": [
+     1526,
+     4002,
+     1610,
+     4066
+    ],
+    "r9c2": [
+     1610,
+     4002,
+     1695,
+     4066
+    ],
+    "r9c3": [
+     1695,
+     4002,
+     1779,
+     4066
+    ],
+    "r9c4": [
+     1779,
+     4002,
+     1864,
+     4066
+    ],
+    "r9c5": [
+     1864,
+     4002,
+     1948,
+     4066
+    ],
+    "r9c6": [
+     1948,
+     4002,
+     2033,
+     4066
+    ],
+    "r9c7": [
+     2033,
+     4002,
+     2117,
+     4066
+    ],
+    "r9c8": [
+     2117,
+     4002,
+     2202,
+     4066
+    ],
+    "r9c9": [
+     2202,
+     4002,
+     2286,
+     4066
+    ]
+   }
+  },
+  "solution": {
+   "tightness": "loose",
+   "page": {
+    "scan": "richmond-planet-1925-01-03",
+    "leaf": 0
+   },
+   "black_mismatches": 2,
+   "from": "the key finder's outline (puzzle.json pages[].area), divided evenly; the finder's 9x9 lattice has 2 square(s) black where the readings' are not, or not where they are",
+   "cells": {
+    "r1c1": [
+     2579,
+     3785,
+     2621,
+     3830
+    ],
+    "r1c2": [
+     2621,
+     3785,
+     2663,
+     3830
+    ],
+    "r1c3": [
+     2663,
+     3785,
+     2706,
+     3830
+    ],
+    "r1c4": [
+     2706,
+     3785,
+     2748,
+     3830
+    ],
+    "r1c5": [
+     2748,
+     3785,
+     2790,
+     3830
+    ],
+    "r1c6": [
+     2790,
+     3785,
+     2832,
+     3830
+    ],
+    "r1c7": [
+     2832,
+     3785,
+     2875,
+     3830
+    ],
+    "r1c8": [
+     2875,
+     3785,
+     2917,
+     3830
+    ],
+    "r1c9": [
+     2917,
+     3785,
+     2959,
+     3830
+    ],
+    "r2c1": [
+     2579,
+     3830,
+     2621,
+     3874
+    ],
+    "r2c2": [
+     2621,
+     3830,
+     2663,
+     3874
+    ],
+    "r2c3": [
+     2663,
+     3830,
+     2706,
+     3874
+    ],
+    "r2c4": [
+     2706,
+     3830,
+     2748,
+     3874
+    ],
+    "r2c5": [
+     2748,
+     3830,
+     2790,
+     3874
+    ],
+    "r2c6": [
+     2790,
+     3830,
+     2832,
+     3874
+    ],
+    "r2c7": [
+     2832,
+     3830,
+     2875,
+     3874
+    ],
+    "r2c8": [
+     2875,
+     3830,
+     2917,
+     3874
+    ],
+    "r2c9": [
+     2917,
+     3830,
+     2959,
+     3874
+    ],
+    "r3c1": [
+     2579,
+     3874,
+     2621,
+     3919
+    ],
+    "r3c2": [
+     2621,
+     3874,
+     2663,
+     3919
+    ],
+    "r3c3": [
+     2663,
+     3874,
+     2706,
+     3919
+    ],
+    "r3c4": [
+     2706,
+     3874,
+     2748,
+     3919
+    ],
+    "r3c5": [
+     2748,
+     3874,
+     2790,
+     3919
+    ],
+    "r3c6": [
+     2790,
+     3874,
+     2832,
+     3919
+    ],
+    "r3c7": [
+     2832,
+     3874,
+     2875,
+     3919
+    ],
+    "r3c8": [
+     2875,
+     3874,
+     2917,
+     3919
+    ],
+    "r3c9": [
+     2917,
+     3874,
+     2959,
+     3919
+    ],
+    "r4c1": [
+     2579,
+     3919,
+     2621,
+     3964
+    ],
+    "r4c2": [
+     2621,
+     3919,
+     2663,
+     3964
+    ],
+    "r4c3": [
+     2663,
+     3919,
+     2706,
+     3964
+    ],
+    "r4c4": [
+     2706,
+     3919,
+     2748,
+     3964
+    ],
+    "r4c5": [
+     2748,
+     3919,
+     2790,
+     3964
+    ],
+    "r4c6": [
+     2790,
+     3919,
+     2832,
+     3964
+    ],
+    "r4c7": [
+     2832,
+     3919,
+     2875,
+     3964
+    ],
+    "r4c8": [
+     2875,
+     3919,
+     2917,
+     3964
+    ],
+    "r4c9": [
+     2917,
+     3919,
+     2959,
+     3964
+    ],
+    "r5c1": [
+     2579,
+     3964,
+     2621,
+     4008
+    ],
+    "r5c2": [
+     2621,
+     3964,
+     2663,
+     4008
+    ],
+    "r5c3": [
+     2663,
+     3964,
+     2706,
+     4008
+    ],
+    "r5c4": [
+     2706,
+     3964,
+     2748,
+     4008
+    ],
+    "r5c5": [
+     2748,
+     3964,
+     2790,
+     4008
+    ],
+    "r5c6": [
+     2790,
+     3964,
+     2832,
+     4008
+    ],
+    "r5c7": [
+     2832,
+     3964,
+     2875,
+     4008
+    ],
+    "r5c8": [
+     2875,
+     3964,
+     2917,
+     4008
+    ],
+    "r5c9": [
+     2917,
+     3964,
+     2959,
+     4008
+    ],
+    "r6c1": [
+     2579,
+     4008,
+     2621,
+     4053
+    ],
+    "r6c2": [
+     2621,
+     4008,
+     2663,
+     4053
+    ],
+    "r6c3": [
+     2663,
+     4008,
+     2706,
+     4053
+    ],
+    "r6c4": [
+     2706,
+     4008,
+     2748,
+     4053
+    ],
+    "r6c5": [
+     2748,
+     4008,
+     2790,
+     4053
+    ],
+    "r6c6": [
+     2790,
+     4008,
+     2832,
+     4053
+    ],
+    "r6c7": [
+     2832,
+     4008,
+     2875,
+     4053
+    ],
+    "r6c8": [
+     2875,
+     4008,
+     2917,
+     4053
+    ],
+    "r6c9": [
+     2917,
+     4008,
+     2959,
+     4053
+    ],
+    "r7c1": [
+     2579,
+     4053,
+     2621,
+     4098
+    ],
+    "r7c2": [
+     2621,
+     4053,
+     2663,
+     4098
+    ],
+    "r7c3": [
+     2663,
+     4053,
+     2706,
+     4098
+    ],
+    "r7c4": [
+     2706,
+     4053,
+     2748,
+     4098
+    ],
+    "r7c5": [
+     2748,
+     4053,
+     2790,
+     4098
+    ],
+    "r7c6": [
+     2790,
+     4053,
+     2832,
+     4098
+    ],
+    "r7c7": [
+     2832,
+     4053,
+     2875,
+     4098
+    ],
+    "r7c8": [
+     2875,
+     4053,
+     2917,
+     4098
+    ],
+    "r7c9": [
+     2917,
+     4053,
+     2959,
+     4098
+    ],
+    "r8c1": [
+     2579,
+     4098,
+     2621,
+     4142
+    ],
+    "r8c2": [
+     2621,
+     4098,
+     2663,
+     4142
+    ],
+    "r8c3": [
+     2663,
+     4098,
+     2706,
+     4142
+    ],
+    "r8c4": [
+     2706,
+     4098,
+     2748,
+     4142
+    ],
+    "r8c5": [
+     2748,
+     4098,
+     2790,
+     4142
+    ],
+    "r8c6": [
+     2790,
+     4098,
+     2832,
+     4142
+    ],
+    "r8c7": [
+     2832,
+     4098,
+     2875,
+     4142
+    ],
+    "r8c8": [
+     2875,
+     4098,
+     2917,
+     4142
+    ],
+    "r8c9": [
+     2917,
+     4098,
+     2959,
+     4142
+    ],
+    "r9c1": [
+     2579,
+     4142,
+     2621,
+     4187
+    ],
+    "r9c2": [
+     2621,
+     4142,
+     2663,
+     4187
+    ],
+    "r9c3": [
+     2663,
+     4142,
+     2706,
+     4187
+    ],
+    "r9c4": [
+     2706,
+     4142,
+     2748,
+     4187
+    ],
+    "r9c5": [
+     2748,
+     4142,
+     2790,
+     4187
+    ],
+    "r9c6": [
+     2790,
+     4142,
+     2832,
+     4187
+    ],
+    "r9c7": [
+     2832,
+     4142,
+     2875,
+     4187
+    ],
+    "r9c8": [
+     2875,
+     4142,
+     2917,
+     4187
+    ],
+    "r9c9": [
+     2917,
+     4142,
+     2959,
+     4187
+    ]
+   }
+  }
+ }
+}

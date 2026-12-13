@@ -1,0 +1,103 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1924-11-15",
+ "made": "2026-12-13T19:32:20Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "planet1924-11-15",
+   "title": "BETTER READ QUESTION CAREFULLY",
+   "size": "10x10",
+   "rule": [
+    "later issue",
+    "same issue"
+   ],
+   "window": [
+    "1924-11-15",
+    "1924-11-22",
+    "1924-11-29"
+   ],
+   "candidates": [
+    {
+     "issue": "1924-11-22",
+     "page": "s0-L000",
+     "scan": "richmond-planet-1924-11-22",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      2570,
+      3691,
+      2958,
+      4100
+     ],
+     "by": "grid finder",
+     "key": "s0-L000-g2",
+     "copy_of": "s0-L000-g2",
+     "window_at": null,
+     "mismatches": 5,
+     "title": "ANSWER TO LAST WEEK'S PUZZLE",
+     "answers": {
+      "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 6,
+      "record": "sha256:65fff2e880f7cb773d56954d35fda82f1fc4fe78268eb364ea53e40fddb98633"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      5
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1924-11-22",
+    "source": "scan",
+    "scan": "richmond-planet-1924-11-22",
+    "leaf": 0,
+    "page": "s0-L000",
+    "box": [
+     2570,
+     3691,
+     2958,
+     4100
+    ],
+    "by": "grid finder",
+    "key": "s0-L000-g2",
+    "mismatches": 5,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1924-11-15/count.json": "sha256:29d13fc0700f53885a7869444e29ffa22b9eff470d47e779b6ca9fa730453a2e",
+  "1924-11-22/count.json": "sha256:a4ce3a8d1e33d02fe7e484ee48d23721c66ca39273c80be9b968f45ede9bfbae",
+  "1924-11-29/count.json": "sha256:6d2de2d8df0a7ed8c01b44aba0f72a8639dd105757261e73db94f480c5d85f67",
+  "1924-11-15/pages.json": "sha256:870bf91eb9c95d292b924195f1273aeac79437af349c0bf2f15221ba4e370aad",
+  "1924-11-22/pages.json": "sha256:02bb2d8a624a610f7629f3c4d8268a89a7bde0101eb2fcd9c309cd4389ab4974",
+  "1924-11-29/pages.json": "sha256:dd1a99f228d1a93898da15789648cd155d269f616427bddc085ad323dc4088fe",
+  "rules/harvest.json": "sha256:957458f235a84b683ea754b0abfdb23cfa287547f0f2f39d1e0487a40f2b70cc",
+  "rules/pins.tsv": "none"
+ }
+}

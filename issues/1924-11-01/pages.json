@@ -1,0 +1,684 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1924-11-01",
+ "publication": "planet",
+ "made": "2026-12-13T19:51:00Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1924-11-01",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:4a720c9da16ee8adc46aa3ccce2b5f639f83d7de9f4f9a55dcbfdf73f196a3d3",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1924-11-01",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3444,
+    4783
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:94ae9bc268de344d93d0f46b534f23e2b4d6ae9635a91aa22862e8ba427a249b"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:6f5237752e4a0af2589af39eeda1f8825b289204667b5c59fcc75676c3f825d6"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:150fe220d97c2881d39dbc780e93acca60605e2d9ae8bf281113884da3dfa02a"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g2",
+     "box": [
+      1704,
+      3646,
+      2339,
+      4221
+     ],
+     "quad": [
+      [
+       1703.9,
+       3648.8
+      ],
+      [
+       2339.1,
+       3645.8
+      ],
+      [
+       2339.1,
+       4215.9
+      ],
+      [
+       1706.9,
+       4220.9
+      ]
+     ],
+     "rows": 15,
+     "cols": 15,
+     "filled": false,
+     "cells": [
+      ".#....#......#.",
+      "..#....#....#..",
+      "...#..#.#..#...",
+      "....##...##....",
+      ".....#...#.....",
+      ".#....#.#....##",
+      ".......#....#..",
+      "...#..#.#..#...",
+      "....##...##....",
+      "....#.....#....",
+      "...#.......#...",
+      "....#.....#.#..",
+      ".#...#...#...#.",
+      "......#.#.....#",
+      ".......#......."
+     ],
+     "pitch": 40.2,
+     "from": "drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (14x15); a few mottled blacks at the left and bottom edges read as white)"
+    }
+   ],
+   "lines": 950,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      514,
+      504,
+      1347,
+      629
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Magazine",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      578,
+      743,
+      889,
+      819
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HILARITIES.",
+     "n": 1
+    },
+    {
+     "id": "b3",
+     "box": [
+      325,
+      752,
+      488,
+      822
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HINTS",
+     "n": 1
+    },
+    {
+     "id": "b4",
+     "box": [
+      237,
+      920,
+      1139,
+      4675
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN ",
+     "numbers": [],
+     "first": "Sallie's",
+     "n": 176
+    },
+    {
+     "id": "b5",
+     "box": [
+      941,
+      741,
+      1270,
+      816
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HAPPENINGS",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      715,
+      2411,
+      1115,
+      3369
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Poem",
+     "n": 27
+    },
+    {
+     "id": "b7",
+     "box": [
+      731,
+      3616,
+      1101,
+      3850
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "tJedge'sJosh",
+     "n": 5
+    },
+    {
+     "id": "b8",
+     "box": [
+      692,
+      4282,
+      1146,
+      4663
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "BLONDE BESS OPINES",
+     "n": 11
+    },
+    {
+     "id": "b9",
+     "box": [
+      1343,
+      735,
+      1521,
+      812
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HELPS",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      1144,
+      906,
+      1554,
+      967
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "a fence around it for a nickel?\"",
+     "n": 2
+    },
+    {
+     "id": "b11",
+     "box": [
+      1143,
+      1033,
+      1578,
+      1238
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Hurrah f'r Uncle",
+     "n": 8
+    },
+    {
+     "id": "b12",
+     "box": [
+      1140,
+      1299,
+      1578,
+      1560
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "A Winter Coat?",
+     "n": 10
+    },
+    {
+     "id": "b13",
+     "box": [
+      1131,
+      1622,
+      1579,
+      1834
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Yes, Indeed,",
+     "n": 7
+    },
+    {
+     "id": "b14",
+     "box": [
+      1139,
+      1892,
+      1523,
+      2050
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Pigskin Poetry",
+     "n": 5
+    },
+    {
+     "id": "b15",
+     "box": [
+      1026,
+      2116,
+      1590,
+      4655
+     ],
+     "clue_lines": 1,
+     "heading": null,
+     "numbers": [
+      48
+     ],
+     "first": "Pedestrian View",
+     "n": 95
+    },
+    {
+     "id": "b16",
+     "box": [
+      1584,
+      268,
+      2214,
+      324
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OND PLANET, RIOHMOND, VIRGINIA",
+     "n": 1
+    },
+    {
+     "id": "b17",
+     "box": [
+      1672,
+      391,
+      2448,
+      1527
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "TheNERVOUS",
+     "n": 40
+    },
+    {
+     "id": "b18",
+     "box": [
+      1638,
+      743,
+      2050,
+      3141
+     ],
+     "clue_lines": 0,
+     "heading": "DOWN ",
+     "numbers": [],
+     "first": "CHAPT",
+     "n": 102
+    },
+    {
+     "id": "b19",
+     "box": [
+      1598,
+      3215,
+      2413,
+      3620
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "OUR SECON",
+     "n": 13
+    },
+    {
+     "id": "b20",
+     "box": [
+      1588,
+      4248,
+      1902,
+      4650
+     ],
+     "clue_lines": 15,
+     "heading": "HORIZ",
+     "numbers": [
+      2,
+      6,
+      12,
+      14,
+      15,
+      16,
+      17,
+      19,
+      21,
+      22,
+      23,
+      25,
+      27,
+      28,
+      30
+     ],
+     "first": "HORIZONTAL",
+     "n": 16
+    },
+    {
+     "id": "b21",
+     "box": [
+      2035,
+      369,
+      2848,
+      3135
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "di",
+     "n": 165
+    },
+    {
+     "id": "b22",
+     "box": [
+      2036,
+      3559,
+      2409,
+      3592
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Work them both together, you",
+     "n": 1
+    },
+    {
+     "id": "b23",
+     "box": [
+      2026,
+      4245,
+      2464,
+      4642
+     ],
+     "clue_lines": 14,
+     "heading": "VERTI",
+     "numbers": [
+      3,
+      4,
+      5,
+      7,
+      8,
+      9,
+      10,
+      11,
+      13,
+      16,
+      18,
+      20,
+      22,
+      24
+     ],
+     "first": "VERTICAL",
+     "n": 16
+    },
+    {
+     "id": "b24",
+     "box": [
+      2468,
+      3238,
+      2907,
+      4063
+     ],
+     "clue_lines": 29,
+     "heading": null,
+     "numbers": [
+      34,
+      35,
+      38,
+      39,
+      41,
+      43,
+      45,
+      46,
+      49,
+      51,
+      52,
+      53,
+      55,
+      56,
+      57,
+      58,
+      59,
+      61,
+      63,
+      64,
+      66,
+      67,
+      69,
+      71,
+      73,
+      74,
+      75,
+      76,
+      88
+     ],
+     "first": "giver",
+     "n": 36
+    },
+    {
+     "id": "b25",
+     "box": [
+      2505,
+      4153,
+      3328,
+      4626
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "A. D. PRICE, 212 EAST LEIGH STREET",
+     "n": 11
+    },
+    {
+     "id": "b26",
+     "box": [
+      3037,
+      357,
+      3214,
+      411
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Unique",
+     "n": 1
+    },
+    {
+     "id": "b27",
+     "box": [
+      2917,
+      1394,
+      3316,
+      1577
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "This French tailleur of beige!",
+     "n": 8
+    },
+    {
+     "id": "b28",
+     "box": [
+      3014,
+      1812,
+      3239,
+      1855
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "For Governor",
+     "n": 1
+    },
+    {
+     "id": "b29",
+     "box": [
+      2953,
+      2536,
+      3020,
+      2597
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "口",
+     "n": 1
+    },
+    {
+     "id": "b30",
+     "box": [
+      2942,
+      2956,
+      3337,
+      3095
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Mrs. Nelße Tayior Ross, Demo",
+     "n": 5
+    },
+    {
+     "id": "b31",
+     "box": [
+      2908,
+      3234,
+      3351,
+      4033
+     ],
+     "clue_lines": 30,
+     "heading": null,
+     "numbers": [
+      25,
+      26,
+      27,
+      29,
+      31,
+      33,
+      34,
+      35,
+      36,
+      39,
+      40,
+      42,
+      44,
+      46,
+      48,
+      49,
+      50,
+      53,
+      54,
+      59,
+      60,
+      62,
+      64,
+      65,
+      67,
+      68,
+      69,
+      70,
+      71,
+      72
+     ],
+     "first": "25 exist",
+     "n": 32
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "answer to this puzzle",
+     "line": "print the answer to this puzzle and a new puzzle.",
+     "box": [
+      1620,
+      3434,
+      2210,
+      3473
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ],
+   "covered_by_drawn": [
+    {
+     "k": 0,
+     "box": [
+      1704,
+      3642,
+      2340,
+      4189
+     ],
+     "rows": 14,
+     "cols": 15,
+     "from": "layout",
+     "drawn": 0,
+     "share": 0.991
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 1,
+  "filled": 0,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ },
+ "drawn": [
+  "richmond-planet-1924-11-01/0/[[1703, 3648], [2340, 3645], [2340, 4212], [1706, 4217]]/15x15"
+ ]
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:ab3366b3030d56db4ebc43f283b8e282b0a372c700719049ae06ed0717056a64",
+  "s2-leaf0000": "sha256:78f0c6ab689862d66ccdc6670b1a55f765934cf8dc64833978b99edb6e8f33df"
+ },
+ "tokens": 1776981,
+ "seconds": 152.7,
+ "made": "2026-12-13T20:29:22Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:b6da41272ec01c21407bee3b144c96ed58d0956afc8c5526b2024d963dc6f4fc",
+ "doubts": "sha256:72d37dea7298a92fae4a6d0237db1c0c8acb703702bf5212fd12fa222c73d95f",
+ "notes": "GRID: 13x13 (13 across by 13 down), counted on the puzzle grid on leaf0000 and on the key.\n\nKey used: the \"ANSWER TO LAST WEEK'S PUZZLE\" grid on s2-leaf0000 (outlined). It is this puzzle's: TIMPSON across the top (the intro says the constructor's home town Timpson, Texas is in it), and its black-square pattern matches the puzzle grid square for square.\n\n- Header: \"Try Your Luck With This Deep One\"; the constructor is named only in the intro prose (\"arranged by Mrs. Bert Leaf, of Timpson, Texas\"); no separate byline.\n- The across heading is printed \"HORIONTAL.\" (sic); down heading \"VERTICAL\".\n- No printed clue for 8 Across (AL, r1c12-13): the across list goes 1, 3, 10.\n- The puzzle grid prints \"16\" in r3c7, a lone square between black squares (part of 5 Down only); the 16 Across answer ASPEN in the key starts at the unnumbered square r3c9. Standard numbering gives r3c9 the number 16, so the clue numbers still line up.\n- r3c7 (G) and r11c7 (T) sit between black squares across; each belongs only to 5 Down.\n- 5 Down \"Timid.\" is the full-height column PIGEONHEARTED.\n- The puzzle grid's bottom row is faintly printed (the \"51\"/\"52\" numbers and the r13c3 black square are not visible); the key shows TY # WEDDING # KT.\n- Misprints kept as printed: Townshiv (A17), waf (A32), Thislte (A53).\n\nSELF-CHECK: work/check.py over out.xd: 13x13 rows equal length; 33 across slots, 29 down slots; 32 across clues + 29 down clues all match their slot's numbering and length (only unclued slot is A8 AL, no printed clue); OK.\n",
+ "usage": {
+  "input": 40,
+  "output": 14913,
+  "cache_read": 1691284,
+  "cache_write": 70744
+ },
+ "dollars": 0.9904,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa8951ba8fecb4b55.jsonl): every model call's usage, at list prices"
+}

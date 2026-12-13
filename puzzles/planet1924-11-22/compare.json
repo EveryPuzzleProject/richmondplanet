@@ -1,0 +1,162 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T20:33:43Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:842b1fd9c64d32120ec8610b0f94f06de54ead599e538d6e9be3f64cd1e6604e",
+  "readings/2.xd": "sha256:887457bf44437e569f455b3a975b8cb6bc772a64637ef2e33f619d1403b58d88"
+ },
+ "counts": {
+  "values": 242,
+  "agreed": 235,
+  "differ": 7,
+  "agreement": 0.9711,
+  "by_kind": {
+   "header": {
+    "values": 2,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 169,
+    "agreed": 169
+   },
+   "clue": {
+    "values": 70,
+    "agreed": 64
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Author",
+   "kind": "header",
+   "values": {
+    "1": "Professor J. B. Ross",
+    "2": "J. B. Ross"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:A2",
+   "kind": "clue",
+   "values": {
+    "1": "Southern State (abbre)",
+    "2": null
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  },
+  {
+   "id": "clue:D38",
+   "kind": "clue",
+   "values": {
+    "1": "Frame work of the body",
+    "2": null
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Frame work of the body",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v003",
+    "crop": "sha256:be484eee28d36291faf47bd10ef7534b91d9ce40539992bd11b4f107aba5fb5e"
+   }
+  },
+  {
+   "id": "clue:D52",
+   "kind": "clue",
+   "values": {
+    "1": "Toward",
+    "2": null
+   },
+   "settled": {
+    "by": "adjudicator",
+    "value": "Toward",
+    "reading": "1"
+   },
+   "route": {
+    "to": "adjudicate",
+    "why": "tight",
+    "id": "v004",
+    "crop": "sha256:fa665cb15a75f60f075e21fe7fb329bda250a9646dd7652f936cd4675efcfdcf"
+   }
+  },
+  {
+   "id": "clue:A4",
+   "kind": "clue",
+   "values": {
+    "1": null,
+    "2": "Southern State (abbre)"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D39",
+   "kind": "clue",
+   "values": {
+    "1": null,
+    "2": "Frame work of the body"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  },
+  {
+   "id": "clue:D53",
+   "kind": "clue",
+   "values": {
+    "1": null,
+    "2": "Toward"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is page"
+   }
+  }
+ ],
+ "adjudication": {
+  "model": "claude-opus-5-5",
+  "tokens": 280218,
+  "seconds": 11.8,
+  "rules": "adjudicate/1 sha256:57ca95460ca8",
+  "settled": 2,
+  "waits": 0,
+  "unanswered": 0,
+  "usage": {
+   "input": 8,
+   "output": 769,
+   "cache_read": 242219,
+   "cache_write": 37222
+  },
+  "dollars": 0.25,
+  "models": [
+   "claude-opus-5-5"
+  ],
+  "dollars_from": "the subagent transcript (agent-ab676e302c1d0fba7.jsonl): every model call's usage, at list prices"
+ }
+}

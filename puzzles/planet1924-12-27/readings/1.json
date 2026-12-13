@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:9bdc5a8b9772071483a3238f1236445874ee7f9edea4fde6d9e41a4ab652416c",
+  "s2-leaf0000": "sha256:2a84a41f612e1bc9b7d8f7f40f7629c33089f0e919d617e816c1707dc3d3690c"
+ },
+ "tokens": 874573,
+ "seconds": 69.9,
+ "made": "2026-12-13T20:29:02Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:cac89f5864e50db8a29fc1037745b2ba1613965301d999b409c63854210f2a9a",
+ "doubts": "sha256:c6d18127f9f07e9fc791ca18491169d7779d47131450f59ad2a8bbd49d5b951c",
+ "notes": "GRID: 9x9 (across by down); no circled or shaded letter squares.\n\n- Puzzle: \"Try Your Luck With This Deep One\", By A. Morene, Hampton Institute, Richmond Planet p. 6 (leaf0000). Intro paragraph above the grid is not transcribed.\n- Solution: the \"ANSWER TO LAST WEEK'S PUZZLE\" grid on s2-leaf0000 (outlined in s2-leaf0000_where.jpg). It is the only key there; its 9x9 black-square pattern matches this grid square for square, and its words fit the clues (BAR, BAT, CERES, DUMAS...).\n- Clue lists: HORIZONTAL (18) and VERTICAL (18). Down clues 2 and 3 are at the foot of the first column, the rest (4-29) in the second column.\n- Single-letter runs (r1c2, r2c1, r2c9, r8c1, r9c2 down etc.) have no clue, as expected.\n- A16 \"Deed mud or slush.\" printed so; likely misprint for \"Deep\" (in doubts).\n- Answer key type is tiny; r4c9 E and r2c9 S slightly odd-shaped but legible. Key has a stray dot after T at r8c9.\n\nSELF-CHECK: script work/check.py: 36 slots, 36 clues (18 across, 18 down), all clue numbers match the grid numbering, all answer lengths and letters match the grid, all rows 9 wide.\n",
+ "usage": {
+  "input": 22,
+  "output": 7002,
+  "cache_read": 814815,
+  "cache_write": 52734
+ },
+ "dollars": 0.5668,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a2af81a58f46cb50b.jsonl): every model call's usage, at list prices"
+}

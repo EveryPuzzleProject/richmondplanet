@@ -1,0 +1,523 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1925-06-13",
+ "publication": "planet",
+ "issue": "1925-06-13",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1925-06-13",
+   "scan": "richmond-planet-1925-06-13",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1601,
+    3592,
+    2377,
+    4164
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:ad5d90453c75): its quad's bounding box, grid s0-L000-g1 13x13",
+   "grid": "s0-L000-g1",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1925-06-13",
+   "scan": "richmond-planet-1925-06-13",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1555,
+    3079,
+    3310,
+    4597
+   ],
+   "area_from": "OCR text blocks b21, b23, b25 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b21",
+    "b23",
+    "b25"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1925-06-20",
+   "scan": "richmond-planet-1925-06-20",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2676,
+    3797,
+    3063,
+    4207
+   ],
+   "area_from": "the grid finder (s0-L000-g1): 4 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:20954b048e2b35521150cdb90f6c213dda5043d845c0a7c0603377538c7ea152",
+  "map_json": "sha256:62c7cde22f4a5e845abedbe9b9d021f92caf1d3070f3bae22f78d93a87cb6ecf",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-06-13/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-06-20 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:29:21Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:29:22Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:34:32Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "233 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:34:35Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 50, loose 11, page only 0; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:34:35Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:34:35Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: printed grid puts number 16 in r3c7 (a lone G square, no word starts there) and gives r3c9 (ASPEN) no number; standard numbering gives 16 to r3c9, matching the clue list",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: printed grid puts number 16 in r3c7 (a lone G square, no word starts there) and gives r3c9 (ASPEN) no number; standard numbering gives 16 to r3c9, matching the clue list"
+  ],
+  "waits": [
+   "check labels-match: 61 clues for 62 slots; no clue for A8",
+   "clue:A17: reading 1 proposes 'Townshiv (abbr.)' be corrected to 'Township' (a period, a space removed, other: '(', other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A32: reading 1 proposes 'waf (abbr.)' be corrected to 'way' (a period, a space removed, other: '(', other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:A53: reading 1 proposes 'Knights of the Thislte (abbr.)' be corrected to 'Thistle' (a period, a space removed, other: '(', other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A1",
+   "clue:A16",
+   "clue:D1",
+   "clue:D4",
+   "clue:D42"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:A17",
+    "printed": "Townshiv (abbr.)",
+    "meant": "Township",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "a period, a space removed, other: '(', other: ')'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A32",
+    "printed": "waf (abbr.)",
+    "meant": "way",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "a period, a space removed, other: '(', other: ')'",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:A53",
+    "printed": "Knights of the Thislte (abbr.)",
+    "meant": "Thistle",
+    "by": "reading 1",
+    "why": "misprint?",
+    "class": "a period, a space removed, other: '(', other: ')'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "A vexatious person.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": ") vexatious person.",
+    "why": "first character printed as a broken mark like \")\"; \"vexatious\" has a broken i"
+   },
+   {
+    "value": "clue:A1",
+    "reading": 1,
+    "where": "A1",
+    "wrote": "Additional writings (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Add t'onal writings",
+    "why": "broken i's in \"Additional\""
+   },
+   {
+    "value": "clue:D4",
+    "reading": 1,
+    "where": "D4",
+    "wrote": "Mounted officers (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"Mounted\" smudged, letters broken"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 1,
+    "where": "A17",
+    "wrote": "Townshiv (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Township",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A32",
+    "reading": 1,
+    "where": "A32",
+    "wrote": "By the waf (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "By the way",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A53",
+    "reading": 1,
+    "where": "A53",
+    "wrote": "Knights of the Thislte (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Thistle",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D19",
+    "reading": 1,
+    "where": "D19",
+    "wrote": "ENDEARS",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "ENDEAR",
+    "why": "misprint? key prints ENDEARS for a singular-verb clue; key letters clear"
+   },
+   {
+    "value": "cell:r13c3",
+    "reading": 1,
+    "where": "cell r13c3",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "bottom row of the puzzle grid faintly printed; black square taken from the key, not visible in the puzzle grid"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "A16 at r3c9",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed grid puts number 16 in r3c7 (a lone G square, no word starts there) and gives r3c9 (ASPEN) no number; standard numbering gives 16 to r3c9, matching the clue list"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "Mrs. Bert Leaf",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "name from the intro text (\"arranged by Mrs. Bert Leaf, of Timpson, Texas\"), no byline printed"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "Try Your Luck With This Deep One",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(no title; heading may be a recurring feature line)",
+    "why": "headline above the intro; unclear if title or feature name"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "Mrs. Bert Leaf",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "omit",
+    "why": "name comes from intro prose (\"arranged by Mrs. Bert Leaf, of Timpson, Texas\"), not a credit line"
+   },
+   {
+    "value": "clue:A1",
+    "reading": 2,
+    "where": "A1",
+    "wrote": "Additional writings (abbr.)",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Add tional writings",
+    "why": "letters damaged in print"
+   },
+   {
+    "value": "clue:A17",
+    "reading": 2,
+    "where": "A17",
+    "wrote": "Townshiv (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Township",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A32",
+    "reading": 2,
+    "where": "A32",
+    "wrote": "By the waf (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "By the way",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A53",
+    "reading": 2,
+    "where": "A53",
+    "wrote": "Knights of the Thislte (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Thistle",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:A43",
+    "reading": 2,
+    "where": "A43",
+    "wrote": "A ridicule under cover of praise or compliment.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "ridiculé",
+    "why": "mark over the e looks like an accent; probably print speck"
+   },
+   {
+    "value": "clue:A33",
+    "reading": 2,
+    "where": "A33",
+    "wrote": "Two or more horses.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "'o' of Two faint"
+   },
+   {
+    "value": "clue:A16",
+    "reading": 2,
+    "where": "A16",
+    "wrote": "A tree of North America.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "puzzle grid prints 16 in r3c7, a one-letter square; ASPEN in key starts at unnumbered r3c9"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 2,
+    "where": "D1",
+    "wrote": "A vexatious person.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "first character prints as ')'"
+   },
+   {
+    "value": "clue:D4",
+    "reading": 2,
+    "where": "D4",
+    "wrote": "Mounted officers (abbr.)",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Mcunted",
+    "why": "smudged letters"
+   },
+   {
+    "value": "clue:D11",
+    "reading": 2,
+    "where": "D11",
+    "wrote": "Lord Lieutenant (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "'i' smudged"
+   },
+   {
+    "value": "clue:D42",
+    "reading": 2,
+    "where": "D42",
+    "wrote": "Let it stand.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "'i' of it smudged"
+   },
+   {
+    "value": "cell:r13c3",
+    "reading": 2,
+    "where": "cell r13c3",
+    "wrote": "#",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "letter square",
+    "why": "puzzle grid bottom row faintly printed, no black visible; answer key shows black"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:A17",
+    "why": "reading 1 proposes 'Townshiv (abbr.)' be corrected to 'Township' (a period, a space removed, other: '(', other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A32",
+    "why": "reading 1 proposes 'waf (abbr.)' be corrected to 'way' (a period, a space removed, other: '(', other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:A53",
+    "why": "reading 1 proposes 'Knights of the Thislte (abbr.)' be corrected to 'Thistle' (a period, a space removed, other: '(', other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c4": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c8": 6,
+   "r1c10": 7,
+   "r1c12": 8,
+   "r1c13": 9,
+   "r2c1": 10,
+   "r2c3": 11,
+   "r2c6": 12,
+   "r2c10": 13,
+   "r2c11": 14,
+   "r3c1": 15,
+   "r3c9": 16,
+   "r4c1": 17,
+   "r4c6": 18,
+   "r4c8": 19,
+   "r4c12": 20,
+   "r5c6": 21,
+   "r6c1": 22,
+   "r6c2": 23,
+   "r6c3": 24,
+   "r6c6": 25,
+   "r6c10": 26,
+   "r6c11": 27,
+   "r6c12": 28,
+   "r6c13": 29,
+   "r7c1": 30,
+   "r7c5": 31,
+   "r7c11": 32,
+   "r8c1": 33,
+   "r8c4": 34,
+   "r8c6": 35,
+   "r8c10": 36,
+   "r9c6": 37,
+   "r10c1": 38,
+   "r10c2": 39,
+   "r10c6": 40,
+   "r10c12": 41,
+   "r10c13": 42,
+   "r11c1": 43,
+   "r11c3": 44,
+   "r11c9": 45,
+   "r11c11": 46,
+   "r12c1": 47,
+   "r12c6": 48,
+   "r12c8": 49,
+   "r12c10": 50,
+   "r13c1": 51,
+   "r13c4": 52,
+   "r13c12": 53
+  },
+  "transcription": "sha256:d910fe97188ad519aff91f9c97eeeda506f2ec507542da866461ffcbc7c1671d",
+  "inputs": {
+   "readings/1.xd": "sha256:b6da41272ec01c21407bee3b144c96ed58d0956afc8c5526b2024d963dc6f4fc",
+   "readings/1.doubts.tsv": "sha256:200552fba55c94231edc2d88d994bccae49dcdbd05cb1d650a7aeaad4787e271",
+   "readings/2.xd": "sha256:b6da41272ec01c21407bee3b144c96ed58d0956afc8c5526b2024d963dc6f4fc",
+   "readings/2.doubts.tsv": "sha256:72d37dea7298a92fae4a6d0237db1c0c8acb703702bf5212fd12fa222c73d95f",
+   "compare.json": "sha256:b2709b70e13bae04e6526f1865f0bd599c18220a3b302f818d6869e270d0aafa",
+   "trace.json": "sha256:43c2f78f4a7a1c256ef2ff8d1d91581872186a4c56379f89a007b73dc10c079c",
+   "checks.json": "sha256:7f89b6caf61e0ba109db725b8ac7a7d97569106439b0ee4ea21dc0ba01758dec",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+  }
+ }
+}

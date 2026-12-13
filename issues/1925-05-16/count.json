@@ -1,0 +1,85 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-05-16",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:53Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:86c47eeed2a9a942fdd0dc7f9eb6294daa1d88dbf370db00f1f5a56530e971a3",
+  "map.json": "sha256:7ca1ffe1a576f29c1fc84ea71b72a8ee0b7d693850ef72313c006415cd972ccb"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "planet1925-05-16",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "Try Your Luck With This Deep One",
+   "grid": "s0-L000-g3",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "11x11",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "HORIZONTAL list starts under the grid (b25, b27) and goes on in the next column (b29); VERTICAL in b29/b30. Intro paragraph b23 names the maker. Solution presumably next week's issue.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g1",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1925-05-16",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2697,
+    3934,
+    3091,
+    4342
+   ],
+   "rows": 15,
+   "cols": 15,
+   "filled": true,
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

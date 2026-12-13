@@ -1,0 +1,109 @@
+{
+ "format": "issue-map/1",
+ "issue": "1924-11-15",
+ "publication": "planet",
+ "made": "2026-12-13T19:31:30Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 605509,
+ "seconds": 28.9,
+ "usage": {
+  "input": 16,
+  "output": 2102,
+  "cache_read": 559561,
+  "cache_write": 43830
+ },
+ "dollars": 0.3732,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac2ea0575a80aeaa8.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:870bf91eb9c95d292b924195f1273aeac79437af349c0bf2f15221ba4e370aad"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33501,
+   "source": "sha256:ba5b9e8d84629b18fba532e92c44cf3c02f7c3d6e5ac57fa9be73ef1aa6bcb68"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g2",
+   "kind": "crossword",
+   "title": "BETTER READ QUESTION CAREFULLY",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b21",
+      "b24"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "The answer to this puzzle and a new puzzle will be printed next week.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Intro (b20) credits Pincus Hertz. HORIZONTAL list in b21, VERTICAL in b24; Pointer's last words print faintly.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "28 of 37 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.897,
+     "share_valid": 1.0,
+     "says": "26 of the grid's 29 clue numbers start OCR lines in the areas named (90%, at least 40%); 26 of the 26 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "not found in the OCR of s0-L000 (best 0.548)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Solved grid of the 1924-11-08 puzzle; heading sits in the column above it.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Page 6 Tabloid Magazine: one new crossword (g2) and last week's answer grid (g1).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

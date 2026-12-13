@@ -1,0 +1,87 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-08-15",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:53Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:178ac183ce46156c4eb40cbe8c5f24a1f6b67d2a28b137c9856e9ec1f9b3a019",
+  "map.json": "sha256:f2a18386af423af34f70aa5c50ef06619c9801d7da25ad340049d985ece7ee2c"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "planet1925-08-15",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "Try Your Luck With This Deep One",
+   "grid": "s0-L000-g3",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "12x12",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 41 of the grid's 47 clue numbers start OCR lines in the areas named (87%, at least 40%); 41 of the 47 numbers read are start squares of the grid (87%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Introduction in b21 names the maker. HORIZONTAL list starts at the bottom of b27 and runs on in the column above (b32, top of b27); VERTICAL list in b23 and b26 below the grid. Answer presumably printed the following week.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g1",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1925-08-15",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2587,
+    3869,
+    2976,
+    4275
+   ],
+   "rows": 13,
+   "cols": 13,
+   "filled": true,
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

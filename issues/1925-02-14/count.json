@@ -1,0 +1,85 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-02-14",
+ "publication": "planet",
+ "made": "2026-12-13T19:31:51Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:18b9e3e8612ad70307e5c66cdf209b2b92607084904c2c2f9f21da71baf61471",
+  "map.json": "sha256:6b6ee62d3abd08877ae069a888a2651081251f5872516b8976aca095fa4c6c0b"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "planet1925-02-14",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "Try Your Luck With This Deep One",
+   "grid": "s0-L000-g2",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "13x13",
+   "state": "located",
+   "held": [],
+   "doubts": [],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "HORIZONTAL starts under the grid (b16, b19) and continues at the top of the next column (b23), followed by VERTICAL (end of b23, then b22's right column). b22's box overlaps b23. Answer presumably in the next week's issue.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g1",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1925-02-14",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2639,
+    4098,
+    3029,
+    4491
+   ],
+   "rows": 14,
+   "cols": 14,
+   "filled": true,
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

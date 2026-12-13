@@ -1,0 +1,414 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1924-11-15",
+ "publication": "planet",
+ "issue": "1924-11-15",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 10,
+  "rows": 10
+ },
+ "title_printed": "BETTER READ QUESTION CAREFULLY",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1924-11-15",
+   "scan": "richmond-planet-1924-11-15",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1828,
+    3538,
+    2236,
+    3960
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:7b8d64faec40): its quad's bounding box, grid s0-L000-g2 10x10",
+   "grid": "s0-L000-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1924-11-15",
+   "scan": "richmond-planet-1924-11-15",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1581,
+    4035,
+    2466,
+    4621
+   ],
+   "area_from": "OCR text blocks b21, b24 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b21",
+    "b24"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1924-11-22",
+   "scan": "richmond-planet-1924-11-22",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2570,
+    3691,
+    2958,
+    4100
+   ],
+   "area_from": "the grid finder (s0-L000-g2): 5 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:870bf91eb9c95d292b924195f1273aeac79437af349c0bf2f15221ba4e370aad",
+  "map_json": "sha256:480eecf209ee58f51af45cc7090744822ada965a8d4b9792d5bdacbe7df70eca",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "The answer to this puzzle and a new puzzle will be printed next week.",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s0-L000 (best 0.548)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1924-11-15/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s0-L000 (best 0.548)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1924-11-22 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:58:10Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:28:55Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:33:41Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "131 values agreed, 3 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:33:43Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 26, loose 5, page only 0; squares grid tight, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:33:43Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:33:43Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:34:39Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 2 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:36:40Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:36:40Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:36:40Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "header:Title: the readings differ (a header one reader did not write: which line is which header is a person's call)",
+   "clue:D3: the readings differ (the text's box is loose)",
+   "clue:A19: reading 1 guessed “A receptical for drain water” (letters after \"receptic\" smudged; a and l uncertain)",
+   "check labels-match: 31 clues for 32 slots; no clue for A15"
+  ],
+  "solved_not_read": [
+   "clue:D3"
+  ],
+  "settled_by_model": [
+   "clue:A14"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:A14",
+    "printed": "Nofe",
+    "meant": "Note",
+    "by": "reading 1",
+    "why": "misprint? or broken t; reads as f",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   },
+   {
+    "value": "clue:A19",
+    "printed": "receptical",
+    "meant": "recepticle",
+    "by": "reading 2",
+    "why": "last letters broken/blotted; misprint?",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "clue:D3"
+  ],
+  "doubts": [
+   {
+    "value": "clue:A19",
+    "reading": 1,
+    "where": "A19",
+    "wrote": "A receptical for drain water",
+    "confidence": "guess",
+    "how": "sight",
+    "alternative": "A recepticle for drain water / A receptacle for drain water",
+    "why": "letters after \"receptic\" smudged; a and l uncertain"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 1,
+    "where": "A14",
+    "wrote": "Nofe of hand",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Note of hand",
+    "why": "misprint? or broken t; reads as f"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 1,
+    "where": "D1",
+    "wrote": "A chemical element (abbre)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A chemical e'ement (abbre)",
+    "why": "l broken, shows as apostrophe"
+   },
+   {
+    "value": "clue:D3",
+    "reading": 1,
+    "where": "D3",
+    "wrote": "To subtract without permission",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "s and t of subtract broken/missing ink"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 1,
+    "where": "A19",
+    "wrote": "SESSPOOL",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? key prints SESSPOOL (cesspool)"
+   },
+   {
+    "value": "clue:A22",
+    "reading": 1,
+    "where": "A22",
+    "wrote": "RVO",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? key clearly RVO; odd for honor society"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "BETTER READ QUESTION CAREFULLY",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "headline over the puzzle story; may be a news headline rather than a puzzle title"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "Pincus Hertz",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "name taken from intro text (\"composed by Pincus Hertz\"), no separate byline"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 2,
+    "where": "A14",
+    "wrote": "Note of hand",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Nofe of hand",
+    "why": "broken t looks like f"
+   },
+   {
+    "value": "clue:A19",
+    "reading": 2,
+    "where": "A19",
+    "wrote": "A receptical for drain water",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A recepticle for drain water",
+    "why": "last letters broken/blotted; misprint?"
+   },
+   {
+    "value": "clue:D3",
+    "reading": 2,
+    "where": "D3",
+    "wrote": "To substract without permission",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "To subtract without permission",
+    "why": "faint broken letter after subs; misprint?"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 2,
+    "where": "D1",
+    "wrote": "A chemical element (abbre)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A chemical e'ement (abbre)",
+    "why": "l nearly missing (broken type)"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 2,
+    "where": "D13",
+    "wrote": "A delightful region",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "t faint (broken type)"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "Pincus Hertz",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "name is in the intro paragraph (\"It was composed by Pincus Hertz\"), not a byline; headline BETTER READ QUESTION CAREFULLY not used as Title"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+   },
+   {
+    "value": "clue:D3",
+    "why": "the readings differ (the text's box is loose)"
+   },
+   {
+    "value": "clue:A19",
+    "why": "reading 1 guessed “A receptical for drain water” (letters after \"receptic\" smudged; a and l uncertain)"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c4": 2,
+   "r1c7": 3,
+   "r1c9": 4,
+   "r1c10": 5,
+   "r2c3": 6,
+   "r2c5": 7,
+   "r2c6": 8,
+   "r3c2": 9,
+   "r3c4": 10,
+   "r3c9": 11,
+   "r4c1": 12,
+   "r4c3": 13,
+   "r4c5": 14,
+   "r4c8": 15,
+   "r5c2": 16,
+   "r5c4": 17,
+   "r5c7": 18,
+   "r6c2": 19,
+   "r7c1": 20,
+   "r7c5": 21,
+   "r7c8": 22,
+   "r8c4": 23,
+   "r8c7": 24,
+   "r9c1": 25,
+   "r9c3": 26,
+   "r9c10": 27,
+   "r10c1": 28,
+   "r10c9": 29
+  },
+  "transcription": "sha256:0e84a7dc4a9525ca42cf634cf1d5b85eb2fcde4f625cc29ac891554c89f902c3",
+  "inputs": {
+   "readings/1.xd": "sha256:204f04c426db0c15a5be7f657bc34633a4c45d821783427b3575125cd9167ed4",
+   "readings/1.doubts.tsv": "sha256:3000092034d3897e9524114112a9920bf867e5265a5508b4d260b75a25ba03d6",
+   "readings/2.xd": "sha256:350014d6921b0fde59391ce7d177072526e907078ccc4cbba474af1250a55c70",
+   "readings/2.doubts.tsv": "sha256:ed5e0852e67c231065d756ea498052835c530b027749ffd76eeb8f48bb3e415c",
+   "compare.json": "sha256:02e0ebc0dea97523e183f1f537ef2d5b189bfeb30b2732a2db60ad3d0f50d26c",
+   "trace.json": "sha256:99eb6ff7650fd84b21150ae7c1803a7d09b5734971d6c378e96e9aa1b8db59a5",
+   "checks.json": "sha256:aa4d4b294fb9a3b522ca04c343eaadf808a420237b40855004c714a502e83220",
+   "calls.jsonl": "sha256:710a76c680d585eeef39ac4b0056804d337f82680cf3a6dea84f44fae33cc340",
+   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+  }
+ }
+}

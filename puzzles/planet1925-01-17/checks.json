@@ -1,0 +1,86 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:34:03Z",
+ "inputs": {
+  "readings/1.xd": "sha256:2cef69d96b755416f996eab958bde9b8ec6ad319082ddfe3cb5f6da92a80a596",
+  "readings/2.xd": "sha256:dce6c3d4d099936914655a5a2e51ea1754d5653d11b5c57843b733aba2a9ce0a",
+  "compare.json": "sha256:447b60c2b8837261712cc471cf29c0c87f169178a069db30c62a9ec2b3655e39",
+  "calls.jsonl": null,
+  "puzzle.json#pages": "sha256:ac9b37f469f7196c8a9adaa1f3aa89f0d52f551a6b43da741a080a051024091a",
+  "trace.json": "sha256:cee8119ecda4f1666ae99a2d504fdb7b95f634910d3440fb999dfa339a0e2b02"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
+ "passed": 8,
+ "failed": 0,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "11x11"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": true,
+   "says": "50 clues for 50 slots"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "text twice in every reading, in the same slots, each on its own line of the page (printed so): “Continent (abbr.).” at A36, D38"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Continent (abbr.).”"
+   }
+  ],
+  "2": [
+   {
+    "code": "no-text-twice",
+    "ok": false,
+    "says": "text twice: “Continent (abbr.).”"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ]
+ }
+}

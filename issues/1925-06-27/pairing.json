@@ -1,0 +1,135 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1925-06-27",
+ "made": "2026-12-13T19:57:16Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "planet1925-06-27",
+   "title": "Try Your Luck With This Deep One",
+   "size": "9x9",
+   "rule": [
+    "later issue",
+    "same issue"
+   ],
+   "window": [
+    "1925-06-27",
+    "1925-07-04",
+    "1925-07-11"
+   ],
+   "candidates": [
+    {
+     "issue": "1925-07-04",
+     "page": "s0-L000",
+     "scan": "richmond-planet-1925-07-04",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      2660,
+      3864,
+      3041,
+      4244
+     ],
+     "by": "grid finder",
+     "key": "s0-L000-g1",
+     "copy_of": "s0-L000-g1",
+     "window_at": null,
+     "mismatches": 2,
+     "title": "ANSWER TO LAST WEEK'S PUZZLE",
+     "answers": {
+      "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+      "title": "",
+      "folio": null
+     },
+     "fit": {
+      "mismatches": 1,
+      "record": "sha256:cd55ba254582bdb5f5a84d07345d1feccbd99f39bcfda755a887205f21e7f1c4"
+     },
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      2
+     ]
+    },
+    {
+     "issue": "1925-07-11",
+     "page": "s0-L000",
+     "scan": "richmond-planet-1925-07-11",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      1578,
+      3618,
+      2262,
+      4302
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:bd3e80966265",
+     "mismatches": 5,
+     "lettered": 0.686,
+     "title": "",
+     "answers": {},
+     "relation": "later issue",
+     "era": 0,
+     "distance": 2,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      2,
+      1,
+      1,
+      5
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1925-07-04",
+    "source": "scan",
+    "scan": "richmond-planet-1925-07-04",
+    "leaf": 0,
+    "page": "s0-L000",
+    "box": [
+     2660,
+     3864,
+     3041,
+     4244
+    ],
+    "by": "grid finder",
+    "key": "s0-L000-g1",
+    "mismatches": 2,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1925-06-27/count.json": "sha256:321116cb6c1ef1400d23c4614687fc0f9f210b43111778cdbfd95e5c55438ad4",
+  "1925-07-04/count.json": "sha256:3945478138d2b7153584ae2724ee479fc1f1169d1ff0536e1cdd7d4411810ea4",
+  "1925-07-11/count.json": "sha256:b632b102c6cc98e8fafcbda2b07e1c4c7aa076d09557ccd99b86b4d3f68866c6",
+  "1925-06-27/pages.json": "sha256:0c52c0181b051d4524279d4d68055802c704512c649e2f38967adf59a8d8492e",
+  "1925-07-04/pages.json": "sha256:6b580e64b17394e20e72df2aa8d29633b4f832bde011718fa86b24ba7cba50c1",
+  "1925-07-11/pages.json": "sha256:d98589cb7fd0d0c70ed3c7fc721f94e4a1992e2bd2a5cfd95a226c3cb5bcebe7",
+  "rules/harvest.json": "sha256:957458f235a84b683ea754b0abfdb23cfa287547f0f2f39d1e0487a40f2b70cc",
+  "rules/pins.tsv": "none"
+ }
+}

@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:b769501b4d3c7f3e87581e79acb44ae9f9502b1526c749f728aec093a0f8995b",
+  "s2-leaf0000": "sha256:8936561d74dfeff864935e614e979b4ea60a24d2f95b6869a5f7271af035af2c"
+ },
+ "tokens": 1931222,
+ "seconds": 182.0,
+ "made": "2026-12-13T20:29:00Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:87e629f2b0dddc6dd171e88e621bebf94e963416a505cc302787108ddfc399fb",
+ "doubts": "sha256:ea62c70e453b4eecf99cb0c7b4ef9ad9ea3cc67a7df16e323e97d6be28200218",
+ "notes": "GRID: 15x13 (15 across by 13 down), counted on the puzzle grid on leaf0000; 180-degree symmetric.\n\nSolution: the small key outlined on s2-leaf0000 under \"ANSWER TO LAST WEEK'S PUZZLE\" (lower right). Its black squares match this grid square for square and its words fit the clues (ALABAMA, INDIANA, DELUGE, ...), so it is this puzzle's key.\n\nHeader: \"Try Your Luck With This Deep One\" is the headline; the same headline is over the other puzzle on the solution page, so it is written as Feature (no own title). Byline \"By Mrs. John H. Robinson\". An intro paragraph follows (not transcribed).\n\nNumbering: the down list prints \"32 The first woman.\" but the down slot (EVE, r6c3-r8c3) starts at the square numbered 31 in the grid; 32 (r6c5) starts only an across word. Written as D32 as printed; shape doubt added. No clue 31 is printed.\n\nUnclued words: none of two or more letters. Single-letter down runs at r1c7 and r7c12 (square 37) have no down clue, as expected.\n\nSpecial squares: none. Key letter r9c6 looked like G at low size, reads C enlarged.\n\nHard to read: D28 second word smudged (\"out.\"); D61 and D44 smudged; A20 has no visible period.\n\nSELF-CHECK: work/check.py over out.xd: grid 15x13 rectangular; 32 across clues for 32 across slots, all lengths and letters match; 41 down clues for 41 down slots, all match except the printed D32 (EVE), whose slot is numbered 31 by the grid (the known printed-number mismatch).\n",
+ "usage": {
+  "input": 42,
+  "output": 19136,
+  "cache_read": 1834658,
+  "cache_write": 77386
+ },
+ "dollars": 1.1367,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a63471d786eef1997.jsonl): every model call's usage, at list prices"
+}

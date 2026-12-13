@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:273f95397f0e7bc7eabf0285f007d2c7ec6cc8dc9e7aa155cd24aee2161e81a4",
+  "s2-leaf0000": "sha256:6fe0cf0bf304aa08298e3adb5b28155bc3977bcac6e5ec3fe7875ccf3f5d1bae"
+ },
+ "tokens": 1128309,
+ "seconds": 79.9,
+ "made": "2026-12-13T20:29:12Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:1c3d56468eca1ddd5da749d63379d42b34ae0890b9bb20a196d7be7fea34d8fd",
+ "doubts": "sha256:794e5bb732f0f57380a08aadae1238047e7ffbd3b8824505db76513fab2b7ccb",
+ "notes": "GRID: 13x13 (13 across by 13 down), counted on the puzzle grid on leaf0000 (\"Try Your Luck With This Deep One\", by Denzel Baker).\n\nSolution: the grid under \"ANSWER TO LAST WEEK'S PUZZLE\" on s2-leaf0000 (the one outlined). Its black-square pattern matches the puzzle grid square for square, and its words fit the clues (DOT, SIR, PAL, ORTHODOXY, EVERGREEN), so it is this puzzle's key. The key has a few round white holes punched over black squares (r3c2, r3c12, r11c2, r11c12); they sit on black squares and do not affect letters.\n\nHeaders: \"Try Your Luck With This Deep One\" heads both this puzzle and the next week's puzzle on s2-leaf0000, so it is written as Feature, not Title. Byline printed \"By Denzel Baker.\" in the instructions box (trailing period dropped).\n\nNo circled or shaded squares. Every grid word has a clue. Clues: HORIZONTAL under the grid and continuing in the next column; VERTICAL continues into the far-right column. Several letters (i in diary, dice, Period, Minister) are broken type; listed in doubts. D36 \"electrolosys\" written as printed.\n\nSELF-CHECK: script over out.xd: 38 across and 32 down slots; clue numbers equal the grid's numbering for both directions; every answer is taken from its slot, so lengths match; across/down clue counts equal slot counts. All pass.\n",
+ "usage": {
+  "input": 28,
+  "output": 8329,
+  "cache_read": 1064785,
+  "cache_write": 55167
+ },
+ "dollars": 0.6555,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a36332011176b68dd.jsonl): every model call's usage, at list prices"
+}

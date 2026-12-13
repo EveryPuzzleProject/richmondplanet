@@ -1,0 +1,87 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-06-20",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:53Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:af3b45d2029e543b9f759084d40113ea5483b0211af90fe5df036bdddd29b9b4",
+  "map.json": "sha256:b07a3764912a20489b24b657840a989dd1f49f9249593519aa64c64c0039c2cf"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "planet1925-06-20",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "Try Your Luck With This Deep One",
+   "grid": "s0-L000-g2",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "11x11",
+   "state": "counted",
+   "held": [],
+   "doubts": [
+    "numbers-fit: 20 of the grid's 24 clue numbers start OCR lines in the areas named (83%, at least 40%); 20 of the 37 numbers read are start squares of the grid (54%, at least 90%)"
+   ],
+   "solution_pointer": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "HORIONTAL list in b25+b27, VERTICAL in b29 continued in b33 (next column). Answer presumably next week's issue under 'ANSWER TO LAST WEEK'S PUZZLE'. Finder size 11x11 may be off; grid prints faint.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g1",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1925-06-20",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2676,
+    3797,
+    3063,
+    4207
+   ],
+   "rows": 13,
+   "cols": 13,
+   "filled": true,
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 0,
+   "counted": 1,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

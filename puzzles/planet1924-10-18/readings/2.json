@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:58e3377a7d5fcf2fc3afbf304a3d3eceb8f29050a5c57c7545dac76d4a6c494a",
+  "s2-leaf0000": "sha256:7d524bb041d6a0807c21db43fa1dd30239a5c1bf64bb28d8195a28e7e0d00ac8"
+ },
+ "tokens": 1826479,
+ "seconds": 216.3,
+ "made": "2026-12-13T19:58:09Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:70236def26ec4a93ebd63b3aa839c3d70201c2ca9c555f8fa3a07f2c575e7316",
+ "doubts": "sha256:cd21e99d2c1a409983bc41cfafccc34dbbbed641a66657450441c30b50419e8e",
+ "notes": "GRID: 16x11 (16 across, 11 down), counted on the leaf0000 puzzle grid (numbers 1-60).\n\n- Solution used: the filled grid headed \"Correct Answer to Cross Word Puzzle\" on s2-leaf0000 (Planet 1924-10-25), in the middle column above the next empty grid. The s2_where outline marks the EMPTY grid below it (the following week's puzzle), not the key; the filled grid is this puzzle's: its black-square pattern matches leaf0000's grid exactly and its words fit every clue.\n- The key's middle and lower area is heavily smudged/halftoned; r4c2 is blacked out (T taken from ET/ANT, listed as context). Other faint squares listed in doubts.\n- Headline \"CAN YOU SOLVE THIS CROSS-WORD Puzzle?\" (last word in blackletter); intro says the puzzle \"was arranged by Mr. Cedric C. French for this newspaper\" -- no separate byline line, so only Author given.\n- Clue oddities kept as printed: \"Take illegallp\" (D9), \"French capitol\" (A31), \"cisors.\" (A54, \"in-\" apparently dropped at the line break), leader dots after A58 and D56. Clue labels HORIZONTAL / VERTICAL.\n- No circled or shaded squares. Every slot has a clue.\n\nSELF-CHECK: script work/check.py: grid 11 rows x 16 cols, all rows equal; 69 slots (33 across, 36 down) = 69 clues; every clue number matches the grid's numbering and every answer matches its slot.\n",
+ "usage": {
+  "input": 42,
+  "output": 17559,
+  "cache_read": 1738038,
+  "cache_write": 70840
+ },
+ "dollars": 1.0532,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a3438f96c0aef440b.jsonl): every model call's usage, at list prices"
+}

@@ -1,0 +1,737 @@
+{
+ "format": "issue-pages/1",
+ "version": "issue-pages/5",
+ "issue": "1925-07-11",
+ "publication": "planet",
+ "made": "2026-12-13T19:51:01Z",
+ "tool": "blitz 0.1.0",
+ "clue_number_column": true,
+ "clue_headings": [
+  "horizontal",
+  "vertical",
+  "horiontal"
+ ],
+ "scans": [
+  {
+   "n": 0,
+   "scan": "richmond-planet-1925-07-11",
+   "role": "main",
+   "source": "scan",
+   "pages_total": 1,
+   "pages_read": 1,
+   "failed": [],
+   "folios_from": "none found",
+   "page_scan": "sha256:0604c202c8f9527fd08f0b95c5305033b02f183f0c5cd93e49a773f4e76169af",
+   "versions": {
+    "image": "image/1",
+    "ocr": "ocr/4",
+    "layout": "layout/10"
+   }
+  }
+ ],
+ "pages": [
+  {
+   "id": "s0-L000",
+   "scan": "richmond-planet-1925-07-11",
+   "s": 0,
+   "leaf": 0,
+   "folio": null,
+   "size": [
+    3360,
+    4783
+   ],
+   "records": {
+    "image": {
+     "version": "image/1",
+     "output": "sha256:eb4c2f4c17e89ba1e86fa8278da8c92c7df7d876a4aa1379e9437c9c004dc9c6"
+    },
+    "ocr": {
+     "version": "ocr/4",
+     "output": "sha256:9f7102d43023ddeb15fbd5d4dea19430b5ee02f5655252ab9aab7d0d37647bc3"
+    },
+    "layout": {
+     "version": "layout/10",
+     "output": "sha256:d7ae9af605bcf3e57d45bec1452ac27354199e1b56bff9c378d5858900e9c25d"
+    },
+    "answer-layout": {
+     "version": "layout/10",
+     "output": "sha256:d7ae9af605bcf3e57d45bec1452ac27354199e1b56bff9c378d5858900e9c25d"
+    }
+   },
+   "grids": [
+    {
+     "id": "s0-L000-g1",
+     "box": [
+      2603,
+      3878,
+      2992,
+      4279
+     ],
+     "quad": [
+      [
+       2608.5,
+       3878.8
+      ],
+      [
+       2991.7,
+       3878.4
+      ],
+      [
+       2985.9,
+       4276.2
+      ],
+      [
+       2602.5,
+       4279.4
+      ]
+     ],
+     "rows": 13,
+     "cols": 13,
+     "filled": true,
+     "cells": [
+      "......#......",
+      "....#...#....",
+      "...#.....#...",
+      ".............",
+      ".#...#.#...#.",
+      "....#...#....",
+      "#.....#.....#",
+      "....#...#....",
+      ".#...#.#...#.",
+      "..#.......#..",
+      ".............",
+      "....#...#....",
+      "......#......"
+     ],
+     "pitch": 30.0,
+     "from": "answer-layout"
+    },
+    {
+     "id": "s0-L000-g3",
+     "box": [
+      1513,
+      3683,
+      2290,
+      4242
+     ],
+     "quad": [
+      [
+       1513.2,
+       3683.3
+      ],
+      [
+       2290.2,
+       3683.3
+      ],
+      [
+       2286.2,
+       4241.7
+      ],
+      [
+       1513.2,
+       4241.7
+      ]
+     ],
+     "rows": 9,
+     "cols": 9,
+     "filled": false,
+     "cells": [
+      "....#...#",
+      ".#.....#.",
+      "..#...#..",
+      "....#....",
+      "...###..#",
+      "....#....",
+      "..#...#..",
+      ".#.....#.",
+      "....#...#"
+     ],
+     "pitch": 74.3,
+     "from": "drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (7x9); three grey blacks in the left column read as white)"
+    }
+   ],
+   "lines": 632,
+   "blocks": [
+    {
+     "id": "b1",
+     "box": [
+      175,
+      912,
+      575,
+      1036
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "This Week",
+     "n": 1
+    },
+    {
+     "id": "b2",
+     "box": [
+      160,
+      1253,
+      594,
+      2706
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "By Arthur Brisbane",
+     "n": 53
+    },
+    {
+     "id": "b3",
+     "box": [
+      171,
+      3697,
+      1380,
+      3879
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Here are two remarkable pictures, sent. by telegraph, of the",
+     "n": 7
+    },
+    {
+     "id": "b4",
+     "box": [
+      174,
+      4455,
+      578,
+      4636
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "C. B. Davis, of Concordia, Xan-",
+     "n": 7
+    },
+    {
+     "id": "b5",
+     "box": [
+      383,
+      466,
+      1229,
+      599
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Tabloid Magazine",
+     "n": 1
+    },
+    {
+     "id": "b6",
+     "box": [
+      454,
+      713,
+      747,
+      787
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HILARITIES",
+     "n": 1
+    },
+    {
+     "id": "b7",
+     "box": [
+      201,
+      716,
+      363,
+      790
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HINTS",
+     "n": 1
+    },
+    {
+     "id": "b8",
+     "box": [
+      582,
+      889,
+      1002,
+      2700
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "compared to the vast multitude",
+     "n": 74
+    },
+    {
+     "id": "b9",
+     "box": [
+      267,
+      2841,
+      1268,
+      2913
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "First and Exclusive Pictures of California Earthquake",
+     "n": 1
+    },
+    {
+     "id": "b10",
+     "box": [
+      821,
+      709,
+      1147,
+      787
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HAPPENINGS",
+     "n": 1
+    },
+    {
+     "id": "b11",
+     "box": [
+      609,
+      3836,
+      988,
+      3877
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Wants 70,000,000 Dimes",
+     "n": 1
+    },
+    {
+     "id": "b12",
+     "box": [
+      597,
+      4471,
+      998,
+      4628
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Doris Mercer Kresge, second",
+     "n": 6
+    },
+    {
+     "id": "b13",
+     "box": [
+      1232,
+      294,
+      1314,
+      331
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "FHE",
+     "n": 1
+    },
+    {
+     "id": "b14",
+     "box": [
+      1224,
+      709,
+      1397,
+      785
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "HELPS",
+     "n": 1
+    },
+    {
+     "id": "b15",
+     "box": [
+      1004,
+      876,
+      1402,
+      1804
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Poem",
+     "n": 31
+    },
+    {
+     "id": "b16",
+     "box": [
+      1031,
+      2061,
+      1394,
+      2453
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "hJedge's Josh",
+     "n": 11
+    },
+    {
+     "id": "b17",
+     "box": [
+      1044,
+      2656,
+      1148,
+      2683
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "NOSNGO",
+     "n": 1
+    },
+    {
+     "id": "b18",
+     "box": [
+      1345,
+      2667,
+      1394,
+      2686
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "CASTE",
+     "n": 1
+    },
+    {
+     "id": "b19",
+     "box": [
+      1111,
+      3825,
+      1322,
+      3872
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Your Friend?",
+     "n": 1
+    },
+    {
+     "id": "b20",
+     "box": [
+      1020,
+      4429,
+      1426,
+      4627
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "AUTOCASTE",
+     "n": 7
+    },
+    {
+     "id": "b21",
+     "box": [
+      1680,
+      294,
+      2068,
+      333
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "RICHMOND, VIRGINLA",
+     "n": 1
+    },
+    {
+     "id": "b22",
+     "box": [
+      1545,
+      396,
+      2320,
+      632
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "JheSKELETON FINGER",
+     "n": 3
+    },
+    {
+     "id": "b23",
+     "box": [
+      1780,
+      670,
+      2333,
+      1422
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "1925 by NEA Service Inc",
+     "n": 31
+    },
+    {
+     "id": "b24",
+     "box": [
+      1515,
+      726,
+      1931,
+      3122
+     ],
+     "clue_lines": 0,
+     "heading": "ACROS",
+     "numbers": [],
+     "first": "BY HEADON HALL",
+     "n": 101
+    },
+    {
+     "id": "b25",
+     "box": [
+      1523,
+      3255,
+      2279,
+      3334
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Try Your Luck With This Deep One",
+     "n": 1
+    },
+    {
+     "id": "b26",
+     "box": [
+      1465,
+      3456,
+      2338,
+      3643
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "cross. word puzz'e was arrang ed hy Mrs. Katherine E. Schobe",
+     "n": 9
+    },
+    {
+     "id": "b27",
+     "box": [
+      1578,
+      4326,
+      1752,
+      4357
+     ],
+     "clue_lines": 0,
+     "heading": "HORIO",
+     "numbers": [],
+     "first": "HORIONTAL.",
+     "n": 1
+    },
+    {
+     "id": "b28",
+     "box": [
+      1453,
+      4425,
+      1898,
+      4632
+     ],
+     "clue_lines": 6,
+     "heading": null,
+     "numbers": [
+      7,
+      10,
+      12,
+      13,
+      14,
+      116
+     ],
+     "first": "ssessive pronoun.",
+     "n": 8
+    },
+    {
+     "id": "b29",
+     "box": [
+      1921,
+      2507,
+      2730,
+      3124
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "PLOP INTO THE CENTER OF THE LUNCHEON TABLE FELL THE",
+     "n": 50
+    },
+    {
+     "id": "b30",
+     "box": [
+      1903,
+      4351,
+      2218,
+      4605
+     ],
+     "clue_lines": 10,
+     "heading": null,
+     "numbers": [
+      18,
+      19,
+      20,
+      22,
+      24,
+      25,
+      27,
+      28,
+      30,
+      31
+     ],
+     "first": "18 Co'lege Degree.",
+     "n": 10
+    },
+    {
+     "id": "b31",
+     "box": [
+      2329,
+      400,
+      2735,
+      1416
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "house party was Frank Glenister,",
+     "n": 46
+    },
+    {
+     "id": "b32",
+     "box": [
+      2336,
+      3243,
+      3219,
+      3836
+     ],
+     "clue_lines": 11,
+     "heading": "VERTI",
+     "numbers": [
+      6,
+      8,
+      13,
+      15,
+      21,
+      22,
+      23,
+      26,
+      29,
+      90
+     ],
+     "first": "VERTICAL",
+     "n": 25
+    },
+    {
+     "id": "b33",
+     "box": [
+      2388,
+      4415,
+      3173,
+      4619
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Patronize Our",
+     "n": 2
+    },
+    {
+     "id": "b34",
+     "box": [
+      2806,
+      765,
+      3221,
+      2406
+     ],
+     "clue_lines": 2,
+     "heading": null,
+     "numbers": [
+      20,
+      60
+     ],
+     "first": "STRAIT-TEX",
+     "n": 75
+    },
+    {
+     "id": "b35",
+     "box": [
+      2821,
+      2480,
+      3191,
+      2539
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "Back to Normal",
+     "n": 1
+    },
+    {
+     "id": "b36",
+     "box": [
+      2799,
+      3188,
+      3191,
+      3417
+     ],
+     "clue_lines": 0,
+     "heading": null,
+     "numbers": [],
+     "first": "hough 80 year   John",
+     "n": 11
+    }
+   ],
+   "pointers": [
+    {
+     "kind": "answer-heading",
+     "quote": "ANSWER TO LAST WEEK'S",
+     "line": "ANSWER TO LAST WEEK'S PUZZLE",
+     "box": [
+      2343,
+      3754,
+      3219,
+      3836
+     ],
+     "folios": [],
+     "leaves": []
+    }
+   ],
+   "covered_by_drawn": [
+    {
+     "k": 1,
+     "box": [
+      1513,
+      3799,
+      2289,
+      4241
+     ],
+     "rows": 7,
+     "cols": 9,
+     "from": "answer-layout",
+     "drawn": 0,
+     "share": 1.0
+    }
+   ]
+  }
+ ],
+ "duplicates": [],
+ "counts": {
+  "pages": 1,
+  "grids": 2,
+  "filled": 1,
+  "joined": 0,
+  "pointers": 1,
+  "duplicates": 0
+ },
+ "drawn": [
+  "richmond-planet-1925-07-11/0/[[1515, 3682], [2292, 3682], [2288, 4243], [1515, 4243]]/9x9"
+ ]
+}

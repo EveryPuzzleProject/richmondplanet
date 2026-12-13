@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:3bfbfab9fe1c8501bf96c3f11ab8ef9ae2ec932623a45085702ee060cc488c98",
+  "s2-leaf0000": "sha256:6b97014b0b15d3c0df9bea90d8a0f81457c0c19240d3c7b74be1b4bbb0f0b725"
+ },
+ "tokens": 892779,
+ "seconds": 79.9,
+ "made": "2026-12-13T20:29:09Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:8ba08e11b2b207c41f27c526667c109078a2416b209816f189890369d129d366",
+ "doubts": "sha256:00224199115a004ca8262fcce4010203d24706e36c73e7516abced3915ac85ce",
+ "notes": "GRID: 9x9 (across by down), counted from the puzzle grid on leaf0000; it matches the key cell for cell.\nKey: the \"Answer to Last Week's Puzzle\" 9x9 on s2-leaf0000 (outlined); its black squares match this grid exactly and its words fit the clues (BOY, LIE, BRIAR, Spark Plug = BG), so it is this puzzle's key.\nNumbering: the square r5c1 carries no printed number in the puzzle grid, but the clue list has \"14 Genius.\" and standard numbering gives 14 to that square (ART), so all printed numbers match standard numbering.\nWords with no printed clue: 18 Down (r6c6-r9c6, WADE); no 18 is printed in either list.\nGrid print: the rule between r4c1 and r5c1 is partly missing (print defect); squares are not circled or shaded.\nAuthor/byline come from the intro paragraph (\"The cross-word puzzle this week by Magdalee Tuck ...\").\nD1 \"Bleet.\" printed as is (misprint?). D13 \"Small stone (ab).\" answer PEB as the key prints.\nSELF-CHECK: script over out.xd: 18 across and 13 down clues; 18 across slots and 14 down slots (extra slot = 18D WADE, unclued); all answer lengths match slots; all clue numbers match standard grid numbering.\n",
+ "usage": {
+  "input": 22,
+  "output": 8200,
+  "cache_read": 826225,
+  "cache_write": 58332
+ },
+ "dollars": 0.621,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ac1e13d596d13b18d.jsonl): every model call's usage, at list prices"
+}

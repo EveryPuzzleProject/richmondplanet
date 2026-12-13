@@ -1,0 +1,124 @@
+{
+ "scan:richmond-planet-1925-01-17/0000": {
+  "answer-layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa"
+   },
+   "made": "2026-12-13T19:19:24+00:00",
+   "output": "sha256:d995e5a76f0852de8a30af57fb0e70d17ff2b43147e3a940a4aca64f7eb98f0c",
+   "settings": {
+    "max_grids": 200
+   },
+   "stage": "answer-layout",
+   "version": "layout/10"
+  },
+  "image": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {},
+   "made": "2026-12-13T19:19:23+00:00",
+   "output": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa",
+   "settings": {
+    "source": "scan"
+   },
+   "stage": "image",
+   "version": "image/1"
+  },
+  "layout": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa"
+   },
+   "made": "2026-12-13T19:19:24+00:00",
+   "output": "sha256:d995e5a76f0852de8a30af57fb0e70d17ff2b43147e3a940a4aca64f7eb98f0c",
+   "settings": {
+    "max_grids": 12
+   },
+   "stage": "layout",
+   "version": "layout/10"
+  },
+  "ocr": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "image": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa"
+   },
+   "made": "2026-12-13T19:19:41+00:00",
+   "output": "sha256:6f58ca3eb30f990435a20e0ca4ee07ac2c5394623b84e358c46617c2e734d62d",
+   "settings": {
+    "engine": "rapidocr",
+    "tiles": 2,
+    "upscale_below": 2400
+   },
+   "stage": "ocr",
+   "version": "ocr/4"
+  }
+ },
+ "scan:richmond-planet-1925-01-17/0000#fit-5ff8dc2f5d32a5b9": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:f44f0bb77d321c19a985980a41c438302ada3f9b5257a12c741312cfeb4d58ec",
+    "image": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa"
+   },
+   "made": "2026-12-13T19:57:04+00:00",
+   "output": "sha256:7984c8c72787a3678188c59681e07ba84bd81453bbaf3bec8f30606ccc06d1fb",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:richmond-planet-1925-01-17/0000#fit-604adf7b60aa7f26": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:be2bdb38c87a0bbdc19ecc590440242fa0c91b7ecdc53ecf3c811c402b723bc4",
+    "image": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa"
+   },
+   "made": "2026-12-13T19:32:05+00:00",
+   "output": "sha256:1efd47ed739c454aadf8493ecf0bdfc42fefa950f4c9ade7d6a62f508458baf0",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:richmond-planet-1925-01-17/0000#fit-8a1f3564c5c5ffbf": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:346652f70b3c589da4766596e1cbc37d412652ba65541a0f7ba4e05b3a3b425f",
+    "image": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa"
+   },
+   "made": "2026-12-13T19:32:05+00:00",
+   "output": "sha256:8162c7d08c4014fd5675296c7a7c22decde553c3f244afe1b1606e67365adfa6",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ },
+ "scan:richmond-planet-1925-01-17/0000#fit-e25237f4c55edbb8": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:d67e76e9863a0b0ac7b7daab91eb74f01807bb333ad659d99e7487425460bc8b",
+    "image": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa"
+   },
+   "made": "2026-12-13T19:57:04+00:00",
+   "output": "sha256:e515adedc5c6e1fbfef7e3bf0fda94a7075650f83273a8183c9f3d93e2475444",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
+ }
+}

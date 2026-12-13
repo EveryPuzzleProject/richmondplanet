@@ -1,0 +1,104 @@
+{
+ "format": "issue-map/1",
+ "issue": "1924-12-13",
+ "publication": "planet",
+ "made": "2026-12-13T19:31:32Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 292123,
+ "seconds": 13.1,
+ "usage": {
+  "input": 8,
+  "output": 1039,
+  "cache_read": 249213,
+  "cache_write": 41863
+ },
+ "dollars": 0.28,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ad2b6359d2b1a0575.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:0793d121dabf514c1abb01a5f0e92e89e98b3670889ccf127093dd66235c6e8f"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33628,
+   "source": "sha256:b769501b4d3c7f3e87581e79acb44ae9f9502b1526c749f728aec093a0f8995b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g2",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b30",
+      "b25",
+      "b27"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "HORIZONTAL list in b30 (two columns, right of the grid); VERTICAL list below the grid in b25 and b27. Introduction names the maker (Mrs. John H. Robinson). Answer presumably next week's 'Answer to last week's puzzle'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "72 of 80 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.952,
+     "share_valid": 0.983,
+     "says": "59 of the grid's 62 clue numbers start OCR lines in the areas named (95%, at least 40%); 59 of the 60 numbers read are start squares of the grid (98%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Key of the previous week's (1924-12-06) puzzle.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Page 6 Tabloid Magazine: one new crossword and last week's answer grid.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

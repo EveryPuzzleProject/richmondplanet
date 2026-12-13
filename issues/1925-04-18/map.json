@@ -1,0 +1,106 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-04-18",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:47Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 297497,
+ "seconds": 12.5,
+ "usage": {
+  "input": 8,
+  "output": 1071,
+  "cache_read": 252049,
+  "cache_write": 44369
+ },
+ "dollars": 0.2937,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ae6fb9212e5b2f3ad.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:cd12d6343a3aec771c33fcf6aed0ff657a44405e501096f93d6d84ffabe3ba8f"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33663,
+   "source": "sha256:eba84733bac211624acbd9c73cc1220282d0124ad30ce779c57e1cd09e934730"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEFK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Solved grid of the puzzle printed the week before (1925-04-11).",
+   "checks": [],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g5",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b27",
+      "b29",
+      "b32",
+      "b33",
+      "b42"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "HORIZONTAL is b27, b29 and b32 (33 on); VERTICAL starts at b33 (clue 1) and goes on in b42. Introduction (b25) names the maker. Solution presumably next week, not stated.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "63 of 76 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.949,
+     "share_valid": 1.0,
+     "says": "56 of the grid's 59 clue numbers start OCR lines in the areas named (95%, at least 40%); 56 of the 56 numbers read are start squares of the grid (100%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword (g5) and last week's answer grid (g1).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

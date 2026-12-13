@@ -1,0 +1,642 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1924-10-18",
+ "publication": "planet",
+ "issue": "1924-10-18",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 16,
+  "rows": 11
+ },
+ "title_printed": "CAN YOU SOLVE THIS CROSS-WORD Puzzle?",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1924-10-18",
+   "scan": "richmond-planet-1924-10-18",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1542,
+    3040,
+    2317,
+    3598
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:184283f1718f): its quad's bounding box, grid s0-L000-g2 11x16",
+   "grid": "s0-L000-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1924-10-18",
+   "scan": "richmond-planet-1924-10-18",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1477,
+    3655,
+    2324,
+    4557
+   ],
+   "area_from": "OCR text blocks b14, b16 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b14",
+    "b16"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1924-10-25",
+   "scan": "richmond-planet-1924-10-25",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    1468,
+    3091,
+    2240,
+    3622
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:dae043741e4e): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:b8923418d36b2a7cf60b0bce8af607ee3b250a8b12e938bcd27ed36f1b294996",
+  "map_json": "sha256:43de53ad8949afcb526a400d2e0f265ec823764457052a42640296dbaf94956c",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "watch for next week's issue when we will publish this puzzle complete",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s0-L000 (best 0.554)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1924-10-18/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s0-L000 (best 0.554)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1924-10-25 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:58:08Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T19:58:09Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:33:36Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "246 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:33:40Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 60, loose 9, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:33:40Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:33:41Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:34:39Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:36:38Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:36:39Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:36:39Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "header:Title: the readings differ (the text's box is loose)",
+   "cell:r4c2: reading 1 guessed “?” (key square blotted solid, no trace of a letter; ET (A23 Latin conjunction) and ANT (D12 Insect) would give T)",
+   "check squares-known: 1 square(s) not read ('?')",
+   "clue:A54: reading 1 proposes 'cisors.' be corrected to 'cisors' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r4c2",
+   "clue:A23",
+   "clue:A35",
+   "clue:A50",
+   "clue:D45",
+   "clue:D55",
+   "clue:D57",
+   "header:Author"
+  ],
+  "settled_by_model": [
+   "cell:r4c2"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D9",
+    "printed": "illegallp",
+    "meant": "illegally",
+    "by": "reading 2",
+    "why": "misprint?",
+    "class": "letters",
+    "applies": true,
+    "unconfirmed": true
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:A54",
+    "printed": "cisors.",
+    "meant": "cisors",
+    "by": "reading 1",
+    "why": "misprint? (incisors, \"in\" missing at line break); period after cisors is a small dot",
+    "class": "a period",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title"
+  ],
+  "doubts": [
+   {
+    "value": "cell:r4c2",
+    "reading": 1,
+    "where": "cell r4c2",
+    "wrote": "?",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "T",
+    "why": "key square blotted solid, no trace of a letter; ET (A23 Latin conjunction) and ANT (D12 Insect) would give T"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "CAN YOU SOLVE THIS CROSS-WORD Puzzle?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(no title)",
+    "why": "a feature headline rather than a puzzle title; mixed caps and black-letter as printed"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "Cedric C. French",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Cedric C. Fench",
+    "why": "name only in the intro text (\"arranged by Mr. Cedric C. French\"); the r of French is broken"
+   },
+   {
+    "value": "clue:A31",
+    "reading": 1,
+    "where": "A31",
+    "wrote": "French capitol",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? (capital)"
+   },
+   {
+    "value": "clue:D9",
+    "reading": 1,
+    "where": "D9",
+    "wrote": "Take illegallp",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? (illegally); last letter reads p"
+   },
+   {
+    "value": "clue:A54",
+    "reading": 1,
+    "where": "A54",
+    "wrote": "Mammal with 2, rarely 4 cisors.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Mammal with 2, rarely 4 cisors",
+    "why": "misprint? (incisors, \"in\" missing at line break); period after cisors is a small dot"
+   },
+   {
+    "value": "clue:A50",
+    "reading": 1,
+    "where": "A50",
+    "wrote": "Negation",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Negadion",
+    "why": "t is broken and looks like d"
+   },
+   {
+    "value": "clue:A23",
+    "reading": 1,
+    "where": "A23",
+    "wrote": "Latin conjunction",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "t of conjunction broken"
+   },
+   {
+    "value": "clue:A35",
+    "reading": 1,
+    "where": "A35",
+    "wrote": "Pretender to gentility",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "t of \"to\" broken"
+   },
+   {
+    "value": "clue:D45",
+    "reading": 1,
+    "where": "D45",
+    "wrote": "American author",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "t of author broken"
+   },
+   {
+    "value": "clue:D55",
+    "reading": 1,
+    "where": "D55",
+    "wrote": "Hindu Religion ejaculation",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "ti of ejaculation broken"
+   },
+   {
+    "value": "clue:D57",
+    "reading": 1,
+    "where": "D57",
+    "wrote": "Disease (slang)",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "final e of Disease broken"
+   },
+   {
+    "value": "clue:D56",
+    "reading": 1,
+    "where": "D56",
+    "wrote": "Continent (abbre.) ......",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Continent (abbre.) ...",
+    "why": "printed row of six dots after the clue, a leader rather than an ellipsis"
+   },
+   {
+    "value": "clue:A58",
+    "reading": 1,
+    "where": "A58",
+    "wrote": "Thought ..",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Thought ...",
+    "why": "two dots printed after the word"
+   },
+   {
+    "value": "header:Title",
+    "reading": 2,
+    "where": "Title",
+    "wrote": "CAN YOU SOLVE THIS CROSS-WORD PUZZLE?",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "(no title; headline only)",
+    "why": "headline over the puzzle, last word in blackletter \"Puzzle?\" with broken letters; may be a banner rather than a title"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "Cedric C. French",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Cedric C. Fench",
+    "why": "from intro text \"arranged by Mr. Cedric C. French\"; ink blot over the r"
+   },
+   {
+    "value": "cell:r4c2",
+    "reading": 2,
+    "where": "cell r4c2",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "?",
+    "why": "key square blacked out by smudge; T from 23A Latin conjunction ET and 12D Insect ANT"
+   },
+   {
+    "value": "cell:r4c10",
+    "reading": 2,
+    "where": "cell r4c10",
+    "wrote": "Y",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint letter in smudged key area"
+   },
+   {
+    "value": "cell:r5c10",
+    "reading": 2,
+    "where": "cell r5c10",
+    "wrote": "P",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint letter in smudged key area"
+   },
+   {
+    "value": "cell:r9c5",
+    "reading": 2,
+    "where": "cell r9c5",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint letter in smudged key area"
+   },
+   {
+    "value": "cell:r10c11",
+    "reading": 2,
+    "where": "cell r10c11",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint, smudged"
+   },
+   {
+    "value": "cell:r11c13",
+    "reading": 2,
+    "where": "cell r11c13",
+    "wrote": "T",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "faint, smudged"
+   },
+   {
+    "value": "cell:r11c11",
+    "reading": 2,
+    "where": "cell r11c11",
+    "wrote": "B",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged"
+   },
+   {
+    "value": "clue:A50",
+    "reading": 2,
+    "where": "A50",
+    "wrote": "Negation",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Negadion",
+    "why": "broken/blotted t looks like d"
+   },
+   {
+    "value": "clue:A54",
+    "reading": 2,
+    "where": "A54",
+    "wrote": "Mammal with 2, rarely 4 cisors.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Mammal with 2, rarely 4 incisors.",
+    "why": "misprint? \"in-\" missing at the line break"
+   },
+   {
+    "value": "clue:A58",
+    "reading": 2,
+    "where": "A58",
+    "wrote": "Thought ..",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Thought",
+    "why": "two dots after the word, probably leaders"
+   },
+   {
+    "value": "clue:D9",
+    "reading": 2,
+    "where": "D9",
+    "wrote": "Take illegallp",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Take illegally",
+    "why": "misprint?"
+   },
+   {
+    "value": "clue:D45",
+    "reading": 2,
+    "where": "D45",
+    "wrote": "American author",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "t of author broken"
+   },
+   {
+    "value": "clue:D55",
+    "reading": 2,
+    "where": "D55",
+    "wrote": "Hindu Religion ejaculation",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "broken letters in ejaculation"
+   },
+   {
+    "value": "clue:D56",
+    "reading": 2,
+    "where": "D56",
+    "wrote": "Continent (abbre.) ......",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Continent (abbre.)",
+    "why": "row of leader dots after the clue"
+   },
+   {
+    "value": "clue:D57",
+    "reading": 2,
+    "where": "D57",
+    "wrote": "Disease (slang)",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Diseas (slang)",
+    "why": "final e broken, only a trace"
+   },
+   {
+    "value": "clue:A23",
+    "reading": 2,
+    "where": "A23",
+    "wrote": "Latin conjunction",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "t broken"
+   },
+   {
+    "value": "clue:A31",
+    "reading": 2,
+    "where": "A31",
+    "wrote": "French capitol",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? (capital) as printed"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (the text's box is loose)"
+   },
+   {
+    "value": "cell:r4c2",
+    "why": "reading 1 guessed “?” (key square blotted solid, no trace of a letter; ET (A23 Latin conjunction) and ANT (D12 Insect) would give T)"
+   },
+   {
+    "value": "clue:A54",
+    "why": "reading 1 proposes 'cisors.' be corrected to 'cisors' (a period): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c6": 4,
+   "r1c7": 5,
+   "r1c10": 6,
+   "r1c11": 7,
+   "r1c13": 8,
+   "r1c14": 9,
+   "r1c16": 10,
+   "r2c1": 11,
+   "r2c2": 12,
+   "r2c6": 13,
+   "r2c8": 14,
+   "r2c9": 15,
+   "r2c13": 16,
+   "r2c15": 17,
+   "r3c1": 18,
+   "r3c5": 19,
+   "r3c8": 20,
+   "r3c12": 21,
+   "r3c14": 22,
+   "r4c1": 23,
+   "r4c4": 24,
+   "r4c7": 25,
+   "r4c10": 26,
+   "r4c12": 27,
+   "r4c13": 28,
+   "r4c15": 29,
+   "r5c3": 30,
+   "r5c10": 31,
+   "r5c14": 32,
+   "r6c2": 33,
+   "r6c7": 34,
+   "r6c12": 35,
+   "r7c1": 36,
+   "r7c3": 37,
+   "r7c10": 38,
+   "r7c16": 39,
+   "r8c1": 40,
+   "r8c2": 41,
+   "r8c4": 42,
+   "r8c7": 43,
+   "r8c8": 44,
+   "r8c9": 45,
+   "r8c12": 46,
+   "r8c15": 47,
+   "r9c1": 48,
+   "r9c3": 49,
+   "r9c8": 50,
+   "r9c14": 51,
+   "r10c1": 52,
+   "r10c4": 53,
+   "r10c6": 54,
+   "r10c7": 55,
+   "r10c10": 56,
+   "r10c11": 57,
+   "r10c13": 58,
+   "r11c3": 59,
+   "r11c10": 60
+  },
+  "transcription": "sha256:111cc1091383d0dc963060c24ad2cbd982701181aa74ff8254513cd72928249e",
+  "inputs": {
+   "readings/1.xd": "sha256:fd3d19b436c3c21cfa1a31ce715048df7ea49c55a13c80f18cf21e1614fad5db",
+   "readings/1.doubts.tsv": "sha256:a287a5580ed739d6b52f8560e87f3a4860145d05297d301120685132b7402b46",
+   "readings/2.xd": "sha256:70236def26ec4a93ebd63b3aa839c3d70201c2ca9c555f8fa3a07f2c575e7316",
+   "readings/2.doubts.tsv": "sha256:cd21e99d2c1a409983bc41cfafccc34dbbbed641a66657450441c30b50419e8e",
+   "compare.json": "sha256:ec57e9bccc342cdbddc124d7bb7e130319c79fa22a7fc53a4a1cb63227fd94fd",
+   "trace.json": "sha256:94c263e915ab1ff394008900c4b0cede611de413709522841f7b33be2e30319c",
+   "checks.json": "sha256:61932dece3a4c442d8f9a187e13d2451d70acbb9ce9aa12ceb1c14fa20a2ecef",
+   "calls.jsonl": "sha256:d6ad071675ebc4213d240e876987cd3b558a3a4337fce69655d1e0baeb5d3940",
+   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+  }
+ }
+}

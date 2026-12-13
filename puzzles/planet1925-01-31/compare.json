@@ -1,0 +1,78 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T20:34:06Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:921eab2f84f4423779209939a073f81730fc957931666ed534ba450e023bdf0a",
+  "readings/2.xd": "sha256:a44cde4933af08dd127237504cc322d600b606891931c82665c26b8d9c7c10f7"
+ },
+ "counts": {
+  "values": 296,
+  "agreed": 293,
+  "differ": 3,
+  "agreement": 0.9899,
+  "by_kind": {
+   "header": {
+    "values": 3,
+    "agreed": 1
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 210,
+    "agreed": 210
+   },
+   "clue": {
+    "values": 82,
+    "agreed": 81
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": null,
+    "2": "Try Your Luck With This Deep One"
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "a header one reader did not write: which line is which header is a person's call"
+   }
+  },
+  {
+   "id": "header:Feature",
+   "kind": "header",
+   "values": {
+    "1": "Try Your Luck With This Deep One",
+    "2": null
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "a header one reader did not write: which line is which header is a person's call"
+   }
+  },
+  {
+   "id": "clue:D4",
+   "kind": "clue",
+   "values": {
+    "1": "What the sun is sometimes called",
+    "2": "What the sun is sometimes called."
+   },
+   "settled": null,
+   "route": {
+    "to": "person",
+    "why": "the text's box is loose"
+   }
+  }
+ ]
+}

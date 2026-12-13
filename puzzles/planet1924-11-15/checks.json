@@ -1,0 +1,86 @@
+{
+ "format": "checks/1",
+ "tool": "blitz 0.1.0",
+ "version": "checks/5",
+ "made": "2026-12-13T20:36:40Z",
+ "inputs": {
+  "readings/1.xd": "sha256:204f04c426db0c15a5be7f657bc34633a4c45d821783427b3575125cd9167ed4",
+  "readings/2.xd": "sha256:350014d6921b0fde59391ce7d177072526e907078ccc4cbba474af1250a55c70",
+  "compare.json": "sha256:02e0ebc0dea97523e183f1f537ef2d5b189bfeb30b2732a2db60ad3d0f50d26c",
+  "calls.jsonl": "sha256:710a76c680d585eeef39ac4b0056804d337f82680cf3a6dea84f44fae33cc340",
+  "puzzle.json#pages": "sha256:27b05fc2d358b3e2e76672df45d76780937fc74201194729dcf7e1a9dbb85747",
+  "trace.json": "sha256:99eb6ff7650fd84b21150ae7c1803a7d09b5734971d6c378e96e9aa1b8db59a5"
+ },
+ "of": "the merge of readings 1 and 2 with the calls (2 differences unsettled: reading 1's value stands in)",
+ "passed": 7,
+ "failed": 1,
+ "skipped": 1,
+ "checks": [
+  {
+   "code": "grid-rectangular",
+   "ok": true,
+   "says": "10x10"
+  },
+  {
+   "code": "squares-letters",
+   "ok": true,
+   "says": "every square a letter, black or outside"
+  },
+  {
+   "code": "squares-known",
+   "ok": true,
+   "says": "every letter square read"
+  },
+  {
+   "code": "labels-match",
+   "ok": false,
+   "says": "31 clues for 32 slots; no clue for A15"
+  },
+  {
+   "code": "no-text-twice",
+   "ok": true,
+   "says": "no clue text twice in a set"
+  },
+  {
+   "code": "no-clue-inside-clue",
+   "ok": true,
+   "says": "no clue runs into the next one"
+  },
+  {
+   "code": "headers-present",
+   "ok": true,
+   "says": "Title and Author present"
+  },
+  {
+   "code": "answers-fit",
+   "ok": true,
+   "says": "each reading's answers are its own grid's letters"
+  },
+  {
+   "code": "sets-named",
+   "ok": null,
+   "says": "skipped: the located pages name fewer than two clue sets"
+  }
+ ],
+ "readings_fail": {
+  "1": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "31 clues for 32 slots; no clue for A15"
+   }
+  ],
+  "2": [
+   {
+    "code": "labels-match",
+    "ok": false,
+    "says": "31 clues for 32 slots; no clue for A15"
+   },
+   {
+    "code": "headers-present",
+    "ok": false,
+    "says": "no Title"
+   }
+  ]
+ }
+}

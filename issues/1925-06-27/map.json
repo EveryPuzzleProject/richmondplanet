@@ -1,0 +1,105 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-06-27",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:50Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 529132,
+ "seconds": 26.1,
+ "usage": {
+  "input": 14,
+  "output": 2105,
+  "cache_read": 482206,
+  "cache_write": 44807
+ },
+ "dollars": 0.3626,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a90ccdd31bbdd04e7.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:0c52c0181b051d4524279d4d68055802c704512c649e2f38967adf59a8d8492e"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33564,
+   "source": "sha256:4a4de6e127a3bbc568ef55a1d4506aecb8dc37c688a5f9c334a11c66b97bb423"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g3",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b18",
+      "b20",
+      "b22",
+      "b24"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Introduction in b16 names the makers. HORIZONTAL (heading misprinted 'HORIONTAL') in b18+b20; VERTICAL starts in b22 and continues at the top of the next column in b24.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "19 of 29 OCR lines start with a clue number"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.75,
+     "share_valid": 1.0,
+     "says": "18 of the grid's 24 clue numbers start OCR lines in the areas named (75%, at least 40%); 18 of the 18 numbers read are start squares of the grid (100%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Key of the previous week's puzzle (1925-06-20). Finder's box may clip the top-left corner of the grid (the label covers it).",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Page 6 Tabloid Magazine: one new crossword and last week's answer grid.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 0,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

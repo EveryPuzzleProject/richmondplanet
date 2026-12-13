@@ -1,0 +1,492 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1925-08-01",
+ "publication": "planet",
+ "issue": "1925-08-01",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1925-08-01",
+   "scan": "richmond-planet-1925-08-01",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1518,
+    3565,
+    2286,
+    4132
+   ],
+   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (5x13 top rows plus a 4x8 fragment); a full black row and column split it, which is why it was found in pieces; two grey blacks read as white) stage, record ?): its quad's bounding box, grid s0-L000-g4 13x13",
+   "grid": "s0-L000-g4",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1925-08-01",
+   "scan": "richmond-planet-1925-08-01",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1476,
+    3155,
+    3232,
+    4597
+   ],
+   "area_from": "OCR text blocks b25, b29, b34, b39 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b25",
+    "b29",
+    "b34",
+    "b39"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1925-08-08",
+   "scan": "richmond-planet-1925-08-08",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2628,
+    3861,
+    3022,
+    4255
+   ],
+   "area_from": "the key finder pattern fit (fit:sha256:28153e1b8564): 10 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:a2aa891b7e4be6e071c6f2e35524e6b51dc4f8761a4bab4bbc0c077659c0a549",
+  "map_json": "sha256:71c3d9ba4bc2174792ba76c83d9d180bbfaa63f27c0ac676ef3211f630604d27",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-08-01/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 20 of the grid's 23 clue numbers start OCR lines in the areas named (87%, at least 40%); 20 of the 50 numbers read are start squares of the grid (40%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-08-08 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:56:53Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:57:17Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-08-08 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:33:35Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:33:36Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:34:37Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "230 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:34:39Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 43, loose 16, page only 0; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:34:39Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:34:39Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 6 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:34:40Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 values to the adjudicator, 1 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:36:43Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "1 settled from sight, 0 wait for a person"
+  },
+  {
+   "at": "2026-12-13T20:36:44Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:36:44Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "header:Byline: the readings differ (a header one reader did not write: which line is which header is a person's call)",
+   "cell:r13c13: reading 2 guessed “D” (key letter prints round, like O; clues Walked (TROD) and Closely watched (EYED) point to D)",
+   "check labels-match: 59 clues for 59 slots; no clue for D7; no slot for D6",
+   "clue:D13: reading 1 proposes 'A place of abode ro shelter.' be corrected to 'or' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call",
+   "clue:D6: reading 1 proposes 'A protuberance of the ear.' be corrected to 'D7' (a period, a space removed, other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "cell:r6c13",
+   "header:Feature"
+  ],
+  "settled_by_model": [
+   "clue:D31"
+  ],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D13",
+    "printed": "A place of abode ro shelter.",
+    "meant": "or",
+    "by": "reading 1",
+    "why": "misprint? \"ro\" for \"or\"",
+    "class": "a period, a space removed",
+    "applies": false,
+    "unconfirmed": false
+   },
+   {
+    "value": "clue:D6",
+    "printed": "A protuberance of the ear.",
+    "meant": "D7",
+    "by": "reading 1",
+    "why": "misprint? clue printed as 6 but its slot (LOBE, col 11) is numbered 7 in the grid; no 7 clue printed, 6 down slot does not exist",
+    "class": "a period, a space removed, other: '7'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [
+   {
+    "value": "cell:r6c13",
+    "printed": "F",
+    "meant": "R",
+    "by": "reading 2",
+    "why": "key letter damaged at the right edge; RAG/NECTAR"
+   }
+  ],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Byline"
+  ],
+  "doubts": [
+   {
+    "value": "clue:D6",
+    "reading": 1,
+    "where": "D6",
+    "wrote": "A protuberance of the ear.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D7",
+    "why": "misprint? clue printed as 6 but its slot (LOBE, col 11) is numbered 7 in the grid; no 7 clue printed, 6 down slot does not exist"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 1,
+    "where": "Feature",
+    "wrote": "Try Your Luck With This Deep One",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Title",
+    "why": "headline also used over another puzzle on the solution page, so taken as a recurring feature, not a title"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "W. J. Davis",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "name from intro text (\"The honor this week goes to W. J. Davis\"), no byline printed"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 1,
+    "where": "A10",
+    "wrote": "A girl's name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A girl's name. ..... .. .. ..",
+    "why": "printed followed by a row of leader dots, dropped as filler"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 1,
+    "where": "D13",
+    "wrote": "A place of abode ro shelter.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "or",
+    "why": "misprint? \"ro\" for \"or\""
+   },
+   {
+    "value": "clue:D31",
+    "reading": 1,
+    "where": "D31",
+    "wrote": "Incloses.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Encloses.",
+    "why": "first letter faint at column edge"
+   },
+   {
+    "value": "clue:D33",
+    "reading": 1,
+    "where": "D33",
+    "wrote": "An old time bell, still in use in some localities.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "An old-time bell",
+    "why": "broken type in \"time\" and \"in\""
+   },
+   {
+    "value": "clue:D25",
+    "reading": 1,
+    "where": "D25",
+    "wrote": "Little Devil.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "broken type in \"Little\" and \"Devil\""
+   },
+   {
+    "value": "cell:r13c13",
+    "reading": 2,
+    "where": "cell r13c13",
+    "wrote": "D",
+    "confidence": "guess",
+    "how": "context",
+    "alternative": "O",
+    "why": "key letter prints round, like O; clues Walked (TROD) and Closely watched (EYED) point to D"
+   },
+   {
+    "value": "cell:r6c13",
+    "reading": 2,
+    "where": "cell r6c13",
+    "wrote": "R",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "F",
+    "why": "key letter damaged at the right edge; RAG/NECTAR"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 2,
+    "where": "D6",
+    "wrote": "A protuberance of the ear.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D7",
+    "why": "misprint? printed as 6 but the slot (LOBE) is numbered 7 in the grid; 6 down is a single square"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 2,
+    "where": "D13",
+    "wrote": "A place of abode ro shelter.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A place of abode or shelter.",
+    "why": "misprint? \"ro\" for \"or\", kept as printed"
+   },
+   {
+    "value": "clue:A10",
+    "reading": 2,
+    "where": "A10",
+    "wrote": "A girl's name.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A girl's name. ..... .. .. ..",
+    "why": "clue followed by a row of dot leaders, left out"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "Try Your Luck With This Deep One",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Title",
+    "why": "heading repeats on the solution page over another week's puzzle, so taken as the series heading, not a title"
+   },
+   {
+    "value": "header:Byline",
+    "reading": 2,
+    "where": "Byline",
+    "wrote": "The honor this week goes to W. J. Davis.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "credit is a sentence in the intro paragraph, not a separate byline"
+   },
+   {
+    "value": "clue:D33",
+    "reading": 2,
+    "where": "D33",
+    "wrote": "An old time bell, still in use in some localities.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"time\" and \"in\" partly broken type"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Byline",
+    "why": "the readings differ (a header one reader did not write: which line is which header is a person's call)"
+   },
+   {
+    "value": "cell:r13c13",
+    "why": "reading 2 guessed “D” (key letter prints round, like O; clues Walked (TROD) and Closely watched (EYED) point to D)"
+   },
+   {
+    "value": "clue:D13",
+    "why": "reading 1 proposes 'A place of abode ro shelter.' be corrected to 'or' (a period, a space removed): a person confirms it with a misprint call, or keeps the print with a reading call"
+   },
+   {
+    "value": "clue:D6",
+    "why": "reading 1 proposes 'A protuberance of the ear.' be corrected to 'D7' (a period, a space removed, other: '7'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c6": 4,
+   "r1c8": 5,
+   "r1c10": 6,
+   "r1c11": 7,
+   "r1c12": 8,
+   "r1c13": 9,
+   "r2c1": 10,
+   "r2c5": 11,
+   "r2c8": 12,
+   "r2c9": 13,
+   "r2c11": 14,
+   "r3c1": 15,
+   "r3c4": 16,
+   "r3c8": 17,
+   "r3c10": 18,
+   "r4c3": 19,
+   "r4c8": 20,
+   "r5c2": 21,
+   "r5c4": 22,
+   "r5c8": 23,
+   "r5c12": 24,
+   "r6c1": 25,
+   "r6c8": 26,
+   "r6c13": 27,
+   "r8c1": 28,
+   "r8c2": 29,
+   "r8c4": 30,
+   "r8c5": 31,
+   "r8c6": 32,
+   "r8c8": 33,
+   "r8c9": 34,
+   "r8c10": 35,
+   "r8c12": 36,
+   "r9c4": 37,
+   "r9c8": 38,
+   "r10c1": 39,
+   "r10c3": 40,
+   "r10c8": 41,
+   "r10c11": 42,
+   "r10c13": 43,
+   "r11c1": 44,
+   "r11c2": 45,
+   "r11c8": 46,
+   "r11c12": 47,
+   "r12c1": 48,
+   "r12c5": 49,
+   "r12c8": 50,
+   "r12c11": 51,
+   "r13c1": 52,
+   "r13c10": 53
+  },
+  "rule_applied": [
+   {
+    "rule": "headers_not_printed",
+    "header": "Title",
+    "why": "from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (the readers record it as Feature); no puzzle had a title of its own",
+    "source": "richmondplanet puzzles.tsv heading column"
+   }
+  ],
+  "transcription": "sha256:42ecb12e3b38b289986d4c27cad118988d5f79b605fecc0c716930dfc8872dcd",
+  "inputs": {
+   "readings/1.xd": "sha256:a43db3de21b5c0b01054642e19376622fc711055289506ae442552e5f8367fd5",
+   "readings/1.doubts.tsv": "sha256:2a80605933d98a64c242cc0278a1e559384b296d16eb30455f2078a57e22e803",
+   "readings/2.xd": "sha256:fa73c2f858614e5986067070c424cdd48549a0f33580d0836fcccdb072298b79",
+   "readings/2.doubts.tsv": "sha256:eafea3d5fb648d5ecf106561ae5ec5a49bce5c9196f9ca711648389ce495685c",
+   "compare.json": "sha256:e027fc3c2f6788170db9c83d7b98a552f8c59d6dff0344430c0e57b2f6a3888c",
+   "trace.json": "sha256:7d0940246f11d35fc0b9cdd530e697ba212cf4450e79a2712aed4e90fe7f1014",
+   "checks.json": "sha256:05dd224c4d78e297464e2410f35078f92783b9f318a4d09226bf03359bcfb38f",
+   "calls.jsonl": "sha256:d21aab0f66aa198642b0db37248bf58dd7a0fde6a3584191f80d7b4240f14e2d",
+   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+  }
+ }
+}

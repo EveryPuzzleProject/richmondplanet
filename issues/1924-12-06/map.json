@@ -1,0 +1,111 @@
+{
+ "format": "issue-map/1",
+ "issue": "1924-12-06",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:40Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 370760,
+ "seconds": 17.7,
+ "usage": {
+  "input": 10,
+  "output": 1409,
+  "cache_read": 327105,
+  "cache_write": 42236
+ },
+ "dollars": 0.3048,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-af5806e51fd954f87.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:fac0d2d344647efaa379081144b0ae5d15d93b256b180e7e92fe64ebced2828e"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33571,
+   "source": "sha256:45d67e278b283e59c159299d4942a18ad3a22681cb580521ccd74582cdb2cc83"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g3",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b28",
+      "b31",
+      "b33",
+      "b37"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "The correct answer will be published next week.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Introduction names the maker (Corris L. Prior). HORIZONTAL in b28 and top of b31; VERTICAL starts at bottom of b31 and continues in b33 and b37.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "64 of 72 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.897,
+     "share_valid": 0.981,
+     "says": "52 of the grid's 58 clue numbers start OCR lines in the areas named (90%, at least 40%); 52 of the 53 numbers read are start squares of the grid (98%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "not found in the OCR of s0-L000 (best 0.529)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Key of the puzzle printed 1924-11-29.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One new crossword and last week's answer grid on page 6 (Tabloid Magazine).",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

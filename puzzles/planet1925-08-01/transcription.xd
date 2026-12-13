@@ -1,0 +1,84 @@
+Feature: Try Your Luck With This Deep One
+Author: W. J. Davis
+
+
+SIGN#PUP#PLAT
+ADA#LA#AH#ORE
+GARLIC#ROBBER
+E#BANK#SURE#M
+#I#NEE#OSE#V#
+INTENT#NECTAR
+M###########A
+PERSON#COMING
+#D#TPO#USA#C#
+N#MEET#RIDE#T
+ALUMNI#FEEDER
+PAL#SO#ER#DUO
+EDEN#N#W#EYED
+
+
+A1. Indication. ~ SIGN
+A4. Small dog. ~ PUP
+A6. A plot. ~ PLAT
+A10. A girl's name. ~ ADA
+A11. A state (Abbr.) ~ LA
+A12. Interjection. ~ AH
+A14. Natural substance containing minerals. ~ ORE
+A15. A plant of the onion family. ~ GARLIC
+A17. A thief. ~ ROBBER
+A19. A rising ground. ~ BANK
+A20. Certain. ~ SURE
+A22. Born. ~ NEE
+A23. Old School English. ~ OSE
+A25. Attentive; earnest. ~ INTENT
+A26. Any delicious beverage. ~ NECTAR
+A28. An individual. ~ PERSON
+A33. Approaching. ~ COMING
+A37. Township Officer. (Abbr.) ~ TPO
+A38. A federal Republic of North America. ~ USA
+A40. To come together. ~ MEET
+A41. To be carried. ~ RIDE
+A44. Graduates of a college. ~ ALUMNI
+A46. That which feeds. ~ FEEDER
+A48. A good friend. ~ PAL
+A49. Adverb. ~ SO
+A50. Suffix. ~ ER
+A51. Double. ~ DUO
+A52. Paradise. ~ EDEN
+A53. Closely watched. ~ EYED
+
+D1. A wise man. ~ SAGE
+D2. A girl's name. ~ IDA
+D3. Style of apparel. ~ GARB
+D4. A small package or parcel. ~ PACKET
+D5. A minister. ~ PARSON
+D6. A protuberance of the ear. ~ LOBE
+D8. To be; to exist (plural) ~ ARE
+D9. A limited period of time. ~ TERM
+D11. A fabric. ~ LINEN
+D13. A place of abode ro shelter. ~ HOUSE
+D16. A narrow path. ~ LANE
+D18. Bills receivable (Abbr.) ~ BREC
+D21. Adverb of place. ~ IN
+D24. A state. (Abbr) ~ VA
+D25. Little Devil. ~ IMP
+D27. A torn or old piece of cloth. ~ RAG
+D29. A boy's nickname. ~ ED
+D30. Any slender support. ~ STEM
+D31. Uncloses. ~ OPENS
+D32. Hastily formed idea or desire. ~ NOTION
+D33. An old time bell, still in use in some localities. ~ CURFEW
+D34. A willow. ~ OSIER
+D35. Artificially formed. ~ MADE
+D36. A state (Abbr.) ~ NC
+D39. Back of the neck. ~ NAPE
+D40. A stubborn animal. ~ MULE
+D42. A whirlpool of water. ~ EDDY
+D43. Walked. ~ TROD
+D45. Boy. ~ LAD
+D47. Evangelical Union Extension (Abbr.) ~ EUE
+
+
+Solved, not read: r6c13, Feature
+Settled by a model, from sight: D31
+Publication rule: no Title: from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (the readers record it as Feature); no puzzle had a title of its own (rules/run.json headers_not_printed; richmondplanet puzzles.tsv heading column)

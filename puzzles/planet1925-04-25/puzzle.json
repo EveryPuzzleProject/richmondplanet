@@ -1,0 +1,533 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1925-04-25",
+ "publication": "planet",
+ "issue": "1925-04-25",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 11,
+  "rows": 11
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1925-04-25",
+   "scan": "richmond-planet-1925-04-25",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1579,
+    3610,
+    2336,
+    4157
+   ],
+   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (8x11); bottom row and lower-left corner faint and smudged (bottom-left edge placed by pitch); about 8 grey or smudged blacks read as white) stage, record ?): its quad's bounding box, grid s0-L000-g3 11x11",
+   "grid": "s0-L000-g3",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1925-04-25",
+   "scan": "richmond-planet-1925-04-25",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1529,
+    3152,
+    3287,
+    4581
+   ],
+   "area_from": "OCR text blocks b24, b27, b29, b35 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b24",
+    "b27",
+    "b29",
+    "b35"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1925-05-02",
+   "scan": "richmond-planet-1925-05-02",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2690,
+    3907,
+    3078,
+    4304
+   ],
+   "area_from": "the grid finder (s0-L000-g1): 7 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:215a6439b1903be9c54f5c377452e1eb1cd2b1da2d25a1f79b45b2f75b914e1a",
+  "map_json": "sha256:6e5de59089e452520f3fc53787ac61513db605fb102df9c4014e80c8524568c1",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-04-25/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "waiting",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "counted",
+   "says": "crossword, counted (numbers-fit: 26 of the grid's 28 clue numbers start OCR lines in the areas named (93%, at least 40%); 26 of the 32 numbers read are start squares of the grid (81%, at least 90%)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-05-02 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:56:53Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-05-02 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:29:18Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:29:19Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:34:27Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "164 values agreed, 2 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:34:29Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 20, loose 20, page only 1; squares grid loose, solution loose (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:34:29Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:34:29Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 5 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T20:34:40Z",
+   "step": "adjudicate",
+   "tool": "blitz 0.1.0",
+   "says": "0 values to the adjudicator, 2 wait for a person"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "wait",
+  "grade": null,
+  "held": [],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "header:Feature: the readings differ (not adjudicated)",
+   "check labels-match: 41 clues for 42 slots; no clue for D28",
+   "no box on the page for 1 clue(s): A31",
+   "clue:A27: reading 1 proposes 'Eternity'' be corrected to 'Eternity.' (a period, an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:A30",
+   "clue:A31",
+   "clue:D15",
+   "clue:D6"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [
+   {
+    "value": "clue:D23",
+    "printed": "Amonkey",
+    "meant": "A monkey",
+    "by": "reading 1",
+    "why": "no space printed; misprint?",
+    "class": "space",
+    "applies": true,
+    "unconfirmed": false
+   }
+  ],
+  "misprints_waiting": [
+   {
+    "value": "clue:A27",
+    "printed": "Eternity'",
+    "meant": "Eternity.",
+    "by": "reading 1",
+    "why": "mark after word looks like an apostrophe, probably a broken period; misprint?",
+    "class": "a period, an apostrophe",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "header:Feature"
+  ],
+  "doubts": [
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "Mrs. C. W. Hawley",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "no credit line; name taken from the intro text (\"arranged by Mrs. C. W. Hawley\")"
+   },
+   {
+    "value": "clue:A27",
+    "reading": 1,
+    "where": "A27",
+    "wrote": "Eternity'",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Eternity.",
+    "why": "mark after word looks like an apostrophe, probably a broken period; misprint?"
+   },
+   {
+    "value": "clue:A30",
+    "reading": 1,
+    "where": "A30",
+    "wrote": "The unfortunate absent member at the Ladies' Aid.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "absent",
+    "why": "t of \"absent\" broken, a of \"Ladies'\" covered by an ink mark"
+   },
+   {
+    "value": "clue:A31",
+    "reading": 1,
+    "where": "A31",
+    "wrote": "What the boss did to the office girl, while she was doing it to a bill of lading.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"the\" and \"while\" partly covered by an ink mark"
+   },
+   {
+    "value": "clue:A37",
+    "reading": 1,
+    "where": "A37",
+    "wrote": "Half man, half beast.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Half man, half beast. .... ....",
+    "why": "label printed \"3p\" (37 by position); dot leaders after the clue dropped"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 1,
+    "where": "D12",
+    "wrote": "Demosthenes overcame as he walked the seashore.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Demosthenes overcame as he walked the seashore. .... ..",
+    "why": "dot leaders after the clue dropped"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 1,
+    "where": "D6",
+    "wrote": "What a small boy does when he introduces water to his face and hands.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"introduces\" badly broken type"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 1,
+    "where": "D15",
+    "wrote": "A crucial time for the plaintiff.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"crucial\" badly broken type"
+   },
+   {
+    "value": "clue:D23",
+    "reading": 1,
+    "where": "D23",
+    "wrote": "Amonkey shine.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A monkey shine.",
+    "why": "no space printed; misprint?"
+   },
+   {
+    "value": "clue:D25",
+    "reading": 1,
+    "where": "D25",
+    "wrote": "An American lady prominent in England.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"lady\" and \"England\" broken type"
+   },
+   {
+    "value": "clue:A28",
+    "reading": 1,
+    "where": "A28",
+    "wrote": "A tree with chewey bark.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"chewey\" as printed; misprint?"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "Try Your Luck With This Deep One",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Title: Try Your Luck With This Deep One",
+    "why": "heading; same heading on the next week's page, so taken as a feature, not this puzzle's own title"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "Mrs. C. W. Hawley",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "name given only in the intro text (\"This one was arranged by ...\"); no separate byline"
+   },
+   {
+    "value": "clue:A27",
+    "reading": 2,
+    "where": "A27",
+    "wrote": "Eternity'",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Eternity.",
+    "why": "misprint? stop printed like an apostrophe"
+   },
+   {
+    "value": "clue:A31",
+    "reading": 2,
+    "where": "A31",
+    "wrote": "What the boss did to the office girl, while she was doing it to a bill of lading.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"the\" and \"while\" partly covered by an ink mark"
+   },
+   {
+    "value": "clue:A30",
+    "reading": 2,
+    "where": "A30",
+    "wrote": "The unfortunate absent member at the Ladies' Aid.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "ink mark over the \"a\" of Ladies"
+   },
+   {
+    "value": "clue:A37",
+    "reading": 2,
+    "where": "A37",
+    "wrote": "Half man, half beast.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Half man, half beast. .... ....",
+    "why": "label printed like \"3p\" (37 by grid); trailing dot leaders dropped"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 2,
+    "where": "D12",
+    "wrote": "Demosthenes overcame as he walked the seashore.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Demosthenes overcame as he walked the seashore. .... ..",
+    "why": "trailing dot leaders dropped"
+   },
+   {
+    "value": "clue:D1",
+    "reading": 2,
+    "where": "D1",
+    "wrote": "What Dad does to the coal pile with speculative eye in cold weather.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "What Dad does to the coal pile with speculative eye in cold weather",
+    "why": "stray dots after the period; period faint"
+   },
+   {
+    "value": "clue:D6",
+    "reading": 2,
+    "where": "D6",
+    "wrote": "What a small boy does when he introduces water to his face and hands.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"introduces\" faded, only traces visible"
+   },
+   {
+    "value": "clue:D15",
+    "reading": 2,
+    "where": "D15",
+    "wrote": "A crucial time for the plaintiff.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "\"crucial\" faded"
+   },
+   {
+    "value": "clue:D10",
+    "reading": 2,
+    "where": "D10",
+    "wrote": "The pirates' aspirations.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"pirates'\" faded"
+   },
+   {
+    "value": "clue:D25",
+    "reading": 2,
+    "where": "D25",
+    "wrote": "An American lady prominent in England.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"lady\" and \"England\" blotted/faded"
+   },
+   {
+    "value": "clue:D23",
+    "reading": 2,
+    "where": "D23",
+    "wrote": "Amonkey shine.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A monkey shine.",
+    "why": "misprint? no space printed after A"
+   },
+   {
+    "value": "clue:A28",
+    "reading": 2,
+    "where": "A28",
+    "wrote": "A tree with chewey bark.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "\"bark\" a little blotted; spelling chewey as printed"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "header:Feature",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A31",
+    "why": "no box on the page"
+   },
+   {
+    "value": "clue:A27",
+    "why": "reading 1 proposes 'Eternity'' be corrected to 'Eternity.' (a period, an apostrophe): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c3": 1,
+   "r1c4": 2,
+   "r1c5": 3,
+   "r1c7": 4,
+   "r1c8": 5,
+   "r1c9": 6,
+   "r2c2": 7,
+   "r2c7": 8,
+   "r2c10": 9,
+   "r3c1": 10,
+   "r3c7": 11,
+   "r3c11": 12,
+   "r4c1": 13,
+   "r4c5": 14,
+   "r4c6": 15,
+   "r4c9": 16,
+   "r5c1": 17,
+   "r5c4": 18,
+   "r5c8": 19,
+   "r6c4": 20,
+   "r7c1": 21,
+   "r7c2": 22,
+   "r7c3": 23,
+   "r7c8": 24,
+   "r7c9": 25,
+   "r7c10": 26,
+   "r8c1": 27,
+   "r8c5": 28,
+   "r8c7": 29,
+   "r8c9": 30,
+   "r9c1": 31,
+   "r9c4": 32,
+   "r9c7": 33,
+   "r9c8": 34,
+   "r10c2": 35,
+   "r10c7": 36,
+   "r11c3": 37
+  },
+  "transcription": "sha256:860601f54798e8cb5707cd646bcdd1360308e870405b34688d5a6faee52a50fb",
+  "inputs": {
+   "readings/1.xd": "sha256:fdfd2acb803b6d2524a8ae0ac07d5502f282a3a81d0dc39a50cb14cb065f8410",
+   "readings/1.doubts.tsv": "sha256:cc31bf261218ad9c3edf121739ec3d9ee3ffdc2807353a78d2cb9c5838ccec53",
+   "readings/2.xd": "sha256:77959c4fad675ecc29bca61eed64efdcbba0b16577bf874c3a812aa6035ac2c5",
+   "readings/2.doubts.tsv": "sha256:499a79251bcfdb1e606446505c2df35646e35fbabd8d986bf03af13d8107c912",
+   "compare.json": "sha256:5047f3fecce4bef10b46ac81ae34ccccf30b009e3bdf9df8a9a4d551618abe86",
+   "trace.json": "sha256:27534af96d3bd05083d4c6c6688e6ee7f6af139cf990f5ab9a6098e76d40f307",
+   "checks.json": "sha256:f417244ff0b3f412ffea777debbbf599d3907208d83dfebe5df6ca9e38ce3cec",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+  }
+ }
+}

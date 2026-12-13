@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:b769501b4d3c7f3e87581e79acb44ae9f9502b1526c749f728aec093a0f8995b",
+  "s2-leaf0000": "sha256:8936561d74dfeff864935e614e979b4ea60a24d2f95b6869a5f7271af035af2c"
+ },
+ "tokens": 1199376,
+ "seconds": 147.0,
+ "made": "2026-12-13T20:28:59Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:0030cdc2d540c339b0f68944813e07af1af5056a24e751e6c86b1b2c46a39fec",
+ "doubts": "sha256:eee4ca654378a2ab0291cb6848d064243556787fa301ba2995e38c4e83cfa3df",
+ "notes": "GRID: 15x13 (15 across by 13 down), 180-degree symmetric; grid on leaf0000 under \"Try Your Luck With This Deep One\", By Mrs. John H. Robinson.\nKey: the \"ANSWER TO LAST WEEK'S PUZZLE\" grid on s2-leaf0000 (the one outlined). Its black-square pattern is identical to this grid square for square, and its words fit this puzzle's clues (ALABAMA/A Southern State, INDIANA/A Mid-Western State, ...), so it is this puzzle's key.\nNo circled or shaded squares.\nWords with no printed clue: A37 TOO (r7 c12-14); the across list goes 36 then 38.\nDown label misprint: the clue \"The first woman.\" is printed as 32, but EVE (r6-8 c3) is numbered 31; there is no 32 down slot. Written as printed (D32) and listed as a doubt.\nD13's label is worn and looks like 18; next line is the real 18. Several clues have overprinted/smudged words (D23 Twelve, D28 out, D61 end), and the type in D30 \"point\" and A39 \"edge\"/\"the\" is misaligned (dropped letters) but readable.\nKey letter r9c6 is a hand-lettered C (PACE) that resembles G.\nSELF-CHECK: all answer lengths match slots; across 31 clues vs 32 slots (A37 unclued); down 41 clues vs 41 slots; numbering matches except D32 (printed) where the grid has 31.\n",
+ "usage": {
+  "input": 28,
+  "output": 15696,
+  "cache_read": 1118013,
+  "cache_write": 65639
+ },
+ "dollars": 0.8658,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aa99013986ad08d29.jsonl): every model call's usage, at list prices"
+}

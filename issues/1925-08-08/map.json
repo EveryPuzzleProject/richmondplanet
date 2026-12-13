@@ -1,0 +1,121 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-08-08",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:52Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 297845,
+ "seconds": 18.0,
+ "usage": {
+  "input": 8,
+  "output": 1723,
+  "cache_read": 251518,
+  "cache_write": 44596
+ },
+ "dollars": 0.3078,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ad9e73d9ef6aeacf7.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:afed29144d810606a352cb1da08f0899e10365e768a9dd08a1fa6311c2176064"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33529,
+   "source": "sha256:2dd14abc4d8b189a4175d6ef9422a6257915f80397a20a0b88dd92d0a94631b0"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g4",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b25",
+      "b29",
+      "b22",
+      "b23",
+      "b24"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Horizontal: b25 (heading, 1-6) continued in b29; Vertical: b22, b23, continued at the top of the next column in b24. Intro b19 names the maker. Answer presumably in next week's issue (not stated).",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "60 of 86 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.844,
+     "share_valid": 0.529,
+     "says": "27 of the grid's 32 clue numbers start OCR lines in the areas named (84%, at least 40%); 27 of the 51 numbers read are start squares of the grid (53%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "clues": [],
+   "continuation": [],
+   "notes": "Left part of one answer grid; the finder split it in two (right part is s0-L000-g3).",
+   "checks": [],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g3",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "clues": [],
+   "continuation": [],
+   "notes": "Right part of the same answer grid as s0-L000-g2 (finder split one grid in two).",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One crossword and last week's answer grid (found as two grid pieces) on the Tabloid Magazine page.",
+ "counts": {
+  "grids": 3,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 2
+  }
+ }
+}

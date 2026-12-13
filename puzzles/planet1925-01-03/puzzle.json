@@ -1,0 +1,385 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1925-01-03",
+ "publication": "planet",
+ "issue": "1925-01-03",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 13,
+  "rows": 13
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1925-01-03",
+   "scan": "richmond-planet-1925-01-03",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1499,
+    3606,
+    2278,
+    4182
+   ],
+   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (12x13); bottom row faint and mottled, some of its blacks and a damaged black (row 11) read as white) stage, record ?): its quad's bounding box, grid s0-L000-g3 13x13",
+   "grid": "s0-L000-g3",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1925-01-03",
+   "scan": "richmond-planet-1925-01-03",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1447,
+    3200,
+    3209,
+    4620
+   ],
+   "area_from": "OCR text blocks b25, b27, b29 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b25",
+    "b27",
+    "b29"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1925-01-10",
+   "scan": "richmond-planet-1925-01-10",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2640,
+    3723,
+    3027,
+    4132
+   ],
+   "area_from": "the grid finder (s0-L000-g1): 7 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:a001120f485e9916112f98545db215dcfd2874b77a0cd6113545ddd1a2f09ab7",
+  "map_json": "sha256:0e84cd84cda1590f79dbb454a785c3f65296fcc74c8bf077a71ba9d942de36d8",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "The answer will be in next week's paper.",
+   "page": "",
+   "where": "later issue"
+  },
+  "doubts": [
+   "solution-quote: not found in the OCR of s0-L000 (best 0.523)"
+  ],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1925-01-03/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s0-L000 (best 0.523)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-01-10 leaf 0"
+  },
+  {
+   "at": "2026-12-13T19:56:52Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located (solution-quote: not found in the OCR of s0-L000 (best 0.523)); 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-01-10 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:29:04Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:29:05Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:33:58Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "233 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:34:01Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 47, loose 14, page only 0; squares grid loose, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:34:01Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "6 passed, 2 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:34:01Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: r9c2-r11c2 reads DAB down (key) but the grid prints no number there and there is no clue; printed numbering skips it, so standard numbering does not give the printed numbers; reading 2: printed grid gives no number to r9c2 (down word DAB) and no clue; printed numbers skip it, so standard numbering does not give the printed numbers",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: r9c2-r11c2 reads DAB down (key) but the grid prints no number there and there is no clue; printed numbering skips it, so standard numbering does not give the printed numbers; reading 2: printed grid gives no number to r9c2 (down word DAB) and no clue; printed numbers skip it, so standard numbering does not give the printed numbers"
+  ],
+  "waits": [
+   "check labels-match: 61 clues for 62 slots; no clue for A37, A41, A43, A46, A49, A53, D36, D40, D42, D44, D47, D51; no slot for A36, A39, A42, A44, A47, A50, D37, D41, D43, D46, D49",
+   "check answers-fit: reading 1: answer not the slot's: A40, A45, A48, A51, A52, D38, D39, D50; reading 2: answer not the slot's: A40, A45, A48, A51, A52, D38, D39, D50",
+   "clue:D39: reading 1 proposes 'Texture of thread-like materials.' be corrected to 'printed number 38 (second D38)' (a hyphen, a period, a space removed, other: '(', other: ')', other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D39"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D39",
+    "printed": "Texture of thread-like materials.",
+    "meant": "printed number 38 (second D38)",
+    "by": "reading 1",
+    "why": "misprint? clue printed as 38; the slot it fits (WEB) is 39",
+    "class": "a hyphen, a period, a space removed, other: '(', other: ')', other: '3', other: '8'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:D39",
+    "reading": 1,
+    "where": "D39",
+    "wrote": "Texture of thread-like materials.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "printed number 38 (second D38)",
+    "why": "misprint? clue printed as 38; the slot it fits (WEB) is 39"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 1,
+    "where": "A11",
+    "wrote": "Ocean.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Ocean. followed by leader dots",
+    "why": "clue printed with a row of leader dots after it; dropped them"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 1,
+    "where": "D12",
+    "wrote": "Part of verb 'to love' (Latin)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "'.to love'",
+    "why": "stray dot before \"to\" inside the quote, likely a speck"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "Try Your Luck With This Deep One",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "no title (headline only)",
+    "why": "this is the article headline above the puzzle, not clearly a puzzle title"
+   },
+   {
+    "value": "header:Author",
+    "reading": 1,
+    "where": "Author",
+    "wrote": "Audrey A. Foster",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "name given only in the intro text (arranged the brain twister), no byline line"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "unnumbered down word",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "r9c2-r11c2 reads DAB down (key) but the grid prints no number there and there is no clue; printed numbering skips it, so standard numbering does not give the printed numbers"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "r9c2 down DAB unnumbered",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "printed grid gives no number to r9c2 (down word DAB) and no clue; printed numbers skip it, so standard numbering does not give the printed numbers"
+   },
+   {
+    "value": "clue:D39",
+    "reading": 2,
+    "where": "D39",
+    "wrote": "Texture of thread-like materials.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "D38 (as printed)",
+    "why": "misprint? clue printed with number 38 (duplicate of 38 Often); answer WEB sits at grid 39"
+   },
+   {
+    "value": "clue:D46",
+    "reading": 2,
+    "where": "D46",
+    "wrote": "Ante Christum (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? grid square r11c7 carries no printed number 46; clue placed at the slot AC"
+   },
+   {
+    "value": "clue:A11",
+    "reading": 2,
+    "where": "A11",
+    "wrote": "Ocean.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Ocean. followed by printed dot leaders",
+    "why": "row of dot leaders after the clue dropped as filler"
+   },
+   {
+    "value": "clue:D12",
+    "reading": 2,
+    "where": "D12",
+    "wrote": "Part of verb 'to love' (Latin)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Part of verb '.to love' (Latin)",
+    "why": "a stray dot printed before 'to'"
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "Audrey A. Foster",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "name taken from intro text 'Audrey A. Foster arranged the brain twister'; no separate byline line"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "clue:D39",
+    "why": "reading 1 proposes 'Texture of thread-like materials.' be corrected to 'printed number 38 (second D38)' (a hyphen, a period, a space removed, other: '(', other: ')', other: '3', other: '8'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c4": 1,
+   "r1c5": 2,
+   "r1c8": 3,
+   "r1c9": 4,
+   "r1c10": 5,
+   "r2c3": 6,
+   "r2c7": 7,
+   "r2c9": 8,
+   "r2c11": 9,
+   "r3c2": 10,
+   "r3c6": 11,
+   "r3c8": 12,
+   "r3c10": 13,
+   "r3c12": 14,
+   "r4c1": 15,
+   "r4c5": 16,
+   "r4c8": 17,
+   "r4c9": 18,
+   "r4c13": 19,
+   "r5c1": 20,
+   "r5c4": 21,
+   "r5c7": 22,
+   "r5c12": 23,
+   "r6c3": 24,
+   "r6c9": 25,
+   "r6c11": 26,
+   "r8c1": 27,
+   "r8c3": 28,
+   "r8c4": 29,
+   "r8c5": 30,
+   "r8c7": 31,
+   "r8c9": 32,
+   "r8c10": 33,
+   "r8c13": 34,
+   "r9c1": 35,
+   "r9c2": 36,
+   "r9c4": 37,
+   "r9c6": 38,
+   "r9c8": 39,
+   "r9c12": 40,
+   "r10c1": 41,
+   "r10c3": 42,
+   "r10c8": 43,
+   "r10c11": 44,
+   "r11c2": 45,
+   "r11c6": 46,
+   "r11c7": 47,
+   "r11c10": 48,
+   "r12c3": 49,
+   "r12c5": 50,
+   "r12c9": 51,
+   "r13c4": 52,
+   "r13c8": 53
+  },
+  "transcription": "sha256:e493433adfd75f5bc1ebe0f130033ace5e9afe0cf6cb9c4d145f2a1b1663bb50",
+  "inputs": {
+   "readings/1.xd": "sha256:02c3f8b5355361ffdeb4dd51341cada6f5637ac5fb50d32ae46a3fa54324cbd9",
+   "readings/1.doubts.tsv": "sha256:d3e9f3c9eee8675bf4b71df5cf443b0a6e9d6332f5094ce0afb2adb2231fcbd4",
+   "readings/2.xd": "sha256:abf729cfd15247ba87106396ac0ab92ee1653c5b772e9058130a661b529ba08e",
+   "readings/2.doubts.tsv": "sha256:904c2d77fc0877b287246264e3d075fbc9c6a34d55f4db47a28fee0ec7e4f6fc",
+   "compare.json": "sha256:09888ff8634d4dec3de5891452f47e46ded53b7bc180b1b1d9734990fe82878c",
+   "trace.json": "sha256:05957d9a96352a151e50c51f07c2970037adbeb90e86ef837b50954f911d00f9",
+   "checks.json": "sha256:cb4910f9b458befa6af5e991092c00023048f9e3182b4e4b386ba005c03e4c6f",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+  }
+ }
+}

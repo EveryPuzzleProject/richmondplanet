@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:4cd101c7827c99195db86e39e340828e7f724997e45b8711846d91c07f056ffa",
+  "s2-leaf0000": "sha256:3bfbfab9fe1c8501bf96c3f11ab8ef9ae2ec932623a45085702ee060cc488c98"
+ },
+ "tokens": 1545008,
+ "seconds": 91.9,
+ "made": "2026-12-13T20:29:06Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:2cef69d96b755416f996eab958bde9b8ec6ad319082ddfe3cb5f6da92a80a596",
+ "doubts": "sha256:a85f848d9b291725822915a76f5875b4d10a75be804e59530bb5828389d201a4",
+ "notes": "GRID: 11x11 (across by down), 23 black squares. Puzzle grid's bottom row is almost unprinted (only the \"42\" and faint rules visible); its black square at r11c6 and letters come from the key.\n\nSolution used: s2-leaf0000, \"ANSWER TO LAST WEEK'S PUZZLE\" (the outlined 11x11 key). Its black-square pattern matches this grid square for square and its words fit the clues (USURP, ALLAH, EMPIRICAL...). The white dots in two key black squares (r2c4, r2c8) are print artifacts.\n\nTitle is the headline \"Try Your Luck With This Deep One\". No byline; the intro paragraph credits Mrs. H. A. Jones as arranger and says No. 5 horizontal (ALLAH) needs thinking.\n\nUnclued word: r5c6 \"I\" (a one-letter across at 22; 22 has only a Down clue, IRE).\n\nClue columns: Horizontal 1-29 then 31-42 in the next column, Vertical 1-5 below; Vertical 6-31 and 33-40 at the top of the right-hand columns.\n\nSELF-CHECK: script over out.xd: 25 across / 25 down clues, numbers match the grid's numbering exactly, every answer equals its slot's letters (lengths match), no ? or [unreadable].\n",
+ "usage": {
+  "input": 38,
+  "output": 8527,
+  "cache_read": 1479840,
+  "cache_write": 56603
+ },
+ "dollars": 0.7497,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ad7c1682a7da6c529.jsonl): every model call's usage, at list prices"
+}

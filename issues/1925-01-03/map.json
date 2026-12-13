@@ -1,0 +1,109 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-01-03",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:41Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 294357,
+ "seconds": 13.0,
+ "usage": {
+  "input": 8,
+  "output": 1080,
+  "cache_read": 250403,
+  "cache_write": 42866
+ },
+ "dollars": 0.286,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-aeb19d8c791d85ffc.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:a001120f485e9916112f98545db215dcfd2874b77a0cd6113545ddd1a2f09ab7"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33438,
+   "source": "sha256:2a84a41f612e1bc9b7d8f7f40f7629c33089f0e919d617e816c1707dc3d3690c"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g3",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b25",
+      "b27",
+      "b29"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "The answer will be in next week's paper.",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Maker named in the introduction (b24). HORIZONTAL list in b25 runs on into b27, which also starts VERTICAL; VERTICAL goes on in b29 above the grid.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "59 of 68 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.939,
+     "share_valid": 0.939,
+     "says": "46 of the grid's 49 clue numbers start OCR lines in the areas named (94%, at least 40%); 46 of the 49 numbers read are start squares of the grid (94%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "not found in the OCR of s0-L000 (best 0.523)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": ""
+   },
+   "notes": "Solution to the 1924-12-27 puzzle.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Page 6 Tabloid Magazine: one new crossword and last week's answer grid.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

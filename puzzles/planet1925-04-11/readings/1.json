@@ -1,0 +1,28 @@
+{
+ "reading": 1,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:199a463e0992cb0eb06e816241fef203320706c2cd7cc07ea8a043fb88d899b2",
+  "s2-leaf0000": "sha256:eba84733bac211624acbd9c73cc1220282d0124ad30ce779c57e1cd09e934730"
+ },
+ "tokens": 1060441,
+ "seconds": 101.0,
+ "made": "2026-12-13T20:29:15Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:534a288dc86fecc60665419502d8d5de2a0468814710e714eb81ec91ba17e51b",
+ "doubts": "sha256:89274829c57ab86ec2536a2c85907540b28b054425c5c14684ac324f41911473",
+ "notes": "GRID: 11x11 (counted on the puzzle grid on leaf0000; matches the key).\n\n- Solution: s2-leaf0000, the \"ANSWER TO LAST WEEK'S PUZZLE\" grid at bottom right (the one outlined). It is this puzzle's key: 11x11, same black squares, and its words fit the clues (BEANS/WREST, AUTHORS, RM, TEAMS, RI ...). The \"LAST WEEK'S PUZZLE\" grid on leaf0000 is a different puzzle and was not used.\n- Black squares with a dot in the key (r2c2, r2c10, r10c2, r10c10) are written as plain black squares.\n- No circled or shaded letter squares.\n- Constructor named only in the intro paragraph: \"arranged by Miss Eva Foss Smith\"; no separate byline, so no Byline header.\n- Words with no printed clue: 37 Down TO (r10-11 c3) and 38 Down SC (r10-11 c9); numbers 37 and 38 are printed in the grid; the Vertical list ends at 35.\n- Leader dots printed after several clues (e.g. \"A kind of boat. .... .. ......\") were dropped as filler.\n- D12's printed number is partly illegible; placed by list order and grid numbering.\n- Clue headings print as HORIzONTAL / VERTICAL.\n\nSELF-CHECK: grid 11x11, rows equal length; 48 slots (24 across, 24 down), 46 clues (24 across, 22 down); every clued answer matches its slot and number; the 2 unclued slots are D37 TO and D38 SC.\n",
+ "usage": {
+  "input": 26,
+  "output": 10477,
+  "cache_read": 990513,
+  "cache_write": 59425
+ },
+ "dollars": 0.7049,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a37aa0dcb5055a8dc.jsonl): every model call's usage, at list prices"
+}

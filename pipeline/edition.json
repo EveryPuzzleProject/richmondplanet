@@ -1,0 +1,33 @@
+{
+ "_about": "blitz edition: what each puzzle's edition (edition/<xdid>.xd) was made from, so it is made again only when that changes. Format: blitz design/ship.md, \"The edition\".",
+ "version": "9327091f78c4763e",
+ "puzzles": {
+  "planet1924-12-20": {
+   "status": "made",
+   "inputs_sha256": "590bcea5a9f268d5b641ba307c753ed8d022e160b504f9db21b5545909ad3594",
+   "inputs": {
+    "version": "9327091f78c4763e",
+    "transcription_sha256": "971d16ea1726ebebe04844f866ca27ff23bc701a55c95437e061eb5d31e09717",
+    "marks": [],
+    "evidence": [],
+    "unrecorded": false,
+    "declines": [],
+    "notes_rule": [
+     "intro",
+     "instructions"
+    ],
+    "printed": [],
+    "key_corrections": []
+   },
+   "marks_from": "provenance.jsonl",
+   "notes_from": "no Notes rule recorded: the default (intro, instructions)",
+   "made_at": "2026-12-13",
+   "held": [],
+   "corrections": [],
+   "declined": [],
+   "notes": [],
+   "kinds": [],
+   "edition_sha256": "971d16ea1726ebebe04844f866ca27ff23bc701a55c95437e061eb5d31e09717"
+  }
+ }
+}

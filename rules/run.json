@@ -1,0 +1,10 @@
+{
+ "_about": "The Richmond Planet's run rules (blitz run/decide.py). headers_not_printed: headers the paper did not print, so their absence is no reason to wait.",
+ "headers_not_printed": [
+  {
+   "header": "Title",
+   "why": "from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (the readers record it as Feature); no puzzle had a title of its own",
+   "source": "richmondplanet puzzles.tsv heading column"
+  }
+ ]
+}

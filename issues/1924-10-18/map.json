@@ -1,0 +1,109 @@
+{
+ "format": "issue-map/1",
+ "issue": "1924-10-18",
+ "publication": "planet",
+ "made": "2026-12-13T19:31:28Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 685426,
+ "seconds": 32.2,
+ "usage": {
+  "input": 18,
+  "output": 2285,
+  "cache_read": 638359,
+  "cache_write": 44764
+ },
+ "dollars": 0.3973,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab49af9159aece779.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:b8923418d36b2a7cf60b0bce8af607ee3b250a8b12e938bcd27ed36f1b294996"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33571,
+   "source": "sha256:58e3377a7d5fcf2fc3afbf304a3d3eceb8f29050a5c57c7545dac76d4a6c494a"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g1",
+   "kind": "advertisement",
+   "title": "",
+   "clues": [],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Checkered border of the Hi-Ja hair dressing advertisement ('DISCOVERED'), top of the middle column.",
+   "checks": [],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g2",
+   "kind": "crossword",
+   "title": "CAN YOU SOLVE THIS CROSS-WORD Puzzle?",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b14",
+      "b16"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "watch for next week's issue when we will publish this puzzle complete",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "The Planet's first crossword, arranged by Cedric C. French per the introduction (b13). HORIZONTAL in b14, VERTICAL in b16 below the grid. Grid is faint in places; 'continued' pointer found by code is not about the puzzle.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "68 of 74 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": true,
+     "share_found": 0.983,
+     "share_valid": 1.0,
+     "says": "59 of the grid's 60 clue numbers start OCR lines in the areas named (98%, at least 40%); 59 of the 59 numbers read are start squares of the grid (100%, at least 90%)"
+    },
+    {
+     "check": "solution-quote",
+     "ok": false,
+     "page": "s0-L000",
+     "says": "not found in the OCR of s0-L000 (best 0.554)"
+    }
+   ],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Page 6 Tabloid Magazine. One crossword (the first), no answer grid this week.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 3,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "advertisement": 1
+  }
+ }
+}

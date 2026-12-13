@@ -1,0 +1,93 @@
+{
+ "format": "compare/1",
+ "tool": "blitz 0.1.0",
+ "made": "2026-12-13T20:33:50Z",
+ "readings": [
+  1,
+  2
+ ],
+ "inputs": {
+  "readings/1.xd": "sha256:0030cdc2d540c339b0f68944813e07af1af5056a24e751e6c86b1b2c46a39fec",
+  "readings/2.xd": "sha256:87e629f2b0dddc6dd171e88e621bebf94e963416a505cc302787108ddfc399fb"
+ },
+ "counts": {
+  "values": 273,
+  "agreed": 267,
+  "differ": 6,
+  "agreement": 0.978,
+  "by_kind": {
+   "header": {
+    "values": 4,
+    "agreed": 2
+   },
+   "grid": {
+    "values": 1,
+    "agreed": 1
+   },
+   "cell": {
+    "values": 195,
+    "agreed": 195
+   },
+   "clue": {
+    "values": 73,
+    "agreed": 69
+   }
+  }
+ },
+ "differ": [
+  {
+   "id": "header:Title",
+   "kind": "header",
+   "values": {
+    "1": "Try Your Luck With This Deep One",
+    "2": null
+   },
+   "settled": null
+  },
+  {
+   "id": "header:Feature",
+   "kind": "header",
+   "values": {
+    "1": null,
+    "2": "Try Your Luck With This Deep One"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:A7",
+   "kind": "clue",
+   "values": {
+    "1": "A Mid-Western State,",
+    "2": "A Mid-Western State."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D33",
+   "kind": "clue",
+   "values": {
+    "1": "Reply (abbr.).",
+    "2": "Reply (abbr.)"
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:D61",
+   "kind": "clue",
+   "values": {
+    "1": "A Canadian Province (abbr.)",
+    "2": "A Canadian Province (abbr.)."
+   },
+   "settled": null
+  },
+  {
+   "id": "clue:A37",
+   "kind": "clue",
+   "values": {
+    "1": null,
+    "2": "Also."
+   },
+   "settled": null
+  }
+ ]
+}

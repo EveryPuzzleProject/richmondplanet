@@ -1,0 +1,94 @@
+{
+ "format": "issue-pairing/1",
+ "version": "pair/1",
+ "issue": "1925-01-31",
+ "made": "2026-12-13T19:57:16Z",
+ "tool": "blitz 0.1.0",
+ "pins": "none",
+ "puzzles": [
+  {
+   "pid": "planet1925-01-31",
+   "title": "Try Your Luck With This Deep One",
+   "size": "15x14",
+   "rule": [
+    "later issue",
+    "same issue"
+   ],
+   "window": [
+    "1925-01-31",
+    "1925-02-07",
+    "1925-02-14"
+   ],
+   "candidates": [
+    {
+     "issue": "1925-02-07",
+     "page": "s0-L000",
+     "scan": "richmond-planet-1925-02-07",
+     "source": "scan",
+     "leaf": 0,
+     "folio": null,
+     "box": [
+      2650,
+      4130,
+      3036,
+      4543
+     ],
+     "by": "key finder pattern fit",
+     "key": "fit:sha256:a4134abf07a2",
+     "mismatches": 8,
+     "lettered": 0.97,
+     "title": "",
+     "answers": {},
+     "relation": "next issue",
+     "era": 0,
+     "distance": 1,
+     "pointer": false,
+     "title_match": false,
+     "rank": [
+      0,
+      1,
+      1,
+      1,
+      8
+     ]
+    }
+   ],
+   "decision": "paired",
+   "paired": {
+    "issue": "1925-02-07",
+    "source": "scan",
+    "scan": "richmond-planet-1925-02-07",
+    "leaf": 0,
+    "page": "s0-L000",
+    "box": [
+     2650,
+     4130,
+     3036,
+     4543
+    ],
+    "by": "key finder pattern fit",
+    "key": "fit:sha256:a4134abf07a2",
+    "mismatches": 8,
+    "relation": "next issue",
+    "pointer": false,
+    "title_match": false
+   }
+  }
+ ],
+ "counts": {
+  "paired": 1,
+  "pinned": 0,
+  "choose": 0,
+  "none": 0
+ },
+ "inputs": {
+  "1925-01-31/count.json": "sha256:6018ee4ffecfa89b48f0dbd56843f6b782b0cd50c2ae0f6690c507a791d4d040",
+  "1925-02-07/count.json": "sha256:39ae87a5638477b259c1d1a7e65b062c053d2f8612de259d14bddc429aa82501",
+  "1925-02-14/count.json": "sha256:838eda3673366c2dfd0ea58704ee49071ddc0761ab4be533e3c5bc9aff4d2ce7",
+  "1925-01-31/pages.json": "sha256:8e9b792cf8a99b2732639b34f715a526e12ea2b859ff75f3c21b49bcb87d3408",
+  "1925-02-07/pages.json": "sha256:fe0c91d3602e0adcf2563813de43a66ecbfdb409b1e0f19602e1a6cf53773ee7",
+  "1925-02-14/pages.json": "sha256:18b9e3e8612ad70307e5c66cdf209b2b92607084904c2c2f9f21da71baf61471",
+  "rules/harvest.json": "sha256:957458f235a84b683ea754b0abfdb23cfa287547f0f2f39d1e0487a40f2b70cc",
+  "rules/pins.tsv": "none"
+ }
+}

@@ -1,0 +1,102 @@
+{
+ "format": "issue-map/1",
+ "issue": "1925-02-28",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:44Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 293573,
+ "seconds": 17.5,
+ "usage": {
+  "input": 8,
+  "output": 1505,
+  "cache_read": 249620,
+  "cache_write": 42440
+ },
+ "dollars": 0.2923,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-a971834af43029f48.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:6ecf56063100532f30158392825f458d843b8e0eb9c085caa4e773e5c880796b"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33161,
+   "source": "sha256:4022a26ff8b09410bb7edc238132631c36d5376b9bf99911332ecc48385b822b"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g4",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b19",
+      "b20",
+      "b21",
+      "b25"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "not said"
+   },
+   "notes": "Puzzle No. 17 by 'Great Bend'; black squares form the figures 1925. HORIZONTAL clues run b19, b20, top of b21; VERTICAL clues in b21 then b25. Answer presumably in next week's issue (not said).",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "97 of 116 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.909,
+     "share_valid": 0.854,
+     "says": "70 of the grid's 77 clue numbers start OCR lines in the areas named (91%, at least 40%); 70 of the 82 numbers read are start squares of the grid (85%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g3",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S",
+    "title": "No. 16"
+   },
+   "notes": "Finder caught only a small part of the solved grid; the full answer grid spans roughly x 2830-3050, y 3870-4180 (No. 16, last week's puzzle) beside block b26.",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "One new crossword (No. 17) and last week's answer grid (No. 16) on the Tabloid Magazine page.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

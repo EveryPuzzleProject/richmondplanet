@@ -1,0 +1,13 @@
+where	wrote	confidence	how	alternative	why
+cell r14c1	?	guess	sight	T	key's bottom-left corner faded/missing; no trace of a letter
+cell r14c14	?	guess	sight	E	key's bottom-right square blank/faded; no trace of a letter
+cell r14c2	O	likely	context	 	only a faint partial mark in the faded bottom row of the key; TOLEDO
+cell r14c3	L	likely	context	 	faint partial mark in faded bottom row of key; TOLEDO / PETAL
+cell r13c5	R	likely	sight	A	key prints R (gives RT for 55 Preposition, SHRD for 49 Fish); misprint? for A
+cell r2c12	O	likely	sight	Q	key letter has a tail, reads like Q/a; TOTAL
+cell r9c10	S	likely	sight	&	smudged in key; TENTHS / TEAS
+A24	Seaweed.	likely	sight		key gives ALGE; misprint? (alga/algae)
+A18	Oration,	likely	sight	Oration.	trailing mark looks like a comma
+A17	Consumed	likely	sight	Consumed.	no period visible after the word
+Author	Corris L. Prior	likely	sight	Corrts L. Prior	name only in a prose credit sentence; worn type
+shape	puzzle grid bottom row	likely	sight		puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key

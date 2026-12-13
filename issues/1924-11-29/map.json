@@ -1,0 +1,103 @@
+{
+ "format": "issue-map/1",
+ "issue": "1924-11-29",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:39Z",
+ "tool": "blitz 0.1.0",
+ "rules": "map/3 sha256:853458b465a0",
+ "model": "claude-opus-5-5",
+ "tokens": 293642,
+ "seconds": 15.5,
+ "usage": {
+  "input": 8,
+  "output": 1239,
+  "cache_read": 249940,
+  "cache_write": 42455
+ },
+ "dollars": 0.2871,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ab9925a83b1c527c0.jsonl): every model call's usage, at list prices",
+ "inputs": {
+  "pages.json": "sha256:76de06e36cfac52cef7157cbddb438b655a65d84da36316d5a6e7133e2981b1d"
+ },
+ "shown": {
+  "s0-L000": {
+   "file": "s0-L000.jpg",
+   "scale": 0.33663,
+   "source": "sha256:90d06ad930fb6809996bb05c7731afe40e26cdb97dcb9b4f1bdebfde8fccd4c8"
+  }
+ },
+ "grids": [
+  {
+   "grid": "s0-L000-g3",
+   "kind": "crossword",
+   "title": "Try Your Luck With This Deep One",
+   "clues": [
+    {
+     "page": "s0-L000",
+     "blocks": [
+      "b21",
+      "b26"
+     ],
+     "set": ""
+    }
+   ],
+   "continuation": [],
+   "solution": {
+    "quote": "",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Intro (b20) names this week's maker. b21 holds the VERTICAL list then the start of HORIZONTAL; HORIZONTAL continues in b26 beside the grid. No pointer printed; answers by the paper's habit appear next week under 'ANSWER TO LAST WEEK'S PUZZLE'.",
+   "checks": [
+    {
+     "check": "clues-text",
+     "ok": true,
+     "page": "s0-L000",
+     "says": "48 of 88 OCR lines start with a clue number; an ACROSS/DOWN heading"
+    },
+    {
+     "check": "numbers-fit",
+     "ok": false,
+     "share_found": 0.814,
+     "share_valid": 0.875,
+     "says": "35 of the grid's 43 clue numbers start OCR lines in the areas named (81%, at least 40%); 35 of the 40 numbers read are start squares of the grid (88%, at least 90%)"
+    }
+   ],
+   "page": "s0-L000"
+  },
+  {
+   "grid": "s0-L000-g1",
+   "kind": "answer grid",
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "clues": [],
+   "continuation": [],
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S",
+    "title": "",
+    "folio": null
+   },
+   "notes": "Solved grid of the 1924-11-22 puzzle (last week's).",
+   "checks": [],
+   "page": "s0-L000"
+  }
+ ],
+ "gridless": [],
+ "doubts": [],
+ "notes": "Page 6 Tabloid Magazine: one new crossword and last week's answer grid.",
+ "counts": {
+  "grids": 2,
+  "gridless": 0,
+  "doubts": 0,
+  "links": 2,
+  "links_failed": 1,
+  "repeats": 0,
+  "repeats_refused": 0,
+  "by_kind": {
+   "crossword": 1,
+   "answer grid": 1
+  }
+ }
+}

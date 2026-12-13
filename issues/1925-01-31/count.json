@@ -1,0 +1,87 @@
+{
+ "format": "issue-count/1",
+ "version": "count/2",
+ "issue": "1925-01-31",
+ "publication": "planet",
+ "made": "2026-12-13T19:56:53Z",
+ "tool": "blitz 0.1.0",
+ "inputs": {
+  "pages.json": "sha256:8e9b792cf8a99b2732639b34f715a526e12ea2b859ff75f3c21b49bcb87d3408",
+  "map.json": "sha256:66c6cf9b1045d8462b18b46d1d1f41c51cfe43b35d810404a11167f8cfff9e84"
+ },
+ "repeats_confirmed": [],
+ "parts_confirmed": [],
+ "puzzles": [
+  {
+   "pid": "planet1925-01-31",
+   "kind": "crossword",
+   "in_scope": true,
+   "scope_why": "the paper's weekly crossword",
+   "title": "Try Your Luck With This Deep One",
+   "grid": "s0-L000-g3",
+   "page": "s0-L000",
+   "twins": [],
+   "size": "15x14",
+   "state": "located",
+   "held": [],
+   "doubts": [
+    "solution-quote: not found in the OCR of s0-L000 (best 0.784)"
+   ],
+   "solution_pointer": {
+    "quote": "we will publish the correct answer to this one",
+    "page": "",
+    "where": "later issue"
+   },
+   "notes": "Stepped outline with notches. HORIZONTAL clues under the grid (b22, b24) continue at the top of the next column (b28); VERTICAL list below in b27, which also covers the right-hand column. b27 and b28 boxes overlap.",
+   "letter_grid": true
+  }
+ ],
+ "answer_grids": [
+  {
+   "id": "s0-L000-g2",
+   "page": "s0-L000",
+   "scan": "richmond-planet-1925-01-31",
+   "leaf": 0,
+   "folio": null,
+   "box": [
+    2591,
+    4055,
+    2981,
+    4451
+   ],
+   "rows": 9,
+   "cols": 9,
+   "filled": true,
+   "title": "ANSWER TO LAST WEEK'S PUZZLE",
+   "answers": {
+    "quote": "ANSWER TO LAST WEEK'S PUZZLE",
+    "title": "",
+    "folio": null
+   },
+   "twins": []
+  }
+ ],
+ "not_puzzles": [],
+ "doubts": [],
+ "counts": {
+  "printed": 1,
+  "by_kind": {
+   "crossword": 1,
+   "cryptic": 0,
+   "variety": 0,
+   "diagramless": 0
+  },
+  "in_scope": 1,
+  "letter_grid": 1,
+  "letter_grid_unknown": 0,
+  "by_state": {
+   "located": 1,
+   "counted": 0,
+   "held": 0,
+   "out": 0
+  },
+  "answer_grids": 1,
+  "not_puzzles": 0,
+  "doubts": 0
+ }
+}

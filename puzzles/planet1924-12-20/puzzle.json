@@ -1,0 +1,321 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1924-12-20",
+ "publication": "planet",
+ "issue": "1924-12-20",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 11,
+  "rows": 11
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1924-12-20",
+   "scan": "richmond-planet-1924-12-20",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1558,
+    3512,
+    2346,
+    4103
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:64b9ee632208): its quad's bounding box, grid s0-L000-g2 11x11",
+   "grid": "s0-L000-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1924-12-20",
+   "scan": "richmond-planet-1924-12-20",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1509,
+    3273,
+    3147,
+    4687
+   ],
+   "area_from": "OCR text blocks b17, b20, b23, b26 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b17",
+    "b20",
+    "b23",
+    "b26"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1924-12-27",
+   "scan": "richmond-planet-1924-12-27",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2616,
+    3636,
+    3002,
+    4044
+   ],
+   "area_from": "the grid finder (s0-L000-g1): 0 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:2b35782e194b498bbb1234a24b5ac65ea14d5b0903c0dbd4f60bb6952470abc1",
+  "map_json": "sha256:099970b966cebcc136c97df6bc16138a690efa97d1bef44d1e7be5103985e7eb",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1924-12-20/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "shipped",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1924-12-27 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:29:01Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:29:02Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:33:54Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "170 values agreed, 0 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:33:56Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 36, loose 10, page only 0; squares grid tight, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:33:56Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "8 passed, 0 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:33:56Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T20:48:43Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: planet1924-12-20 (its date's next free letter (pinned in fixes/xdids.tsv)), batch planet-1924-25; edition made, manifest held (not-published: the edition of the batch planet-1924-25 has not been published)",
+   "state": "shipped"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "ship",
+  "grade": "clean",
+  "held": [],
+  "waits": [],
+  "solved_not_read": [
+   "clue:A14"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [],
+  "doubts": [
+   {
+    "value": "clue:A14",
+    "reading": 1,
+    "where": "A14",
+    "wrote": "Prefix meaning not.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "ink blot over the e of Prefix"
+   },
+   {
+    "value": "header:Title",
+    "reading": 1,
+    "where": "Title",
+    "wrote": "Try Your Luck With This Deep One",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "newspaper headline over the puzzle; may be a recurring heading rather than the puzzle title"
+   },
+   {
+    "value": "clue:A14",
+    "reading": 2,
+    "where": "A14",
+    "wrote": "Prefix meaning not.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "ink blot over \"e\" of Prefix"
+   },
+   {
+    "value": "clue:A23",
+    "reading": 2,
+    "where": "A23",
+    "wrote": "First two letters of the largest animal (not a word).",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "blot inside \"animal\""
+   },
+   {
+    "value": "header:Author",
+    "reading": 2,
+    "where": "Author",
+    "wrote": "Alex Franz",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "name is in the intro text (\"arranged by Alex Franz\"), no separate byline"
+   },
+   {
+    "value": "clue:D21",
+    "reading": 2,
+    "where": "D21",
+    "wrote": "Japanese count",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Japanese count.",
+    "why": "no period visible; smudge after \"Japanese\""
+   }
+  ],
+  "waits_on": [],
+  "numbers": {
+   "r1c1": 1,
+   "r1c3": 2,
+   "r1c4": 3,
+   "r1c6": 4,
+   "r1c8": 5,
+   "r1c9": 6,
+   "r1c11": 7,
+   "r2c3": 8,
+   "r2c5": 9,
+   "r2c7": 10,
+   "r3c1": 11,
+   "r3c4": 12,
+   "r3c10": 13,
+   "r4c3": 14,
+   "r4c8": 15,
+   "r4c9": 16,
+   "r5c2": 17,
+   "r5c5": 18,
+   "r5c7": 19,
+   "r5c9": 20,
+   "r5c10": 21,
+   "r6c1": 22,
+   "r7c2": 23,
+   "r7c5": 24,
+   "r7c9": 25,
+   "r8c1": 26,
+   "r8c3": 27,
+   "r8c4": 28,
+   "r8c8": 29,
+   "r8c11": 30,
+   "r9c1": 31,
+   "r9c4": 32,
+   "r9c5": 33,
+   "r9c7": 34,
+   "r9c10": 35,
+   "r10c3": 36,
+   "r10c9": 37,
+   "r11c1": 38,
+   "r11c8": 39
+  },
+  "transcription": "sha256:7832c8a2625ce9bce2f83f429df3e4d6105259152a4d756b43dae539ea4ae463",
+  "inputs": {
+   "readings/1.xd": "sha256:6663d4f2aa52870e1e818fc46ab35cdd568d7a2a36153363df6957ac82026211",
+   "readings/1.doubts.tsv": "sha256:fbad52e77ccd5135a968c22bde6a65847af5a69ac8589898b448273cd8f8868b",
+   "readings/2.xd": "sha256:6663d4f2aa52870e1e818fc46ab35cdd568d7a2a36153363df6957ac82026211",
+   "readings/2.doubts.tsv": "sha256:6e86b53d7938db2555017b80d6a2d88a1cc7f98f5d32b7bc147ed835fea21f01",
+   "compare.json": "sha256:6bd6b082a918d3419d0e91a4a9ed4fca871730ad18369eeac8d63b25240d5c4a",
+   "trace.json": "sha256:ec7fa59cddde9536cef84e9411032087cf668b1f3b6b8b52150dc2053c006871",
+   "checks.json": "sha256:61c49433f0bf0f9e070d770e6394678584cdcb2da470cb0f43a41bd77bfc6e90",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+  }
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T20:48:43Z",
+  "xdid": "planet1924-12-20",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "planet-1924-25",
+  "xd": "xd/planet1924-12-20.xd",
+  "xd_sha256": "sha256:971d16ea1726ebebe04844f866ca27ff23bc701a55c95437e061eb5d31e09717",
+  "xd_fp": "67d8709d8cbd",
+  "transcription": "sha256:7832c8a2625ce9bce2f83f429df3e4d6105259152a4d756b43dae539ea4ae463",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1924-12-20",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/planet1924-12-20.xd",
+   "sha256": "971d16ea1726ebebe04844f866ca27ff23bc701a55c95437e061eb5d31e09717",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch planet-1924-25 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+gf708000",
+   "ship": "ship/1",
+   "decide": "decide/6",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "9327091f78c4763e"
+  },
+  "grade": "clean"
+ }
+}

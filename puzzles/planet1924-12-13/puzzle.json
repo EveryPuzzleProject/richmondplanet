@@ -1,0 +1,476 @@
+{
+ "format": "puzzle-folder/1",
+ "id": "planet1924-12-13",
+ "publication": "planet",
+ "issue": "1924-12-13",
+ "kind": "crossword",
+ "grid_size": {
+  "cols": 15,
+  "rows": 13
+ },
+ "title_printed": "Try Your Luck With This Deep One",
+ "pages": [
+  {
+   "source": "scan:richmond-planet-1924-12-13",
+   "scan": "richmond-planet-1924-12-13",
+   "leaf": 0,
+   "role": "grid",
+   "folio": null,
+   "area": [
+    1489,
+    3413,
+    2279,
+    4033
+   ],
+   "area_from": "the grid finder (answer-layout stage, record sha256:49b617250236): its quad's bounding box, grid s0-L000-g2 13x15",
+   "grid": "s0-L000-g2",
+   "twins": [],
+   "how": "tier one found the grid; the issue map's model said what it is"
+  },
+  {
+   "source": "scan:richmond-planet-1924-12-13",
+   "scan": "richmond-planet-1924-12-13",
+   "leaf": 0,
+   "role": "clues",
+   "folio": null,
+   "area": [
+    1465,
+    3188,
+    3224,
+    4604
+   ],
+   "area_from": "OCR text blocks b30, b25, b27 of s0-L000 (issue-pages/5)",
+   "blocks": [
+    "b30",
+    "b25",
+    "b27"
+   ],
+   "how": "the issue map's model named these blocks; code checked them (map.json checks)"
+  },
+  {
+   "source": "scan:richmond-planet-1924-12-20",
+   "scan": "richmond-planet-1924-12-20",
+   "leaf": 0,
+   "role": "solution",
+   "area": [
+    2636,
+    3708,
+    3036,
+    4128
+   ],
+   "area_from": "the grid finder (s0-L000-g1): 1 squares disagree with the puzzle's",
+   "how": "paired (pair/1): next issue; 1 candidate(s) in the window"
+  }
+ ],
+ "located_by": {
+  "how": "the harvest's issue map (blitz harvest count)",
+  "version": "count/2",
+  "pages_json": "sha256:0793d121dabf514c1abb01a5f0e92e89e98b3670889ccf127093dd66235c6e8f",
+  "map_json": "sha256:9f4ba9afef73c68638bfcebe4d4d2f92526ff2ea0ccf6fbecd2c8a3eb9ad3659",
+  "map_model": "claude-opus-5-5",
+  "map_rules": "map/3 sha256:853458b465a0",
+  "solution_pointer": {
+   "quote": "",
+   "page": "",
+   "where": "not said"
+  },
+  "doubts": [],
+  "pairing": {
+   "version": "pair/1",
+   "decision": "paired",
+   "pairing_json": "issues/1924-12-13/pairing.json"
+  }
+ },
+ "batches": [],
+ "state": "held",
+ "log": [
+  {
+   "at": "2026-12-13T19:31:51Z",
+   "step": "count",
+   "tool": "blitz 0.1.0",
+   "state": "located",
+   "says": "crossword, located; 2 page(s)"
+  },
+  {
+   "at": "2026-12-13T19:32:20Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1924-12-20 leaf 0"
+  },
+  {
+   "at": "2026-12-13T20:28:59Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 1 by claude-opus-5-5 (reader)"
+  },
+  {
+   "at": "2026-12-13T20:29:00Z",
+   "step": "read",
+   "tool": "blitz 0.1.0",
+   "says": "reading 2 by claude-opus-5-5 (reader)",
+   "state": "read"
+  },
+  {
+   "at": "2026-12-13T20:33:50Z",
+   "step": "compare",
+   "tool": "blitz 0.1.0",
+   "says": "267 values agreed, 6 differ (readings 1 and 2)"
+  },
+  {
+   "at": "2026-12-13T20:33:53Z",
+   "step": "trace",
+   "tool": "blitz 0.1.0",
+   "says": "clues tight 56, loose 17, page only 0; squares grid loose, solution tight (xword-ocr==1.0.1)"
+  },
+  {
+   "at": "2026-12-13T20:33:53Z",
+   "step": "checks",
+   "tool": "blitz 0.1.0",
+   "says": "7 passed, 1 failed, 1 skipped"
+  },
+  {
+   "at": "2026-12-13T20:33:54Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: TOO (r7c12-14, numbered 37 in the grid) has no printed across clue; reading 2: printed down clue number 32 does not match the grid numbering: the down slot starting at printed square 31 has no clue numbered 31",
+   "state": "held"
+  }
+ ],
+ "decision": {
+  "version": "decide/6",
+  "decision": "hold",
+  "grade": null,
+  "held": [
+   "shape: reading 1: TOO (r7c12-14, numbered 37 in the grid) has no printed across clue; reading 2: printed down clue number 32 does not match the grid numbering: the down slot starting at printed square 31 has no clue numbered 31"
+  ],
+  "waits": [
+   "header:Title: the readings differ (not adjudicated)",
+   "header:Feature: the readings differ (not adjudicated)",
+   "clue:A7: the readings differ (not adjudicated)",
+   "clue:D33: the readings differ (not adjudicated)",
+   "clue:D61: the readings differ (not adjudicated)",
+   "clue:A37: the readings differ (not adjudicated)",
+   "check labels-match: 72 clues for 73 slots; no clue for A37, D31; no slot for D32",
+   "clue:D32: reading 1 proposes 'The first woman.' be corrected to 'D31' (a period, a space removed, other: '1', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+  ],
+  "solved_not_read": [
+   "clue:D28"
+  ],
+  "settled_by_model": [],
+  "called_by_person": [],
+  "typed": [],
+  "misprints": [],
+  "misprints_proposed": [],
+  "misprints_waiting": [
+   {
+    "value": "clue:D32",
+    "printed": "The first woman.",
+    "meant": "D31",
+    "by": "reading 1",
+    "why": "misprint? printed label 32 but the slot it fits (EVE) is numbered 31 in the grid; no D31 clue printed",
+    "class": "a period, a space removed, other: '1', other: '3'",
+    "applies": false,
+    "unconfirmed": false
+   }
+  ],
+  "key_letters_from_sense": [],
+  "marked_wrong": [],
+  "unsettled": [
+   "header:Title",
+   "header:Feature",
+   "clue:A7",
+   "clue:D33",
+   "clue:D61",
+   "clue:A37"
+  ],
+  "doubts": [
+   {
+    "value": "clue:D32",
+    "reading": 1,
+    "where": "D32",
+    "wrote": "The first woman.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D31",
+    "why": "misprint? printed label 32 but the slot it fits (EVE) is numbered 31 in the grid; no D31 clue printed"
+   },
+   {
+    "value": "clue:A7",
+    "reading": 1,
+    "where": "A7",
+    "wrote": "A Mid-Western State,",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A Mid-Western State.",
+    "why": "smudge: end mark looks like a comma"
+   },
+   {
+    "value": "clue:D13",
+    "reading": 1,
+    "where": "D13",
+    "wrote": "To stick fast.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "18 as label",
+    "why": "label's 3 looks like 8 (worn type); \"stick\" overprinted"
+   },
+   {
+    "value": "clue:D28",
+    "reading": 1,
+    "where": "D28",
+    "wrote": "Not out.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Not cut.",
+    "why": "smudge over \"out\"; IN in the key"
+   },
+   {
+    "value": "clue:D61",
+    "reading": 1,
+    "where": "D61",
+    "wrote": "A Canadian Province (abbr.)",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A Canadian Province (abbr).",
+    "why": "smudge over \"(abbr.)\" and \"Province\""
+   },
+   {
+    "value": "clue:D23",
+    "reading": 1,
+    "where": "D23",
+    "wrote": "Twelve o'clock in the day.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudge over \"Twelve\""
+   },
+   {
+    "value": "cell:r9c6",
+    "reading": 1,
+    "where": "cell r9c6",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "G",
+    "why": "hand-lettered key C with a hook looks like G; PACE/TERRACE"
+   },
+   {
+    "value": "clue:D22",
+    "reading": 1,
+    "where": "D22",
+    "wrote": "A raised level platform of earth",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "A raised level platform of earth.",
+    "why": "line runs to column edge; final period not visible"
+   },
+   {
+    "value": "clue:A20",
+    "reading": 1,
+    "where": "A20",
+    "wrote": "Small bones attached to the jaw",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "Small bones attached to the jaw.",
+    "why": "line runs to column edge; no period visible"
+   },
+   {
+    "value": "shape",
+    "reading": 1,
+    "where": "shape",
+    "wrote": "A37 has no clue",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "TOO (r7c12-14, numbered 37 in the grid) has no printed across clue"
+   },
+   {
+    "value": "header:Feature",
+    "reading": 2,
+    "where": "Feature",
+    "wrote": "Try Your Luck With This Deep One",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "Title: Try Your Luck With This Deep One",
+    "why": "same heading over the other week's puzzle on the solution page, so read as a recurring feature heading, not a title"
+   },
+   {
+    "value": "cell:r9c6",
+    "reading": 2,
+    "where": "cell r9c6",
+    "wrote": "C",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "G",
+    "why": "key letter at reduced size looks like G; enlarged it reads C (PACE, TERRACE)"
+   },
+   {
+    "value": "clue:D32",
+    "reading": 2,
+    "where": "D32",
+    "wrote": "The first woman.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "misprint? printed as 32, but its slot (EVE) starts at grid square numbered 31 (r6c3); 32 is an across-only square"
+   },
+   {
+    "value": "shape",
+    "reading": 2,
+    "where": "shape",
+    "wrote": "D32",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "D31",
+    "why": "printed down clue number 32 does not match the grid numbering: the down slot starting at printed square 31 has no clue numbered 31"
+   },
+   {
+    "value": "clue:D28",
+    "reading": 2,
+    "where": "D28",
+    "wrote": "Not out.",
+    "confidence": "likely",
+    "how": "context",
+    "alternative": "",
+    "why": "smudged second word, traces only"
+   },
+   {
+    "value": "clue:A20",
+    "reading": 2,
+    "where": "A20",
+    "wrote": "Small bones attached to the jaw",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "no period visible; text runs to the column rule"
+   },
+   {
+    "value": "clue:D61",
+    "reading": 2,
+    "where": "D61",
+    "wrote": "A Canadian Province (abbr.).",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged, capital P and closing punctuation blurred"
+   },
+   {
+    "value": "clue:D44",
+    "reading": 2,
+    "where": "D44",
+    "wrote": "One who kills.",
+    "confidence": "likely",
+    "how": "sight",
+    "alternative": "",
+    "why": "smudged word kills"
+   }
+  ],
+  "waits_on": [
+   {
+    "value": "header:Title",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "header:Feature",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A7",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D33",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D61",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:A37",
+    "why": "the readings differ (not adjudicated)"
+   },
+   {
+    "value": "clue:D32",
+    "why": "reading 1 proposes 'The first woman.' be corrected to 'D31' (a period, a space removed, other: '1', other: '3'): a person confirms it with a misprint call, or keeps the print with a reading call"
+   }
+  ],
+  "numbers": {
+   "r1c1": 1,
+   "r1c2": 2,
+   "r1c3": 3,
+   "r1c4": 4,
+   "r1c5": 5,
+   "r1c6": 6,
+   "r1c9": 7,
+   "r1c10": 8,
+   "r1c11": 9,
+   "r1c12": 10,
+   "r1c13": 11,
+   "r1c14": 12,
+   "r1c15": 13,
+   "r2c1": 14,
+   "r2c8": 15,
+   "r2c10": 16,
+   "r3c1": 17,
+   "r3c7": 18,
+   "r3c9": 19,
+   "r3c11": 20,
+   "r4c3": 21,
+   "r4c6": 22,
+   "r4c10": 23,
+   "r4c12": 24,
+   "r5c4": 25,
+   "r5c5": 26,
+   "r5c9": 27,
+   "r5c11": 28,
+   "r6c1": 29,
+   "r6c2": 30,
+   "r6c3": 31,
+   "r6c5": 32,
+   "r6c8": 33,
+   "r6c13": 34,
+   "r6c14": 35,
+   "r7c2": 36,
+   "r7c12": 37,
+   "r8c1": 38,
+   "r8c5": 39,
+   "r8c7": 40,
+   "r8c9": 41,
+   "r8c11": 42,
+   "r8c13": 43,
+   "r8c15": 44,
+   "r9c4": 45,
+   "r9c9": 46,
+   "r9c12": 47,
+   "r10c3": 48,
+   "r10c6": 49,
+   "r10c8": 50,
+   "r10c12": 51,
+   "r10c13": 52,
+   "r11c1": 53,
+   "r11c2": 54,
+   "r11c5": 55,
+   "r11c7": 56,
+   "r11c11": 57,
+   "r11c14": 58,
+   "r12c1": 59,
+   "r12c6": 60,
+   "r12c10": 61,
+   "r13c1": 62,
+   "r13c9": 63
+  },
+  "transcription": "sha256:a05926e7ddfbe8874a9fead96269a8270180baae3f2680d760f7aaba30653816",
+  "inputs": {
+   "readings/1.xd": "sha256:0030cdc2d540c339b0f68944813e07af1af5056a24e751e6c86b1b2c46a39fec",
+   "readings/1.doubts.tsv": "sha256:eee4ca654378a2ab0291cb6848d064243556787fa301ba2995e38c4e83cfa3df",
+   "readings/2.xd": "sha256:87e629f2b0dddc6dd171e88e621bebf94e963416a505cc302787108ddfc399fb",
+   "readings/2.doubts.tsv": "sha256:ea62c70e453b4eecf99cb0c7b4ef9ad9ea3cc67a7df16e323e97d6be28200218",
+   "compare.json": "sha256:e96ef7840ba9c190eaad4db89665ddabadefc2ecff2a19e565199853188c76bc",
+   "trace.json": "sha256:8623a87fa10dbdc46fb3d438d7cc1e894bd3e521271f7a6deb466ea3026352d5",
+   "checks.json": "sha256:c25b67ee3f43d53aedb716ba1b1a77cb3fc1115a1b947269c2d9a20663100764",
+   "calls.jsonl": null,
+   "../../rules/run.json": "sha256:ee9ff78e4c6b00ae91dbc767a87e3d4556f551bb346faaafc6bbc6423d9fe7ec"
+  }
+ }
+}

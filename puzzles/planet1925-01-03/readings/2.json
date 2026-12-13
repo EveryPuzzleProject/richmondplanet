@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:2a84a41f612e1bc9b7d8f7f40f7629c33089f0e919d617e816c1707dc3d3690c",
+  "s2-leaf0000": "sha256:8722804401a5e6aea6a05603ae93eba3f7689c96ae09d5873b3b463c6c5436ac"
+ },
+ "tokens": 1099360,
+ "seconds": 138.0,
+ "made": "2026-12-13T20:29:05Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:abf729cfd15247ba87106396ac0ab92ee1653c5b772e9058130a661b529ba08e",
+ "doubts": "sha256:904c2d77fc0877b287246264e3d075fbc9c6a34d55f4db47a28fee0ec7e4f6fc",
+ "notes": "GRID: 13x13 (across by down), puzzle \"Try Your Luck With This Deep One\", The Richmond Planet.\n\nSolution: the \"Answer to Last Week's Puzzle\" grid on s2-leaf0000 (the one outlined). Its black-square pattern matches this puzzle's grid exactly, square for square, and its words fit the clues.\n\nNumbering: the printed grid gives no number to r9c2, which starts the down word DAB (r9-r11 c2); DAB has no printed clue. Because of this the printed numbers from 36 on differ from standard numbering. The grid also prints no \"46\" in r11c7, though the down clue 46 (Ante Christum, AC) belongs to that slot; written as D46. Two down clues are printed as 38; the second (Texture of thread-like materials, WEB) is written D39. Across clues 45 and 44 are printed in that order and kept so. A white mark (ornament/damage) sits in black square r11c5.\n\nWords with no printed clue: DAB (down, r9c2).\n\nSELF-CHECK: script over out.xd: 28 across slots / 28 across clues, 33 clued down slots + 1 unclued (DAB) / 33 down clues; all answer lengths match slots; all answers match grid letters; clue numbers match the printed numbering (36+ follow the printed grid, not standard numbering, by design).\n",
+ "usage": {
+  "input": 26,
+  "output": 14861,
+  "cache_read": 1020643,
+  "cache_write": 63830
+ },
+ "dollars": 0.8206,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-ade6fa2e293a15f11.jsonl): every model call's usage, at list prices"
+}

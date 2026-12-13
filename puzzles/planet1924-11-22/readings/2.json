@@ -1,0 +1,28 @@
+{
+ "reading": 2,
+ "role": "reader",
+ "model": "claude-opus-5-5",
+ "rules": "read/3 sha256:57e513539fe4",
+ "pages": {
+  "leaf0000": "sha256:ddb26d6781be29efa38f3b737f55cf39dcbbd28ac592289961d08d6dcfcef4da",
+  "s2-leaf0000": "sha256:90d06ad930fb6809996bb05c7731afe40e26cdb97dcb9b4f1bdebfde8fccd4c8"
+ },
+ "tokens": 2882870,
+ "seconds": 169.5,
+ "made": "2026-12-13T20:28:56Z",
+ "tool": "blitz 0.1.0",
+ "xd": "sha256:887457bf44437e569f455b3a975b8cb6bc772a64637ef2e33f619d1403b58d88",
+ "doubts": "sha256:5d5f853dc64b99066a90338e80466ef07921263b7a164afa9500abecfe99cf43",
+ "notes": "GRID: 13x13 (counted on the puzzle grid on leaf0000; the key on s2-leaf0000 is also 13x13).\n\n- Solution used: \"ANSWER TO LAST WEEK'S PUZZLE\" on s2-leaf0000 (the one outlined). Its black squares match this puzzle's grid square for square, and its words fit the clues (LEOPOLD, FRUIT, BROOM, MONITOR ...), so it is this puzzle's key.\n- Headline \"Try Your Luck With This Deep One\"; intro says the puzzle was composed by Professor J. B. Ross. No separate credit line, so no Byline.\n- Clue lists are headed VERTICAL (downs) and HORIZONTAL (acrosses); the Horizontal list runs from the bottom of the middle column into the column on the right.\n- Misprinted clue numbers: Horizontal \"2 Southern State (abbre)\" is slot 4 across; Vertical \"38 Frame work of the body\" is slot 39 down; Vertical \"52 Toward\" is slot 53 down. Written under the slot numbers, listed in doubts.\n- Word with no printed clue: 42 down KEN (column 1, rows 10-12). The Vertical list has a blank gap between 40 and 43 where it would go.\n- 12 down reads ILT in the key (clue \"Nothing\"); written as printed.\n- Key letters r13c8 (R or E) is in an odd hand; r12c10 is printed like \"!\" (I).\n- No circled or shaded letter squares.\n\nSELF-CHECK: work/check.py over out.xd: 13x13, every row 13 wide; 34 across clues for 34 across slots, 33 down clues for 34 down slots (D42 unclued, as printed); all clue numbers are slots in the grid and all 67 answers match their slots' letters and lengths.\n",
+ "usage": {
+  "input": 62,
+  "output": 16331,
+  "cache_read": 2789025,
+  "cache_write": 77452
+ },
+ "dollars": 1.2719,
+ "models": [
+  "claude-opus-5-5"
+ ],
+ "dollars_from": "the subagent transcript (agent-addd2bb8fc9d7a85c.jsonl): every model call's usage, at list prices"
+}
