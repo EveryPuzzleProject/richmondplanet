@@ -22,7 +22,7 @@
     2338,
     4206
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (split in three: 11x7, 7x6, 4x7); top-left corner rule faint; blacks read cleanly) stage, record ?): its quad's bounding box, grid s0-L000-g5 13x13",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (split in three: 11x7, 7x6, 4x7); top-left corner rule faint; blacks read cleanly) stage, record ?): its quad's bounding box, grid s0-L000-g5 13x13",
    "grid": "s0-L000-g5",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -181,6 +181,19 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 4 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g5 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (split in three: 11x7, 7x6, 4x7); top-left corner rule faint; blacks read cleanly) stage, record ?): its quad's bounding box, grid s0-L000-g5 13x13)"
+  },
+  {
+   "at": "2026-12-13T21:47:22Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 3 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -189,7 +202,6 @@
   "grade": null,
   "held": [],
   "waits": [
-   "header:Title: publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
    "no box on the page for 1 clue(s): A1",
    "clue:A14: reading 1 proposes 'art' be corrected to 'part' (the printed word is a real spelling): a person confirms it with a misprint call, or keeps the print with a reading call",
    "clue:D38: reading 1 proposes '(Europe' be corrected to '(Europe)' (other: ')'): a person confirms it with a misprint call, or keeps the print with a reading call"
@@ -415,11 +427,6 @@
   ],
   "waits_on": [
    {
-    "value": "header:Title",
-    "why": "publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
-    "kind": "rule"
-   },
-   {
     "value": "clue:A1",
     "why": "no box on the page",
     "kind": "nobox"
@@ -496,16 +503,25 @@
    "r13c6": 58,
    "r13c10": 59
   },
-  "rule_proposed": {
-   "rule": "standing_headings",
-   "name": "Try Your Luck With This Deep One",
-   "said": "Try Your Luck With This Deep One",
-   "as": "Feature",
-   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
-   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
-   "decided": null
-  },
-  "transcription": "sha256:81ac6732115928e13df611cac52ae34b9663d56bab00a165da8f7e23e46bf152",
+  "rule_applied": [
+   {
+    "rule": "standing_headings",
+    "name": "Try Your Luck With This Deep One",
+    "said": "Try Your Luck With This Deep One",
+    "as": "Title",
+    "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (19 puzzles), the same each week; the owner decided it is each puzzle's Title (not a standing Feature heading), so readers who wrote it as a Feature are answered by the rule",
+    "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+    "decided": {
+     "by": "owner",
+     "at": "2026-12-13",
+     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+     "question": "Should \"Try Your Luck With This Deep One\" be the Title on all 19 Richmond Planet puzzles that print it, from 1924-11-22 to 1925-08-15?",
+     "words": "yes to both, title on all 19",
+     "note": "the other yes was to a GAMES dev session's question"
+    }
+   }
+  ],
+  "transcription": "sha256:37b31297a84f26b09c46cce8f0d097289d4b51498853865cefea858771d520eb",
   "inputs": {
    "readings/1.xd": "sha256:4334525fca46539d082acb29bad9e71da110441f1384f1f4bc3f25ef9969795c",
    "readings/1.doubts.tsv": "sha256:045602f472f487ee0a36e87908360d63e46c6c1304095aab34c26c2133539568",
@@ -515,7 +531,10 @@
    "trace.json": "sha256:8c9220960965294932be43acec45849d53b4815dc546b4c2a1c0c7f9262642b3",
    "checks.json": "sha256:58f7abeeb6c4d1bd4b6a18f36eeb9484a87e2e1de3c6e7f2c47de7d394d14d15",
    "calls.jsonl": "sha256:19d11f5381a2a334f300c46bab155b39c0a3ea0c62a9ceeb580bc528d304aff7",
-   "../../rules/run.json": "sha256:44144f99b4153d59721c8abb2bc299ebbaff1c3031419b5a78746d284a51a797"
+   "../../rules/run.json": "sha256:7d31a9be1e4c0d07759016a3da9b3dd7a3b539b1a4bd54515ffb743f6c719264"
   }
+ },
+ "pages_provenance_only_since": {
+  "sha256:7222642f2751c0faa7a394f1cde1655180cf9b9c90e18aaef7730516febee392": "sha256:85a21971d07b92df5b08d312910b1ab036891fa9efb5f34d7166e6b0ffc48e45"
  }
 }

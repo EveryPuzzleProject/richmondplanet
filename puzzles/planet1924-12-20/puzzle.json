@@ -83,7 +83,7 @@
   }
  },
  "batches": [],
- "state": "waiting",
+ "state": "settled",
  "log": [
   {
    "at": "2026-12-13T19:31:51Z",
@@ -155,16 +155,35 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:47:06Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T21:47:56Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "reshipped: planet1924-12-20 (the id it shipped with), batch planet-1924-25; edition made, manifest held (not-published: the edition of the batch planet-1924-25 has not been published)",
+   "state": "shipped"
+  },
+  {
+   "at": "2026-12-13T21:50:49Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
   }
  ],
  "decision": {
   "version": "decide/7",
-  "decision": "wait",
-  "grade": null,
+  "decision": "ship",
+  "grade": "clean",
   "held": [],
-  "waits": [
-   "header:Title: publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes"
-  ],
+  "waits": [],
   "solved_not_read": [
    "clue:A14"
   ],
@@ -239,13 +258,7 @@
     "why": "no period visible; smudge after \"Japanese\""
    }
   ],
-  "waits_on": [
-   {
-    "value": "header:Title",
-    "why": "publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
-    "kind": "rule"
-   }
-  ],
+  "waits_on": [],
   "numbers": {
    "r1c1": 1,
    "r1c3": 2,
@@ -287,16 +300,25 @@
    "r11c1": 38,
    "r11c8": 39
   },
-  "rule_proposed": {
-   "rule": "standing_headings",
-   "name": "Try Your Luck With This Deep One",
-   "said": "Try Your Luck With This Deep One",
-   "as": "Feature",
-   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
-   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
-   "decided": null
-  },
-  "transcription": "sha256:7832c8a2625ce9bce2f83f429df3e4d6105259152a4d756b43dae539ea4ae463",
+  "rule_applied": [
+   {
+    "rule": "standing_headings",
+    "name": "Try Your Luck With This Deep One",
+    "said": "Try Your Luck With This Deep One",
+    "as": "Title",
+    "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (19 puzzles), the same each week; the owner decided it is each puzzle's Title (not a standing Feature heading), so readers who wrote it as a Feature are answered by the rule",
+    "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+    "decided": {
+     "by": "owner",
+     "at": "2026-12-13",
+     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+     "question": "Should \"Try Your Luck With This Deep One\" be the Title on all 19 Richmond Planet puzzles that print it, from 1924-11-22 to 1925-08-15?",
+     "words": "yes to both, title on all 19",
+     "note": "the other yes was to a GAMES dev session's question"
+    }
+   }
+  ],
+  "transcription": "sha256:21e97ffa6ec04f04301e56be42b979ad273a95b4810d203c47344e9eafe98a28",
   "inputs": {
    "readings/1.xd": "sha256:6663d4f2aa52870e1e818fc46ab35cdd568d7a2a36153363df6957ac82026211",
    "readings/1.doubts.tsv": "sha256:fbad52e77ccd5135a968c22bde6a65847af5a69ac8589898b448273cd8f8868b",
@@ -306,20 +328,59 @@
    "trace.json": "sha256:ec7fa59cddde9536cef84e9411032087cf668b1f3b6b8b52150dc2053c006871",
    "checks.json": "sha256:61c49433f0bf0f9e070d770e6394678584cdcb2da470cb0f43a41bd77bfc6e90",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:44144f99b4153d59721c8abb2bc299ebbaff1c3031419b5a78746d284a51a797"
+   "../../rules/run.json": "sha256:7d31a9be1e4c0d07759016a3da9b3dd7a3b539b1a4bd54515ffb743f6c719264"
   }
  },
- "ships": [],
+ "ships": [
+  {
+   "version": "ship/1",
+   "at": "2026-12-13T20:48:43Z",
+   "xdid": "planet1924-12-20",
+   "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+   "batch": "planet-1924-25",
+   "xd": "xd/planet1924-12-20.xd",
+   "xd_sha256": "sha256:971d16ea1726ebebe04844f866ca27ff23bc701a55c95437e061eb5d31e09717",
+   "xd_fp": "67d8709d8cbd",
+   "transcription": "sha256:7832c8a2625ce9bce2f83f429df3e4d6105259152a4d756b43dae539ea4ae463",
+   "headers": [
+    {
+     "header": "Date",
+     "value": "1924-12-20",
+     "from": "puzzle.json issue (the harvest's issue date)"
+    }
+   ],
+   "edition": {
+    "status": "made",
+    "path": "edition/planet1924-12-20.xd",
+    "sha256": "971d16ea1726ebebe04844f866ca27ff23bc701a55c95437e061eb5d31e09717",
+    "held": [],
+    "kinds": []
+   },
+   "manifest": {
+    "status": "held",
+    "why": "not-published: the edition of the batch planet-1924-25 has not been published",
+    "updated_at": "2026-12-13"
+   },
+   "tools": {
+    "blitz": "blitz 0.1.0+gf708000",
+    "ship": "ship/1",
+    "decide": "decide/6",
+    "trace": "xword-ocr==1.0.1",
+    "edition": "9327091f78c4763e"
+   },
+   "grade": "clean"
+  }
+ ],
  "shipped": {
   "version": "ship/1",
-  "at": "2026-12-13T20:48:43Z",
+  "at": "2026-12-13T21:47:55Z",
   "xdid": "planet1924-12-20",
-  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "xdid_from": "the id it shipped with",
   "batch": "planet-1924-25",
   "xd": "xd/planet1924-12-20.xd",
-  "xd_sha256": "sha256:971d16ea1726ebebe04844f866ca27ff23bc701a55c95437e061eb5d31e09717",
-  "xd_fp": "67d8709d8cbd",
-  "transcription": "sha256:7832c8a2625ce9bce2f83f429df3e4d6105259152a4d756b43dae539ea4ae463",
+  "xd_sha256": "sha256:07a7139e31c6e8734f5874136d516de3d191932e20db84bdb8c4a881758cf409",
+  "xd_fp": "6ca70656026e",
+  "transcription": "sha256:0b812380a9eeb05b25dfc7e4379015b6447a1228c05a97f7db8441534a562f3e",
   "headers": [
    {
     "header": "Date",
@@ -330,7 +391,7 @@
   "edition": {
    "status": "made",
    "path": "edition/planet1924-12-20.xd",
-   "sha256": "971d16ea1726ebebe04844f866ca27ff23bc701a55c95437e061eb5d31e09717",
+   "sha256": "07a7139e31c6e8734f5874136d516de3d191932e20db84bdb8c4a881758cf409",
    "held": [],
    "kinds": []
   },
@@ -340,20 +401,12 @@
    "updated_at": "2026-12-13"
   },
   "tools": {
-   "blitz": "blitz 0.1.0+gf708000",
+   "blitz": "blitz 0.1.0+g120130c",
    "ship": "ship/1",
-   "decide": "decide/6",
+   "decide": "decide/7",
    "trace": "xword-ocr==1.0.1",
    "edition": "9327091f78c4763e"
   },
   "grade": "clean"
- },
- "withdrawn": {
-  "at": "2026-12-13",
-  "made": "2026-12-13T21:10:19Z",
-  "why": "its Title is the paper's standing heading 'Try Your Luck With This Deep One', which run.json says is not a title; it waits on the proposed standing_headings rule (the owner's call), then ships again from the rule (review of richmondplanet #1)",
-  "by": "Claude, for the PM session's review",
-  "xd": "xd/planet1924-12-20.xd",
-  "xd_sha256": "sha256:971d16ea1726ebebe04844f866ca27ff23bc701a55c95437e061eb5d31e09717"
  }
 }

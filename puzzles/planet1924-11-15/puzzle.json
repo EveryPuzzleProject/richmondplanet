@@ -167,6 +167,13 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 4 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:47:00Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 4 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {
@@ -418,7 +425,7 @@
    "trace.json": "sha256:99eb6ff7650fd84b21150ae7c1803a7d09b5734971d6c378e96e9aa1b8db59a5",
    "checks.json": "sha256:aa4d4b294fb9a3b522ca04c343eaadf808a420237b40855004c714a502e83220",
    "calls.jsonl": "sha256:710a76c680d585eeef39ac4b0056804d337f82680cf3a6dea84f44fae33cc340",
-   "../../rules/run.json": "sha256:44144f99b4153d59721c8abb2bc299ebbaff1c3031419b5a78746d284a51a797"
+   "../../rules/run.json": "sha256:7d31a9be1e4c0d07759016a3da9b3dd7a3b539b1a4bd54515ffb743f6c719264"
   }
  }
 }

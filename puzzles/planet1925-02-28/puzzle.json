@@ -22,7 +22,7 @@
     2284,
     4119
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (14x20 + 3x13 split, a row in neither); not a rectangle: bounding rectangle drawn, the squares outside the outline are absent (read as _); hand-ruled, uneven; several blacks of the 1925 figure missed and one or two whites read black) stage, record ?): its quad's bounding box, grid s0-L000-g4 18x20",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (14x20 + 3x13 split, a row in neither); not a rectangle: bounding rectangle drawn, the squares outside the outline are absent (read as _); hand-ruled, uneven; several blacks of the 1925 figure missed and one or two whites read black) stage, record ?): its quad's bounding box, grid s0-L000-g4 18x20",
    "grid": "s0-L000-g4",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -104,6 +104,15 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g4 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (14x20 + 3x13 split, a row in neither); not a rectangle: bounding rectangle drawn, the squares outside the outline are absent (read as _); hand-ruled, uneven; several blacks of the 1925 figure missed and one or two whites read black) stage, record ?): its quad's bounding box, grid s0-L000-g4 18x20)"
   }
- ]
+ ],
+ "pages_provenance_only_since": {
+  "sha256:78d8d0d3e3a4bc30e9ce0f8192933ed04f620cc17aa8ca2ef906f108850ccb74": "sha256:0549c73d96562b384e02ca39f6e939245b65e8719fea3e17f42d45ec8a388a88"
+ }
 }

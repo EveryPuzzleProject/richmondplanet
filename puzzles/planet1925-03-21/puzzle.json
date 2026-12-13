@@ -22,7 +22,7 @@
     2319,
     4096
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (12x12); bottom row barely printed (only stubs of its rules): its bottom edge placed by pitch, and it reads all white, unreliable) stage, record ?): its quad's bounding box, grid s0-L000-g2 13x13",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (12x12); bottom row barely printed (only stubs of its rules): its bottom edge placed by pitch, and it reads all white, unreliable) stage, record ?): its quad's bounding box, grid s0-L000-g2 13x13",
    "grid": "s0-L000-g2",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -82,7 +82,7 @@
   }
  },
  "batches": [],
- "state": "waiting",
+ "state": "settled",
  "log": [
   {
    "at": "2026-12-13T19:31:51Z",
@@ -166,16 +166,34 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 1 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g2 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (12x12); bottom row barely printed (only stubs of its rules): its bottom edge placed by pitch, and it reads all white, unreliable) stage, record ?): its quad's bounding box, grid s0-L000-g2 13x13)"
+  },
+  {
+   "at": "2026-12-13T21:47:16Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 1 value(s)",
+   "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:50:47Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
   }
  ],
  "decision": {
   "version": "decide/7",
-  "decision": "wait",
-  "grade": null,
+  "decision": "ship",
+  "grade": "clean",
   "held": [],
-  "waits": [
-   "header:Title: publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes"
-  ],
+  "waits": [],
   "solved_not_read": [],
   "settled_by_model": [],
   "called_by_person": [],
@@ -308,13 +326,7 @@
     "why": "puzzle grid's 13th row is faint and cut off at the bottom (no numbers or black squares visible); its squares and the blacks at c6-c8 taken from the answer key and clues A53/A54"
    }
   ],
-  "waits_on": [
-   {
-    "value": "header:Title",
-    "why": "publication rule proposed, not yet decided: “Try Your Luck With This Deep One” is the paper's standing heading, so a Feature, not this puzzle's title (printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way); rules/run.json standing_headings, richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)): it waits for the owner's yes",
-    "kind": "rule"
-   }
-  ],
+  "waits_on": [],
   "numbers": {
    "r1c1": 1,
    "r1c2": 2,
@@ -373,22 +385,23 @@
   },
   "rule_applied": [
    {
-    "rule": "headers_not_printed",
-    "header": "Title",
-    "why": "from 1924-11-22 the paper printed only its standing heading, 'Try Your Luck With This Deep One', the same every week (see standing_headings); no puzzle from then on had a title of its own. Before then (10-18, 11-01, 11-15) each printed a title of its own",
-    "source": "richmondplanet puzzles.tsv heading column"
+    "rule": "standing_headings",
+    "name": "Try Your Luck With This Deep One",
+    "said": "Try Your Luck With This Deep One",
+    "as": "Title",
+    "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (19 puzzles), the same each week; the owner decided it is each puzzle's Title (not a standing Feature heading), so readers who wrote it as a Feature are answered by the rule",
+    "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
+    "decided": {
+     "by": "owner",
+     "at": "2026-12-13",
+     "source": "the owner's words in the PM chat, relayed by the PM session (not heard first-hand by the session that wrote this)",
+     "question": "Should \"Try Your Luck With This Deep One\" be the Title on all 19 Richmond Planet puzzles that print it, from 1924-11-22 to 1925-08-15?",
+     "words": "yes to both, title on all 19",
+     "note": "the other yes was to a GAMES dev session's question"
+    }
    }
   ],
-  "rule_proposed": {
-   "rule": "standing_headings",
-   "name": "Try Your Luck With This Deep One",
-   "said": "Try Your Luck With This Deep One",
-   "as": "Feature",
-   "why": "printed over every puzzle from 1924-11-22 to 1925-08-15 (35 issues), the same each week: the paper's heading for its crossword, not a title of the puzzle's (the Afro-American's 'This Week's Afro's Crossword Puzzle' ships as Feature the same way)",
-   "source": "richmondplanet puzzles.tsv heading column (the same for every issue from 1924-11-22)",
-   "decided": null
-  },
-  "transcription": "sha256:1cdd24d41291c6ff093f0486c5633192e6b16785ea1915e5f2ff2c2ab2dd8ff6",
+  "transcription": "sha256:0474983e8bcb2a9df9a60742ae43630f938e2f73fc6ba493178278e3041d7166",
   "inputs": {
    "readings/1.xd": "sha256:6b8655d3165735871164be86ba1e61f8a527c8314e9f1c94a02d0b3c71d4e2bf",
    "readings/1.doubts.tsv": "sha256:b7b0319ac9c4e73d6e09a79cde9ff8d42d5cdca91424f3fae92c9c0a2119dcc1",
@@ -398,7 +411,10 @@
    "trace.json": "sha256:302c42ca7950e64a489c2efacec9eb3c52e5d83b41959eead0a29b08f27c93a0",
    "checks.json": "sha256:b35f265120ecfe05f9e0b59177ce0e4b2f1dd2cbf01b3dc62e4e106a31794a6a",
    "calls.jsonl": null,
-   "../../rules/run.json": "sha256:44144f99b4153d59721c8abb2bc299ebbaff1c3031419b5a78746d284a51a797"
+   "../../rules/run.json": "sha256:7d31a9be1e4c0d07759016a3da9b3dd7a3b539b1a4bd54515ffb743f6c719264"
   }
+ },
+ "pages_provenance_only_since": {
+  "sha256:75cac0d309556bb55ea02642b57bc64d0503efdc1a94ad06de55e42b20f306ca": "sha256:0f11547b5109ad30814b9c4e0d801b8709a99450dac824685e45f4f794fe32f6"
  }
 }

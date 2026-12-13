@@ -22,7 +22,7 @@
     2339,
     4103
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder missed; blacks print grey and mottled, about half of them read as white) stage, record ?): its quad's bounding box, grid s0-L000-g2 11x11",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder missed; blacks print grey and mottled, about half of them read as white) stage, record ?): its quad's bounding box, grid s0-L000-g2 11x11",
    "grid": "s0-L000-g2",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -100,6 +100,15 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: richmond-planet-1925-01-17 leaf 0"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g2 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder missed; blacks print grey and mottled, about half of them read as white) stage, record ?): its quad's bounding box, grid s0-L000-g2 11x11)"
   }
- ]
+ ],
+ "pages_provenance_only_since": {
+  "sha256:e36abcc3410f328da2ce0d6f439224a8930534be3488c2d7081b692ea7136795": "sha256:fff4d08966834d24ec43d053613dd58aa9aa9d359c7e0e320134e09c137e0e07"
+ }
 }

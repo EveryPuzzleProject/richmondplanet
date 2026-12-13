@@ -22,7 +22,7 @@
     2359,
     4098
    ],
-   "area_from": "the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (8x13); bottom row has no printed bottom rule; about 8 mottled/grey blacks read as white) stage, record ?): its quad's bounding box, grid s0-L000-g3 9x13",
+   "area_from": "the grid finder (drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (8x13); bottom row has no printed bottom rule; about 8 mottled/grey blacks read as white) stage, record ?): its quad's bounding box, grid s0-L000-g3 9x13",
    "grid": "s0-L000-g3",
    "twins": [],
    "how": "tier one found the grid; the issue map's model said what it is"
@@ -108,6 +108,15 @@
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-13T21:46:28Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "labels brought to the records they quote, as they stand: area_from of s0-L000-g3 (was: the grid finder (drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (8x13); bottom row has no printed bottom rule; about 8 mottled/grey blacks read as white) stage, record ?): its quad's bounding box, grid s0-L000-g3 9x13)"
   }
- ]
+ ],
+ "pages_provenance_only_since": {
+  "sha256:dddf95581a170b5d68bb5ee0d0849a2d1599783fc65e36e98b60e3785c8b468f": "sha256:b99e679a6307a6cab6b18833e8fde421b4c4eef6bb2e272501cf9ef3a969f36e"
+ }
 }
