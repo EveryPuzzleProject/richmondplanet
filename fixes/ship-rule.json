@@ -1,0 +1,6 @@
+{
+ "_about": "The ship rule's options for the Richmond Planet (blitz ship; blitz design/ship.md). Only owner_ids is set; every other option keeps its default, as before this file existed. owner_ids: the owner's review-site account ids (Supabase user_id), the only accounts whose answers count: \"Publish the edition\" on the batch page, and an answer to a proposed publication rule on the results page, taken into rules/run.json by `blitz puzzle take-rules` (blitz #190). The id is copied from fixes/ship-rule.json in games, newyorkworld and collegian (main, 2026-12-13), which all list this one account and no other: Alex's browser, set up 2026-11-16.",
+ "owner_ids": [
+  "9c2c738f-5be1-42e5-a4ce-ccc06778741a"
+ ]
+}
