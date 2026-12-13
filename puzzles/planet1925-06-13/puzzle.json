@@ -76,7 +76,7 @@
   },
   "doubts": [],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "paired",
    "pairing_json": "issues/1925-06-13/pairing.json"
   }
@@ -141,6 +141,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: printed grid puts number 16 in r3c7 (a lone G square, no word starts there) and gives r3c9 (ASPEN) no number; standard numbering gives 16 to r3c9, matching the clue list",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:17:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-06-20 leaf 0"
   }
  ],
  "decision": {

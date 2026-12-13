@@ -63,10 +63,10 @@
   },
   "doubts": [],
   "held": [
-   "pages (solution): no printed key in the window fits the puzzle's black squares"
+   "pages (solution): the issue its key would print in (1924-11-08) is not saved, and no key in the issues searched fits"
   ],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "none",
    "pairing_json": "issues/1924-11-01/pairing.json"
   }
@@ -100,6 +100,12 @@
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:14:01Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
   }
  ]
 }

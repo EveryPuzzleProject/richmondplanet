@@ -1,7 +1,7 @@
 {
  "format": "run-results/1",
  "publication": "planet",
- "made": "2026-12-13T21:11:19Z",
+ "made": "2026-12-13T21:17:32Z",
  "tool": "blitz 0.1.0",
  "about": "the results page's record (blitz puzzle results): counts, accuracy, the cost line and what waits, per batch and over time",
  "batches": [
@@ -840,7 +840,7 @@
      "pid": "planet1924-11-01",
      "title": "OUR SECOND CROSS-WORD PUZZLE.",
      "value": "",
-     "why": "held: pages (solution): no printed key in the window fits the puzzle's black squares",
+     "why": "held: pages (solution): the issue its key would print in (1924-11-08) is not saved, and no key in the issues searched fits",
      "link": "/review/puzzle/?p=planet1924-11-01",
      "thumb": {
       "scan": "richmond-planet-1924-11-01",
@@ -2582,7 +2582,7 @@
       "pages (solution)"
      ],
      "held_why": [
-      "pages (solution): no printed key in the window fits the puzzle's black squares"
+      "pages (solution): the issue its key would print in (1924-11-08) is not saved, and no key in the issues searched fits"
      ],
      "out": null,
      "waits_on": [],

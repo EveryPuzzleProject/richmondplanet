@@ -79,7 +79,7 @@
    "numbers-fit: 45 of the grid's 65 clue numbers start OCR lines in the areas named (69%, at least 40%); 45 of the 53 numbers read are start squares of the grid (85%, at least 90%)"
   ],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "paired",
    "pairing_json": "issues/1925-03-07/pairing.json"
   }
@@ -109,6 +109,12 @@
   },
   {
    "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-03-14 leaf 0"
+  },
+  {
+   "at": "2026-12-13T21:17:48Z",
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution paired: richmond-planet-1925-03-14 leaf 0"

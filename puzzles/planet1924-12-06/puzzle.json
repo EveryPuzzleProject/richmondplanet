@@ -79,7 +79,7 @@
    "solution-quote: not found in the OCR of s0-L000 (best 0.529)"
   ],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "paired",
    "pairing_json": "issues/1924-12-06/pairing.json"
   }
@@ -157,6 +157,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:17:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1924-12-13 leaf 0"
   }
  ],
  "decision": {

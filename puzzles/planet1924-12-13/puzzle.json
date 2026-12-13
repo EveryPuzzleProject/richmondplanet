@@ -76,7 +76,7 @@
   },
   "doubts": [],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "paired",
    "pairing_json": "issues/1924-12-13/pairing.json"
   }
@@ -141,6 +141,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: TOO (r7c12-14, numbered 37 in the grid) has no printed across clue; reading 2: printed down clue number 32 does not match the grid numbering: the down slot starting at printed square 31 has no clue numbered 31",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:17:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1924-12-20 leaf 0"
   }
  ],
  "decision": {

@@ -65,7 +65,7 @@
    "numbers-fit: 70 of the grid's 77 clue numbers start OCR lines in the areas named (91%, at least 40%); 70 of the 82 numbers read are start squares of the grid (85%, at least 90%)"
   ],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "none",
    "pairing_json": "issues/1925-02-28/pairing.json"
   }
@@ -95,6 +95,12 @@
   },
   {
    "at": "2026-12-13T19:57:16Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution: none found in the window"
+  },
+  {
+   "at": "2026-12-13T21:17:48Z",
    "step": "pair",
    "tool": "blitz 0.1.0",
    "says": "solution: none found in the window"

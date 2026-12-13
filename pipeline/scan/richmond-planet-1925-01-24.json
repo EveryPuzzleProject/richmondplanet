@@ -120,5 +120,22 @@
    "stage": "keyfit",
    "version": "keyfit/2"
   }
+ },
+ "scan:richmond-planet-1925-01-24/0000#fit-fd8de40f3f41380b": {
+  "keyfit": {
+   "code": "xword-ocr==1.0.1",
+   "inputs": {
+    "blocks": "sha256:70bfb5585fe357fadff78ba5ab9e667bd1e861ccf2d1754a7dee44cc27f90c06",
+    "image": "sha256:3bfbfab9fe1c8501bf96c3f11ab8ef9ae2ec932623a45085702ee060cc488c98"
+   },
+   "made": "2026-12-13T21:17:47+00:00",
+   "output": "sha256:ff5f0b6626bf951047cc292b533fcb0cdcf3443a1137939a204bfcbd9c99c8af",
+   "settings": {
+    "max_pitch": 110.0,
+    "min_pitch": 25.0
+   },
+   "stage": "keyfit",
+   "version": "keyfit/2"
+  }
  }
 }

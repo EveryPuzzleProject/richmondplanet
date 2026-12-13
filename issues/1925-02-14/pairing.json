@@ -1,8 +1,8 @@
 {
  "format": "issue-pairing/1",
- "version": "pair/1",
+ "version": "pair/2",
  "issue": "1925-02-14",
- "made": "2026-12-13T19:32:20Z",
+ "made": "2026-12-13T21:17:48Z",
  "tool": "blitz 0.1.0",
  "pins": "none",
  "puzzles": [
@@ -41,8 +41,7 @@
      "title": "ANSWER TO LAST WEEK'S PUZZLE",
      "answers": {
       "quote": "ANSWER TO LAST WEEK'S PUZZLE",
-      "title": "",
-      "folio": null
+      "title": ""
      },
      "fit": {
       "mismatches": 8,
@@ -87,16 +86,18 @@
  "counts": {
   "paired": 1,
   "pinned": 0,
+  "unsolved": 0,
   "choose": 0,
   "none": 0
  },
  "inputs": {
   "1925-02-14/count.json": "sha256:838eda3673366c2dfd0ea58704ee49071ddc0761ab4be533e3c5bc9aff4d2ce7",
-  "1925-02-21/count.json": "sha256:6dfbc955c12ca5f36a3253d3f8f7067d3be04c9addd04efdb10b1513cbebc253",
-  "1925-02-28/count.json": "sha256:5a6c8f14c281377e1d12e2bf4df94bc49b187f934f9c1ef054ea75ad5e17cb69",
+  "1925-02-21/count.json": "sha256:3bfc74c6869d3404994538d944bb46389ca5196ca3171b2a9ae6bb6c54df9751",
+  "1925-02-28/count.json": "sha256:b80cffef04a5373601ae376d91c13f5fe2fc927091220e1c363cdf4012694533",
   "1925-02-14/pages.json": "sha256:18b9e3e8612ad70307e5c66cdf209b2b92607084904c2c2f9f21da71baf61471",
-  "1925-02-21/pages.json": "sha256:17df64ece55f6151c6a543782123f5732491b5fc1dab0bbbb2be040627e1ab89",
-  "1925-02-28/pages.json": "sha256:e304a4eb970b2b48052b1e277262e40f0e2a0c4659dccc733b4b631ee690c1c7",
+  "1925-02-21/pages.json": "sha256:ade2342a53cff7df9dd9bf29750f2479bc18c991024c3588edac0ff3d8bf2f2c",
+  "1925-02-28/pages.json": "sha256:c77aaab420fd81988d81b01d7452f7cb3de003c1a0cb32bd334cd0773347ccbe",
+  "drawn": "sha256:54ef3d9264979d02e02582c9adf8f6559df3b20830f3c2ccce8f1ff8c4df31d0",
   "rules/harvest.json": "sha256:957458f235a84b683ea754b0abfdb23cfa287547f0f2f39d1e0487a40f2b70cc",
   "rules/pins.tsv": "none"
  }

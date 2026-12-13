@@ -3,7 +3,7 @@
  "version": "issue-pages/5",
  "issue": "1925-04-11",
  "publication": "planet",
- "made": "2026-12-13T19:51:01Z",
+ "made": "2026-12-13T21:17:29Z",
  "tool": "blitz 0.1.0",
  "clue_number_column": true,
  "clue_headings": [
@@ -151,7 +151,7 @@
       ".....#....."
      ],
      "pitch": 61.5,
-     "from": "drawn by a person (rules/grids.tsv, Claude for the owner: grid the finder found in part (10x11); two mottled blacks at the left (row 6 col 1, row 10 col 2) read as white; left edge faint at the foot)"
+     "from": "drawn by Claude for the owner (rules/grids.tsv, 2026-12-13: grid the finder found in part (10x11); two mottled blacks at the left (row 6 col 1, row 10 col 2) read as white; left edge faint at the foot)"
     }
    ],
    "lines": 771,
@@ -844,5 +844,8 @@
  },
  "drawn": [
   "richmond-planet-1925-04-11/0/[[1566, 3567], [2353, 3562], [2353, 4131], [1566, 4134]]/11x11"
+ ],
+ "provenance_only_since": [
+  "sha256:ea2625dcae3f0b4ad5f1c1d83b14d95767641344eca24d1c7e26cb7bfae66a03"
  ]
 }

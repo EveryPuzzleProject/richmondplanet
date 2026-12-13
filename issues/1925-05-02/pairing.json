@@ -1,8 +1,8 @@
 {
  "format": "issue-pairing/1",
- "version": "pair/1",
+ "version": "pair/2",
  "issue": "1925-05-02",
- "made": "2026-12-13T19:57:16Z",
+ "made": "2026-12-13T21:17:48Z",
  "tool": "blitz 0.1.0",
  "pins": "none",
  "puzzles": [
@@ -20,12 +20,31 @@
     "1925-05-23"
    ],
    "candidates": [],
-   "decision": "none"
+   "decision": "none",
+   "nearest": {
+    "issue": "1925-05-02",
+    "scan": "richmond-planet-1925-05-02",
+    "leaf": 0,
+    "box": [
+     2690,
+     3907,
+     3078,
+     4304
+    ],
+    "key": "s0-L000-g1",
+    "mismatches": 29,
+    "limit": 13,
+    "from": "answer-layout"
+   },
+   "not_saved": [
+    "1925-05-09"
+   ]
   }
  ],
  "counts": {
   "paired": 0,
   "pinned": 0,
+  "unsolved": 0,
   "choose": 0,
   "none": 1
  },
@@ -36,6 +55,7 @@
   "1925-05-02/pages.json": "sha256:d1b7f980817f6140a520807a7dbca3d75a8865a9600c26894bb2292b6a1d4be6",
   "1925-05-16/pages.json": "sha256:86c47eeed2a9a942fdd0dc7f9eb6294daa1d88dbf370db00f1f5a56530e971a3",
   "1925-05-23/pages.json": "sha256:ccb2a9db962bb8508f85bc008304ed9bb1b842f6613d2659079a1604d9ba4110",
+  "drawn": "sha256:150f80b7f8f8926e1b429a4292325a18a69d50426c7f48776e4c90992a5147e7",
   "rules/harvest.json": "sha256:957458f235a84b683ea754b0abfdb23cfa287547f0f2f39d1e0487a40f2b70cc",
   "rules/pins.tsv": "none"
  }

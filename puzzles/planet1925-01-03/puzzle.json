@@ -78,7 +78,7 @@
    "solution-quote: not found in the OCR of s0-L000 (best 0.523)"
   ],
   "pairing": {
-   "version": "pair/1",
+   "version": "pair/2",
    "decision": "paired",
    "pairing_json": "issues/1925-01-03/pairing.json"
   }
@@ -156,6 +156,12 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: r9c2-r11c2 reads DAB down (key) but the grid prints no number there and there is no clue; printed numbering skips it, so standard numbering does not give the printed numbers; reading 2: printed grid gives no number to r9c2 (down word DAB) and no clue; printed numbers skip it, so standard numbering does not give the printed numbers",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:17:48Z",
+   "step": "pair",
+   "tool": "blitz 0.1.0",
+   "says": "solution paired: richmond-planet-1925-01-10 leaf 0"
   }
  ],
  "decision": {
