@@ -82,7 +82,7 @@
   }
  },
  "batches": [],
- "state": "settled",
+ "state": "shipped",
  "log": [
   {
    "at": "2026-12-13T19:31:51Z",
@@ -186,6 +186,20 @@
    "tool": "blitz 0.1.0",
    "says": "passes: ships as clean",
    "state": "settled"
+  },
+  {
+   "at": "2026-12-13T21:59:12Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "passes: ships as clean",
+   "state": "settled"
+  },
+  {
+   "at": "2026-12-13T21:59:33Z",
+   "step": "ship",
+   "tool": "blitz 0.1.0",
+   "says": "shipped: planet1925-03-21 (its date's next free letter (pinned in fixes/xdids.tsv)), batch planet-1924-25; edition made, manifest held (not-published: the edition of the batch planet-1924-25 has not been published)",
+   "state": "shipped"
   }
  ],
  "decision": {
@@ -416,5 +430,44 @@
  },
  "pages_provenance_only_since": {
   "sha256:75cac0d309556bb55ea02642b57bc64d0503efdc1a94ad06de55e42b20f306ca": "sha256:0f11547b5109ad30814b9c4e0d801b8709a99450dac824685e45f4f794fe32f6"
+ },
+ "ships": [],
+ "shipped": {
+  "version": "ship/1",
+  "at": "2026-12-13T21:59:33Z",
+  "xdid": "planet1925-03-21",
+  "xdid_from": "its date's next free letter (pinned in fixes/xdids.tsv)",
+  "batch": "planet-1924-25",
+  "xd": "xd/planet1925-03-21.xd",
+  "xd_sha256": "sha256:847e97fa580c3720bcf82e19bcaa0eaf668c322d05b57b9009d57088611491a8",
+  "xd_fp": "df1a8ae8e6d9",
+  "transcription": "sha256:0474983e8bcb2a9df9a60742ae43630f938e2f73fc6ba493178278e3041d7166",
+  "headers": [
+   {
+    "header": "Date",
+    "value": "1925-03-21",
+    "from": "puzzle.json issue (the harvest's issue date)"
+   }
+  ],
+  "edition": {
+   "status": "made",
+   "path": "edition/planet1925-03-21.xd",
+   "sha256": "847e97fa580c3720bcf82e19bcaa0eaf668c322d05b57b9009d57088611491a8",
+   "held": [],
+   "kinds": []
+  },
+  "manifest": {
+   "status": "held",
+   "why": "not-published: the edition of the batch planet-1924-25 has not been published",
+   "updated_at": "2026-12-13"
+  },
+  "tools": {
+   "blitz": "blitz 0.1.0+g74c11db",
+   "ship": "ship/1",
+   "decide": "decide/7",
+   "trace": "xword-ocr==1.0.1",
+   "edition": "9327091f78c4763e"
+  },
+  "grade": "clean"
  }
 }

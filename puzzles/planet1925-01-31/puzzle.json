@@ -189,6 +189,13 @@
    "tool": "blitz 0.1.0",
    "says": "waits for a person on 2 value(s)",
    "state": "waiting"
+  },
+  {
+   "at": "2026-12-13T21:59:09Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "waits for a person on 2 value(s)",
+   "state": "waiting"
   }
  ],
  "decision": {

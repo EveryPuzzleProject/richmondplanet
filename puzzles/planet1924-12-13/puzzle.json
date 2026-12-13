@@ -154,6 +154,13 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: TOO (r7c12-14, numbered 37 in the grid) has no printed across clue; reading 2: printed down clue number 32 does not match the grid numbering: the down slot starting at printed square 31 has no clue numbered 31",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:58:58Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: TOO (r7c12-14, numbered 37 in the grid) has no printed across clue; reading 2: printed down clue number 32 does not match the grid numbering: the down slot starting at printed square 31 has no clue numbered 31",
+   "state": "held"
   }
  ],
  "decision": {
@@ -491,7 +498,7 @@
     }
    }
   ],
-  "transcription": "sha256:92c6bb5000e717a74c7b3c6d7b7bac244d7f9c16b1e9bbbc7f26ad0824dd712c",
+  "transcription": "sha256:3d764185168ea8d0aab654de1a515e5747a2628c67db1028801c29840f53628e",
   "inputs": {
    "readings/1.xd": "sha256:0030cdc2d540c339b0f68944813e07af1af5056a24e751e6c86b1b2c46a39fec",
    "readings/1.doubts.tsv": "sha256:eee4ca654378a2ab0291cb6848d064243556787fa301ba2995e38c4e83cfa3df",

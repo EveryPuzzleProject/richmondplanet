@@ -181,6 +181,13 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 2: clue list printed under HORIZONTAL holds the down clues (1 Patch-up = MEND) and the list under VERTICAL holds the across clues (1 A planet = MOON); headings misprinted, transcribed by slot direction",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:59:22Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 2: clue list printed under HORIZONTAL holds the down clues (1 Patch-up = MEND) and the list under VERTICAL holds the across clues (1 A planet = MOON); headings misprinted, transcribed by slot direction",
+   "state": "held"
   }
  ],
  "decision": {

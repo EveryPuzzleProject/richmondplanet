@@ -176,6 +176,13 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:58:57Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: puzzle grid's bottom row is cut off at the scan edge; 59 number not visible, row 14 black squares taken from the key",
+   "state": "held"
   }
  ],
  "decision": {
@@ -572,7 +579,7 @@
     }
    }
   ],
-  "transcription": "sha256:6d18a700989862e8166dd4c3fe9bbf288754328f6aa521bbae95359db285b22c",
+  "transcription": "sha256:e81b0064736d8232d36627a39018385b5c31d5b0af92338c39b4c22090c73e56",
   "inputs": {
    "readings/1.xd": "sha256:c562f1c59021d0a0ad63f1b0e3c21184b56e97f96badf7f103b80b79417c0721",
    "readings/1.doubts.tsv": "sha256:bc019c7e9cbc91589b0b4109f4053c5afd5ff707c91de85187637b7f1cd98589",

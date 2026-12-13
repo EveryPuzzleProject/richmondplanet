@@ -175,6 +175,13 @@
    "tool": "blitz 0.1.0",
    "says": "held: shape: reading 1: r9c2-r11c2 reads DAB down (key) but the grid prints no number there and there is no clue; printed numbering skips it, so standard numbering does not give the printed numbers; reading 2: printed grid gives no number to r9c2 (down word DAB) and no clue; printed numbers skip it, so standard numbering does not give the printed numbers",
    "state": "held"
+  },
+  {
+   "at": "2026-12-13T21:59:04Z",
+   "step": "decide",
+   "tool": "blitz 0.1.0",
+   "says": "held: shape: reading 1: r9c2-r11c2 reads DAB down (key) but the grid prints no number there and there is no clue; printed numbering skips it, so standard numbering does not give the printed numbers; reading 2: printed grid gives no number to r9c2 (down word DAB) and no clue; printed numbers skip it, so standard numbering does not give the printed numbers",
+   "state": "held"
   }
  ],
  "decision": {
@@ -414,7 +421,7 @@
     }
    }
   ],
-  "transcription": "sha256:29f7594b1a5413861441096e86425802a556fb6fd6a179b2342f102ddc1ad030",
+  "transcription": "sha256:a6e978e747439f903faa92f7a078c97059d2a6b896b96e2745e3b19cacedd2a9",
   "inputs": {
    "readings/1.xd": "sha256:02c3f8b5355361ffdeb4dd51341cada6f5637ac5fb50d32ae46a3fa54324cbd9",
    "readings/1.doubts.tsv": "sha256:d3e9f3c9eee8675bf4b71df5cf443b0a6e9d6332f5094ce0afb2adb2231fcbd4",
